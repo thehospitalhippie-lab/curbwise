@@ -1,5 +1,5 @@
 ---
-title: Does Nashville pick up bulk trash? How to get bulky items picked up at the curb
+title: Does Nashville pick up bulk trash? How to get bulky items picked up
 description: Metro's trash crews don't take bulky items, but the Davidson County Sheriff's Office picks them up at the curb when you call to schedule it (615-880-3897). What it takes, its rules, the free Convenience Center option, cart rules and holiday dates.
 path: /nashville/bulk-trash/
 kind: guide

@@ -9,5 +9,59 @@
   "suggest_form_url": "https://tally.so/r/vXrlpQ",
   "analytics_snippet": "",
   "search_console_verification": "",
-  "adsense_client": ""
+  "adsense_client": "",
+  "seo": {
+    "/": {
+      "title": "How to Get Rid of Anything, Free Options First | Curbwise",
+      "description": "Free, official ways to get rid of mattresses, couches, appliances, paint and tires, city by city. Start free, pay for haul-away only if you want."
+    },
+    "/nashville/": {
+      "title": "Nashville Convenience Centers: Hours, Fees, Rules | Curbwise",
+      "description": "Nashville Convenience Center locations, hours, fees and rules for mattresses, furniture, paint and tires, from Metro's own pages. Plan your trip."
+    },
+    "/nashville/bulk-trash/": {
+      "title": "Bulk Trash Pickup in Nashville: How to Get It | Curbwise",
+      "description": "Metro trash crews skip bulky items, but the Sheriff's Office picks them up at the curb if you call. What it takes, the rules, and free drop-off."
+    },
+    "/nashville/mattress/": {
+      "title": "Mattress Disposal in Nashville: Where to Take It | Curbwise",
+      "description": "Where to take an old mattress or box spring in Nashville: Metro's fee and monthly limit, curbside pickup, recycling and paid pickup. Pick yours."
+    },
+    "/nashville/couch-furniture/": {
+      "title": "Couch & Furniture Removal in Nashville | Curbwise",
+      "description": "Get rid of a couch, dresser or table in Nashville: free drop-off, curbside pickup through the Sheriff's Office, donation spots and paid pickup."
+    },
+    "/nashville/appliances/": {
+      "title": "Appliance Disposal in Nashville: Fridges, Washers & More",
+      "description": "Old fridge, washer or stove? Use Metro's free scrap-metal drop-off, Sheriff's curbside pickup, donation or paid haul-away in Nashville. See how."
+    },
+    "/nashville/electronics-tvs/": {
+      "title": "Free Electronics & TV Recycling in Nashville | Curbwise",
+      "description": "Recycle TVs, computers, phones and printers free in Nashville. See what Metro accepts, where to go, daily limits and what to bring before you load up."
+    },
+    "/nashville/paint-chemicals/": {
+      "title": "Paint Disposal in Nashville: Latex, Oil & Chemicals",
+      "description": "Dry out latex paint for the trash; take oil-based paint and chemicals free to East or Ezell Pike. Nashville's rules and limits, in plain English."
+    },
+    "/nashville/tires/": {
+      "title": "Free Tire Disposal in Nashville: Where to Drop Off",
+      "description": "Drop off up to 4 tires a month free in Nashville at East or Ezell Pike, rims off. See the fee for tires on rims and what to bring before you go."
+    },
+    "/nashville/batteries-bulbs-propane/": {
+      "title": "Battery, Bulb & Propane Tank Disposal in Nashville",
+      "description": "Which batteries can go in the trash, where lithium-ion and car batteries go free, plus CFLs and propane tanks in Nashville. Stay safe, skip fires."
+    },
+    "/nashville/yard-waste/": {
+      "title": "Nashville Brush & Leaf Pickup: Dates and Rules | Curbwise",
+      "description": "Who gets Nashville brush and leaf pickup, how to find your dates, the paper-bag rule, branch size limits and free yard-waste drop-off. Get it gone."
+    },
+    "/nashville/construction-debris/": {
+      "title": "Construction Debris Disposal in Nashville | Curbwise",
+      "description": "Small DIY remodel loads go to Omohundro for $20. What Metro won't take, where carpet and cabinets can go, and who hauls bigger jobs in Nashville."
+    },
+    "/nashville/cooking-oil/": {
+      "title": "Cooking Oil & Grease Disposal in Nashville | Curbwise",
+      "description": "Never pour grease down the drain. How Metro says to trash small amounts, and where to drop off fryer oil free in Nashville. Save your pipes."
+    }
+  }
 }
