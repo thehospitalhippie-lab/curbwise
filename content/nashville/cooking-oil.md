@@ -1,6 +1,6 @@
 ---
 title: How to get rid of cooking oil and grease in Nashville
-description: Never pour it down the drain. How Metro says to trash small amounts of grease in Nashville, where to drop off a turkey fryer's worth of oil, what to bring, and Thanksgiving closures.
+description: Never pour it down the drain. How Metro says to trash small amounts of grease in Nashville, where to drop off a turkey fryer's worth of oil, what to bring, and holiday closures.
 path: /nashville/cooking-oil/
 kind: guide
 city: nashville
@@ -8,12 +8,12 @@ item_label: Cooking oil & grease
 summary: Seal small amounts for the trash; fryer oil goes free to East or Ezell Pike
 eyebrow: Nashville · Cooking oil & grease
 lede: Grease poured down a drain can clog your pipes and cause sewer overflows in your neighborhood. Here's what Metro says to do with it instead, from a pan of bacon grease to a turkey fryer full of oil.
-updated: 2026-11-09
+updated: 2026-11-29
 order: 9
 ---
 
 <div class="answer" markdown="1">
-**Quick answer:** Never pour cooking oil or grease down a sink, toilet or other drain. For **small amounts**, let it cool in a small container, close the lid tight, bag it and put it in your trash. For a **turkey fryer or deep fryer full of oil**, take it to the **East or Ezell Pike Convenience Center**, where dropping off household cooking grease is **{{ fee('cooking_grease')['fee'] | lower }}**. Omohundro takes it too. The centers are closed for Thanksgiving on **Nov 26 and 27**.
+**Quick answer:** Never pour cooking oil or grease down a sink, toilet or other drain. For **small amounts**, let it cool in a small container, close the lid tight, bag it and put it in your trash. For a **turkey fryer or deep fryer full of oil**, take it to the **East or Ezell Pike Convenience Center**, where dropping off household cooking grease is **{{ fee('cooking_grease')['fee'] | lower }}**. Omohundro takes it too. The centers close on Metro holidays.
 </div>
 
 ## Small amounts: seal it and trash it
@@ -44,11 +44,11 @@ First, let the oil cool completely before you pour it or move it. Then follow Me
 - Don't mix anything else into it.
 - Pack the jugs in a sturdy box or a flat-bottomed tote, lined with newspaper, so a spill stays put. Keep them away from kids and pets.
 
-## Frying a turkey for Thanksgiving?
+## Frying a turkey for the holidays?
 
-Convenience Centers close on Metro holidays, so they're **closed Thursday, Nov 26 and Friday, Nov 27**. Seal the cooled oil in jugs and store it somewhere safe until they reopen on **Saturday, Nov 28**. (The centers are always closed on Sundays and Mondays.)
+Convenience Centers are open Tuesday through Saturday only, and they close on Metro holidays. If the centers are closed when you're done frying, seal the cooled oil in jugs and store it somewhere safe until they reopen.
 
-Trashing a small container of grease instead? Thanksgiving week, Thursday trash routes are picked up the following **Monday, Nov 30**, and Friday routes run as usual. More holiday dates are in our [curbside pickup guide]({{ url('/nashville/bulk-trash/') }}).
+Trashing a small container of grease instead? A holiday can move your trash pickup to a Monday. Our [curbside pickup guide]({{ url('/nashville/bulk-trash/') }}) lists the upcoming holiday pickup dates and center closures.
 
 ## What not to do
 
@@ -71,9 +71,9 @@ Hiring a junk hauler instead? Ask whether they take cooking oil before you book.
 - Nashville.gov (Waste Services), *Household Hazardous Waste Collection* (updated Apr 22, 2026; cooking grease accepted at the East and Ezell Pike hazardous-waste drop-off and at Omohundro, limits, hauling tips): <https://www.nashville.gov/departments/waste-services/convenience-centers/household-hazardous-waste>
 - Davidson County Solid Waste Region Board, *2025 Annual Progress Report* (PDF; lists grease and cooking oil among the materials taken at the East, Ezell Pike and Omohundro centers): <https://www.nashville.gov/sites/default/files/2026-04/2025AnnualProgressReport_DavidsonCoSolidWasteRegionBoard_Approved.pdf?ct=1783094463>
 - Metro Nashville Waste Services, *Nashville Area Recycling Service Providers* (2026, PDF; lists cooking oil and grease drop-off at East and Omohundro): <https://www.nashville.gov/sites/default/files/2026-10/RecyclingServiceProviders2026.pdf>
-- Nashville.gov (Waste Services), *Recycling and Waste Items Convenience Center Services* (updated May 28, 2026; ID, residency and vehicle rules): <https://www.nashville.gov/departments/waste-services/convenience-centers>
+- Nashville.gov (Waste Services), *Recycling and Waste Items Convenience Center Services* (updated Nov 10, 2026; ID, residency and vehicle rules): <https://www.nashville.gov/departments/waste-services/convenience-centers>
 - Nashville.gov (Waste Services), *Recycling Drop-off Site and Convenience Center Hours and Locations* (updated Oct 21, 2026; hours, closed on Metro holidays): <https://www.nashville.gov/departments/waste-services/convenience-centers/hours-and-locations>
-- Nashville.gov, *Metro Holidays* (Thanksgiving and the day after, Nov 26 and 27, 2026): <https://www.nashville.gov/departments/government/holidays>
-- Nashville.gov (Waste Services), *Curbside Trash and Recycling Services* (updated Oct 19, 2026; Thanksgiving pickup): <https://www.nashville.gov/departments/waste-services/trash-and-recycling-services>
+- Nashville.gov, *Metro Holidays* (the holidays when Convenience Centers close): <https://www.nashville.gov/departments/government/holidays>
+- Nashville.gov (Waste Services), *Curbside Trash and Recycling Services* (updated Oct 19, 2026; holiday pickups move to a Monday): <https://www.nashville.gov/departments/waste-services/trash-and-recycling-services>
 
 </div>

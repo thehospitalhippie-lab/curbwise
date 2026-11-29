@@ -8,12 +8,14 @@ item_label: Bulk trash & curbside pickup
 summary: Call the Sheriff's Office for curbside pickup; cart rules and holiday dates
 eyebrow: Nashville · Bulk trash & curbside pickup
 lede: Metro's curbside service takes bagged trash in your cart, recycling every other week, and brush four times a year. For couches, mattresses and other big items, schedule a curbside pickup with the Sheriff's Office or take them to a Convenience Center.
-updated: 2026-11-28
+updated: 2026-11-29
 order: 8
 ---
 
 <div class="answer" markdown="1">
-**Quick answer:** Metro's trash crews don't pick up couches, mattresses, appliances or other bulky items, and they won't take bags or boxes left beside your cart. For a curbside pickup, Metro points you to the **Davidson County Sheriff's Office**: call **615-880-3897** to schedule one. Or take big items to a **Convenience Center**, where 1 bulk item plus 3 bags of trash is **free** once a day (mattresses cost **{{ fee('mattress')['fee'] }}**). Brush and leaves have their own curbside pickup four times a year.
+**Does Nashville offer free bulk pickup?** Not from Metro's trash crews. For curbside pickup, Metro sends you to the **Davidson County Sheriff's Office**: call **615-880-3897** to schedule a pickup at your front curb. The Sheriff's pages we read don't say whether it costs anything, so ask when you call. For a free option you can count on, any **Convenience Center** takes 1 bulk item plus 3 bags of trash **free** once a day.
+
+Mattresses, tires on rims and construction debris aren't part of that free load. Mattresses and box springs cost **{{ fee('mattress')['fee'] }}** at East, Ezell Pike or Omohundro. Metro won't take bags or boxes left beside your cart, and brush and leaves have their own curbside pickup four times a year.
 </div>
 
 ## What Metro picks up at the curb
@@ -119,7 +121,7 @@ Metro updated its holiday schedule for the rest of 2026. When a holiday lands on
 
 Convenience Centers close on Metro holidays. Through New Year's, they're closed Dec 24 and 25 and Jan 1.
 
-Questions: call Waste Services at 615-862-5000, or contact [hubNashville](https://hub.nashville.gov) online or at 311.
+Questions: call Waste Services at 615-862-5000, or contact [hubNashville](https://hub.nashville.gov) online or at 311. Not sure where something goes? Metro says to search the Waste Wizard in the Nashville Waste and Recycling app, or call 615-924-2633.
 
 {{ haul_away() }}
 
@@ -133,9 +135,9 @@ Questions: call Waste Services at 615-862-5000, or contact [hubNashville](https:
 - Nashville.gov (Waste Services), *Household Hazardous Waste Collection* (updated Apr 22, 2026; gasoline and motor oil taken free at East and Ezell Pike): <https://www.nashville.gov/departments/waste-services/convenience-centers/household-hazardous-waste>
 - Nashville.gov (Waste Services), *Curbside Trash and Recycling Services* (updated Oct 19, 2026; who gets service, cart rules, extra carts, items outside carts, holiday schedule): <https://www.nashville.gov/departments/waste-services/trash-and-recycling-services>
 - Nashville.gov (Waste Services), *Curbside Trash Collection Guidelines* (updated July 9, 2025; brown cart, what's banned from trash): <https://www.nashville.gov/departments/waste-services/trash-and-recycling-services/trash-guidelines>
-- Nashville.gov (Waste Services), *Recycling and Waste Items Convenience Center Services* (fees, rules and requirements; updated Nov 10, 2026): <https://www.nashville.gov/departments/waste-services/convenience-centers>
+- Nashville.gov (Waste Services), *Recycling and Waste Items Convenience Center Services* (fees, rules and requirements, and the Waste Wizard or 615-924-2633 if you're not sure where something goes; updated Nov 10, 2026): <https://www.nashville.gov/departments/waste-services/convenience-centers>
 - Nashville.gov (Waste Services), *Recycling Drop-off Site and Convenience Center Hours and Locations* (updated Oct 21, 2026): <https://www.nashville.gov/departments/waste-services/convenience-centers/hours-and-locations>
-- Nashville.gov (Waste Services), *Electronic Waste Recycling* (TVs and electronics): <https://www.nashville.gov/departments/waste-services/convenience-centers/electronic-waste-recycling>
+- Nashville.gov (Waste Services), *Electronic Waste Recycling* (updated Sept 18, 2025; TVs and electronics): <https://www.nashville.gov/departments/waste-services/convenience-centers/electronic-waste-recycling>
 - Nashville.gov (Waste Services), *Collection Calendar and Waste Wizard* (updated Oct 9, 2026; the app): <https://www.nashville.gov/departments/waste-services/trash-and-recycling-services/recycling-app>
 - Nashville.gov (Waste Services), *New Schedule for Trash and Recycling Collection Begins in February 2026* (Jan 8, 2026): <https://www.nashville.gov/departments/waste-services/news/new-schedule-trash-and-recycling-collection-begins-february-2026>
 - Nashville.gov, *Metro Holidays* (Convenience Center closure dates): <https://www.nashville.gov/departments/government/holidays>
