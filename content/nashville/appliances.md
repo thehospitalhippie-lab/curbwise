@@ -13,7 +13,7 @@ order: 3
 ---
 
 <div class="answer" markdown="1">
-**Quick answer:** Take it to any Convenience Center. Metro recycles appliances as **scrap metal**, and **one bulk item (or up to three bags) is free**. Working appliances can go to a ReStore. **Can't haul it?** Call the Davidson County Sheriff's Office at **615-880-3897** to schedule a curbside pickup, and take the doors off a fridge or freezer before you set it out. Metro says scrap metal picked up at the curb isn't recycled.
+**Quick answer:** Take it to any Convenience Center. Metro recycles appliances as **scrap metal**, and **one bulk item (or up to three bags) is free**. Working appliances can go to a ReStore. **Can't haul it?** Call the Davidson County Sheriff's Office at **615-880-3897** to schedule a curbside pickup (**free** for Davidson County residents), and take the doors off a fridge or freezer before you set it out. Metro says scrap metal picked up at the curb isn't recycled.
 </div>
 
 ## Free: recycle it as scrap metal
@@ -32,7 +32,7 @@ Metro's examples include refrigerators, ovens and ranges, washers and dryers, di
 Metro's bulky item page says to contact the **Davidson County Sheriff's Office** for curbside pickup of bulky items. The Sheriff's list includes refrigerators, freezers, ranges, washers and dryers, water heaters, microwave ovens and air conditioners. Dishwashers aren't on its list, so ask when you call.
 
 - **Call 615-880-3897** to schedule. You'll be asked to list the items and give the address, a phone number and the resident's name. The homeowner or tenant has to make the request.
-- **Cost:** the Sheriff's pages we read don't mention a fee, so ask when you call.
+- **Cost:** free for Davidson County residents, the Sheriff's 2026 bulk pickup flyer says.
 - **Front curb, by 6:30 a.m.** Crews have up to seven business days from the date you're given (weekends and holidays don't count), so ask when to set it out.
 - **Fridge or freezer? Take the doors off before you set it out.** It could sit at the curb for days, and the U.S. Consumer Product Safety Commission warns that children can suffocate inside old refrigerators. If a door won't come off, the CPSC says to chain and padlock it shut.
 - **Ask about refrigerant.** The U.S. Environmental Protection Agency says whoever finally disposes of a fridge, freezer or AC unit is responsible for recovering its refrigerant, so ask how it's handled when you call.
@@ -59,6 +59,7 @@ Ask the store whether delivery includes haul-away of the old one. It often costs
 - Nashville.gov (Waste Services), *Recycling and Waste Items Convenience Center Services* (updated Nov 10, 2026; fees, rules and requirements): <https://www.nashville.gov/departments/waste-services/convenience-centers>
 - Nashville.gov (Waste Services), *Recycling Drop-off Site and Convenience Center Hours and Locations* (updated Oct 21, 2026): <https://www.nashville.gov/departments/waste-services/convenience-centers/hours-and-locations>
 - Davidson County Sheriff's Office, *Bulk Item Removal* (appliances on its list, front curb by 6:30 a.m., up to seven business days, who can ask, complexes): <https://sheriff.nashville.gov/bulk-item-removal/>
+- Davidson County Sheriff's Office, *Bulk Pick-Up flyer* (2026, posted on its Bulk Item Removal page; free of charge for Davidson County residents): <https://sheriff.nashville.gov/wp-content/uploads/Bulk-Pick-Up-Flyer-20262-scaled-1.png>
 - Davidson County Sheriff's Office, *Contact the Nashville / Davidson County Sheriff's Office* (call 615-880-3897 for bulk item removal): <https://sheriff.nashville.gov/contact-the-nashville-davidson-county-sheriffs-office/>
 - U.S. Consumer Product Safety Commission, *CPSC Warns About Children Suffocating In Old Unused Refrigerators* (June 21, 1984; take off the doors, or chain and padlock a door that won't come off): <https://www.cpsc.gov/Newsroom/News-Releases/1984/CPSC-Warns-About-Children-Suffocating-In-Old-Unused-Referigerators>
 - U.S. EPA, *Appliance Disposal* (updated July 8, 2026; the final disposer is responsible for recovering refrigerant): <https://www.epa.gov/section608/appliance-disposal>

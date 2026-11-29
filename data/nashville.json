@@ -146,8 +146,8 @@
       "key": "curbside_bulk",
       "material": "Curbside pickup of bulky items (Davidson County Sheriff's Office)",
       "where": "Your home's front curb. Call 615-880-3897 to schedule",
-      "fee": "Ask when you call",
-      "limits": "The homeowner or tenant asks for it. Items at the front curb by 6:30 a.m.; crews have up to 7 business days. Crews can't go onto apartment, condo or townhome complexes, private roads, gated communities or businesses (in a complex, use the curb at the main entrance). Nothing in bags; no tires, glass, drywall, roofing, paint cans or hazardous items"
+      "fee": "Free",
+      "limits": "For Davidson County residents. The homeowner or tenant asks for it. Items at the front curb by 6:30 a.m.; crews have up to 7 business days. Crews can't go onto apartment, condo or townhome complexes, private roads, gated communities or businesses (in a complex, use the curb at the main entrance). Nothing in bags; no tires, glass, drywall, roofing, paint cans or hazardous items"
     },
     {
       "key": "trash_cart",
@@ -217,6 +217,10 @@
     {
       "title": "Davidson County Sheriff's Office: Bulk Item Removal (what crews pick up at the curb, and the rules)",
       "url": "https://sheriff.nashville.gov/bulk-item-removal/"
+    },
+    {
+      "title": "Davidson County Sheriff's Office: Bulk Pick-Up flyer (2026; free of charge for Davidson County residents)",
+      "url": "https://sheriff.nashville.gov/wp-content/uploads/Bulk-Pick-Up-Flyer-20262-scaled-1.png"
     },
     {
       "title": "Davidson County Sheriff's Office: Contact page (call 615-880-3897 for bulk item removal)",

@@ -13,7 +13,7 @@ order: 1
 ---
 
 <div class="answer" markdown="1">
-**Quick answer:** Take it to the East, Ezell Pike or Omohundro Convenience Center. It costs **{{ fee('mattress')['fee'] }}** for mattresses and box springs, up to {{ fee('mattress')['limits'] }}. Bring a Tennessee driver's license with a Davidson County address. **Can't haul it?** Call the Davidson County Sheriff's Office at **615-880-3897** to schedule a curbside pickup, but Metro says mattresses picked up at the curb aren't recycled.
+**Quick answer:** Take it to the East, Ezell Pike or Omohundro Convenience Center. It costs **{{ fee('mattress')['fee'] }}** for mattresses and box springs, up to {{ fee('mattress')['limits'] }}. Bring a Tennessee driver's license with a Davidson County address. **Can't haul it?** Call the Davidson County Sheriff's Office at **615-880-3897** to schedule a curbside pickup. It's **free** for Davidson County residents, but Metro says mattresses picked up at the curb aren't recycled.
 </div>
 
 ## Drop it off at a Convenience Center
@@ -32,7 +32,7 @@ Heads up: the free "3 bags plus 1 bulk item" visit **doesn't cover mattresses**.
 Metro's bulky item page says to contact the **Davidson County Sheriff's Office** for curbside pickup of bulky items, and mattresses and box springs are on the Sheriff's list.
 
 - **Call 615-880-3897** to schedule. You'll be asked to list the items and give the address, a phone number and the resident's name. The homeowner or tenant has to make the request.
-- **Cost:** the Sheriff's pages we read don't mention a fee, so ask when you call.
+- **Cost:** free for Davidson County residents, the Sheriff's 2026 bulk pickup flyer says.
 - **Front curb, by 6:30 a.m.** Crews have up to seven business days from the date you're given (weekends and holidays don't count), so ask when to set it out.
 - **Apartment, condo or townhome?** The crews can't go onto complex property, so the Sheriff's Office asks that items go at the front curb by the property's main entrance.
 - **It won't be recycled.** Metro says mattresses picked up at the curb aren't recycled. If you want yours recycled, take it to a Convenience Center.
@@ -61,6 +61,7 @@ Charities are picky about used mattresses. Most won't take one with stains or te
 - Nashville.gov (Waste Services), *Bulky Item Collection* (updated Nov 10, 2026; up to 4 mattresses and box springs a month, mattresses aren't recycled with curbside pickup but are at a Convenience Center, contact the Sheriff's Office for curbside pickup): <https://www.nashville.gov/departments/waste-services/convenience-centers/bulky-item-collection>
 - Nashville.gov (Waste Services), *Recycling Drop-off Site and Convenience Center Hours and Locations* (updated Oct 21, 2026): <https://www.nashville.gov/departments/waste-services/convenience-centers/hours-and-locations>
 - Davidson County Sheriff's Office, *Bulk Item Removal* (mattresses and box springs on its list, front curb by 6:30 a.m., up to seven business days, who can ask, complexes): <https://sheriff.nashville.gov/bulk-item-removal/>
+- Davidson County Sheriff's Office, *Bulk Pick-Up flyer* (2026, posted on its Bulk Item Removal page; free of charge for Davidson County residents): <https://sheriff.nashville.gov/wp-content/uploads/Bulk-Pick-Up-Flyer-20262-scaled-1.png>
 - Davidson County Sheriff's Office, *Contact the Nashville / Davidson County Sheriff's Office* (call 615-880-3897 for bulk item removal): <https://sheriff.nashville.gov/contact-the-nashville-davidson-county-sheriffs-office/>
 - Metro Nashville Waste Services, *Nashville Area Recycling Service Providers* (2026, PDF; Springback under mattresses): <https://www.nashville.gov/sites/default/files/2026-10/RecyclingServiceProviders2026.pdf>
 

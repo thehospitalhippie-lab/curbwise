@@ -13,9 +13,9 @@ order: 8
 ---
 
 <div class="answer" markdown="1">
-**Does Nashville offer free bulk pickup?** Not from Metro's trash crews. For curbside pickup, Metro sends you to the **Davidson County Sheriff's Office**: call **615-880-3897** to schedule a pickup at your front curb. The Sheriff's pages we read don't say whether it costs anything, so ask when you call. For a free option you can count on, any **Convenience Center** takes 1 bulk item plus 3 bags of trash **free** once a day.
+**Does Nashville offer free bulk pickup?** Yes, for Davidson County residents, but not from Metro's trash crews. The **Davidson County Sheriff's Office** picks up bulky items at your front curb **free of charge**: call **615-880-3897** to schedule. If you'd rather drop things off, any **Convenience Center** takes 1 bulk item plus 3 bags of trash **free** once a day.
 
-Mattresses, tires on rims and construction debris aren't part of that free load. Mattresses and box springs cost **{{ fee('mattress')['fee'] }}** at East, Ezell Pike or Omohundro. Metro won't take bags or boxes left beside your cart, and brush and leaves have their own curbside pickup four times a year.
+At a center, mattresses, tires on rims and construction debris aren't part of the free load, and mattresses and box springs cost **{{ fee('mattress')['fee'] }}** at East, Ezell Pike or Omohundro. Metro won't take bags or boxes left beside your cart, and brush and leaves have their own curbside pickup four times a year.
 </div>
 
 ## What Metro picks up at the curb
@@ -40,7 +40,7 @@ Metro's curbside trash and recycling service is for **single-family homes in the
 Metro's bulky item page says to contact the Davidson County Sheriff's Office for curbside pickup of bulky items. Here's how the Sheriff's Office says it works.
 
 - **Call 615-880-3897 to schedule.** The Sheriff's contact page says you don't need to fill out its contact form for this. When you call, you'll be asked to list your items and give the address, a phone number and the resident's name.
-- **Cost:** the Sheriff's pages we read don't mention a fee, so ask when you call.
+- **Cost:** free for Davidson County residents, the Sheriff's 2026 bulk pickup flyer says.
 - **The homeowner or tenant** has to make the request, for items from their own home.
 - **Front curb only.** Items need to be at the curb in front of your home by 6:30 a.m. You'll get a date for the pickup, and crews have up to seven business days from that date to come (weekends and holidays don't count), so ask when to set things out.
 - **Apartment, condo or townhome?** The Sheriff's crews can't go onto private property such as apartment, condo and townhome complexes, private roads, gated communities or business properties. If you live in an apartment, condo or townhome, the Sheriff's Office asks that you put items at the front curb by the property's main entrance.
@@ -131,6 +131,7 @@ Questions: call Waste Services at 615-862-5000, or contact [hubNashville](https:
 
 - Nashville.gov (Waste Services), *Bulky Item Collection* (updated Nov 10, 2026; bulky items go to a Convenience Center, contact the Sheriff's Office for curbside pickup, scrap metal and mattresses aren't recycled with curbside pickup, free scrap metal limit): <https://www.nashville.gov/departments/waste-services/convenience-centers/bulky-item-collection>
 - Davidson County Sheriff's Office, *Bulk Item Removal* (what its crews take and won't take, front curb by 6:30 a.m., up to seven business days, who can ask, complexes, private roads, gated communities and businesses, evictions): <https://sheriff.nashville.gov/bulk-item-removal/>
+- Davidson County Sheriff's Office, *Bulk Pick-Up flyer* (2026, posted on its Bulk Item Removal page; free of charge for Davidson County residents): <https://sheriff.nashville.gov/wp-content/uploads/Bulk-Pick-Up-Flyer-20262-scaled-1.png>
 - Davidson County Sheriff's Office, *Contact the Nashville / Davidson County Sheriff's Office* (call 615-880-3897 for bulk item removal): <https://sheriff.nashville.gov/contact-the-nashville-davidson-county-sheriffs-office/>
 - Nashville.gov (Waste Services), *Household Hazardous Waste Collection* (updated Apr 22, 2026; gasoline and motor oil taken free at East and Ezell Pike): <https://www.nashville.gov/departments/waste-services/convenience-centers/household-hazardous-waste>
 - Nashville.gov (Waste Services), *Curbside Trash and Recycling Services* (updated Oct 19, 2026; who gets service, cart rules, extra carts, items outside carts, holiday schedule): <https://www.nashville.gov/departments/waste-services/trash-and-recycling-services>
