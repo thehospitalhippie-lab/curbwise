@@ -9,6 +9,10 @@ Layout:
 
 Front matter keys: title, description, path, kind (guide|page), city, item_label,
 summary, eyebrow, lede, updated, order.
+Optional city keys (data/<city>.json), each falling back to Nashville's wording:
+order (nav/home order), source_name (guide byline), hub_lede, hub_card,
+centers_heading, hub_notes (list of plain sentences), map_url + map_label,
+not_accepted_heading.
 Jinja helpers inside Markdown: url(path), fee(key) -> dict, fee_text(key),
 centers(*keys) -> HTML list, haul_away() -> HTML box, hub_url().
 """
@@ -66,10 +70,11 @@ def main():
         site["site_url"] = args.site_url
     base = site.get("base_path", "").rstrip("/")
 
-    cities = {}
-    for f in sorted((ROOT / "data").glob("*.json")):
-        c = json.loads(f.read_text())
-        cities[c["slug"]] = c
+    # Cities sort by their optional "order" key (then slug), so the first city
+    # stays first in the nav and on the home page as new cities launch.
+    loaded = [json.loads(f.read_text()) for f in sorted((ROOT / "data").glob("*.json"))]
+    loaded.sort(key=lambda c: (int(c.get("order", 99)), c["slug"]))
+    cities = {c["slug"]: c for c in loaded}
 
     current = {"page": "/", "city": None}
 

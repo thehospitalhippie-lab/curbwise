@@ -3,7 +3,7 @@
 <section class="page-head wrap">
   <p class="eyebrow">{{ city.name }} · {{ city.county }}</p>
   <h1>{{ page.title }}</h1>
-  <p class="lede">Most big or tricky items go to one of {{ city.name }}'s four Convenience Centers. Here's where they are, what each takes, what it costs, and what to bring.</p>
+  <p class="lede">{% if city.hub_lede %}{{ city.hub_lede }}{% else %}Most big or tricky items go to one of {{ city.name }}'s four Convenience Centers. Here's where they are, what each takes, what it costs, and what to bring.{% endif %}</p>
 </section>
 
 <section class="wrap section">
@@ -17,11 +17,13 @@
 
 <section class="wrap section two-col">
   <div>
-    <h2>The four Convenience Centers</h2>
+    <h2>{% if city.centers_heading %}{{ city.centers_heading }}{% else %}The four Convenience Centers{% endif %}</h2>
     <ul class="centers">
       {% for c in city.centers %}<li><strong>{{ c.name }}</strong> — {{ c.address }}</li>{% endfor %}
     </ul>
-    <p><strong>Hours:</strong> {{ city.hours }}</p>
+    {% for n in city.hub_notes or [] %}<p>{{ n }}</p>
+    {% endfor %}{% if city.map_url %}<p><a href="{{ city.map_url }}" rel="noopener">{{ city.map_label or 'Map of every center' }}</a></p>
+    {% endif %}<p><strong>Hours:</strong> {{ city.hours }}</p>
   </div>
   <div class="callout">
     <h2>Before you load the car</h2>
@@ -39,7 +41,7 @@
       </tbody>
     </table>
   </div>
-  <h3>Not accepted at any center</h3>
+  <h3>{% if city.not_accepted_heading %}{{ city.not_accepted_heading }}{% else %}Not accepted at any center{% endif %}</h3>
   <p class="muted">{{ city.not_accepted | join(' · ') }}</p>
   <p>Questions: call the {{ city.authority }} at <a href="tel:{{ city.phone | replace('-', '') }}">{{ city.phone }}</a>.</p>
 </section>

@@ -62,6 +62,14 @@
     "/nashville/cooking-oil/": {
       "title": "Cooking Oil & Grease Disposal in Nashville | Curbwise",
       "description": "Never pour grease down the drain. How Metro says to trash small amounts, and where to drop off fryer oil free in Nashville. Save your pipes."
+    },
+    "/murfreesboro/": {
+      "title": "Rutherford County Convenience Centers: Hours & Rules",
+      "description": "Rutherford County Convenience Center hours, limits and rules for Murfreesboro, Smyrna and La Vergne, plus where mattresses and tires go. Plan your trip."
+    },
+    "/murfreesboro/mattress/": {
+      "title": "Mattress Disposal in Murfreesboro: $25 Recycling | Curbwise",
+      "description": "Rutherford County now recycles mattresses: $25 each at the Leanna, Smyrna or Rockvale center or the Transfer Station. See hours and what to bring."
     }
   }
 }

@@ -2,7 +2,7 @@
 {% block content %}
 <section class="hero">
   <div class="wrap">
-    <p class="eyebrow">Nashville first · more cities coming</p>
+    <p class="eyebrow">{% for slug, c in cities.items() %}{{ c.name }} · {% endfor %}more cities coming</p>
     <h1>How to get rid of anything: the cheap way, the free way, the fast way.</h1>
     <p class="lede">Mattresses, couches, fridges, TVs, old paint, worn-out tires. Curbwise turns your city's official rules into plain answers: where it goes, what it costs, and what to bring.</p>
   </div>
@@ -21,7 +21,7 @@
     {% endfor %}
     <a class="item-card item-card-hub" href="{{ url('/' ~ slug ~ '/') }}">
       <span class="item-label">Everything else</span>
-      <span class="item-summary">All four Convenience Centers, hours, fees and rules</span>
+      <span class="item-summary">{% if c.hub_card %}{{ c.hub_card }}{% else %}All four Convenience Centers, hours, fees and rules{% endif %}</span>
     </a>
   </div>
 </section>

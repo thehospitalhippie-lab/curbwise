@@ -1,0 +1,185 @@
+{
+  "slug": "murfreesboro",
+  "name": "Murfreesboro",
+  "state": "TN",
+  "county": "Rutherford County",
+  "order": 2,
+  "source_name": "Rutherford County",
+  "authority": "Rutherford County Solid Waste Department",
+  "phone": "615-898-7739",
+  "last_checked": "2026-11-30",
+  "hub_lede": "Rutherford County, which includes Murfreesboro, Smyrna and La Vergne, runs 14 Convenience Centers for its residents' household trash, recycling and bulky items. Here's where to go, what each place takes, what it costs, and what to bring.",
+  "hub_card": "Rutherford County's Convenience Centers, hours, fees and rules",
+  "centers_heading": "Where to go",
+  "hub_notes": [
+    "Every Convenience Center takes bagged household trash and recycling, plus up to 3 bulk items a day. Leanna, Smyrna and Rockvale are the centers that take mattresses for recycling, and the county's disposal page says they take electronics too.",
+    "Heads up: the county's recycling page says the centers don't take paint, TVs, computers or fluorescent bulbs, while its disposal page lists Leanna, Smyrna and Rockvale for electronics and Leanna for oil-based paint and fluorescent tubes. Call 615-898-7739 to confirm before a trip for those.",
+    "The county landfill on Landfill Road (not the Middle Point Landfill) takes only brush and tires. Construction debris and commercial waste go to the Transfer Station there.",
+    "The county's Haley Road Electronic Waste & Recycle Center is closed for remodeling, and the county says it will announce when Haley Road takes all recycling again.",
+    "Live inside Murfreesboro city limits? The county says to take questions about your garbage collection or trash cart to Murfreesboro Solid Waste: (615) 893-3681."
+  ],
+  "map_url": "https://storymaps.arcgis.com/stories/c1cb9c490de94a3c9983ea97a3248e16",
+  "map_label": "Find the closest of the 14 centers on the county's map",
+  "not_accepted_heading": "Not accepted at the Convenience Centers",
+  "centers": [
+    {
+      "key": "leanna",
+      "name": "Leanna Convenience Center",
+      "address": "4303 Sulphur Springs Rd, Murfreesboro, TN"
+    },
+    {
+      "key": "smyrna",
+      "name": "Smyrna Convenience Center",
+      "address": "112 G St, Smyrna, TN 37167"
+    },
+    {
+      "key": "rockvale",
+      "name": "Rockvale Convenience Center",
+      "address": "9002 Rockvale Rd, Rockvale, TN 37153"
+    },
+    {
+      "key": "transfer",
+      "name": "Rutherford County Landfill and Transfer Station",
+      "address": "6025 Landfill Rd, Murfreesboro, TN 37130"
+    }
+  ],
+  "hours": "Convenience Centers: Tuesday, Wednesday and Friday, 9:30 a.m.–5 p.m.; Saturday and Sunday, 7:30 a.m.–3 p.m. (Sundays are for household garbage and recycling only). Closed Mondays, Thursdays and holidays. Transfer Station: Monday–Friday, 4 a.m.–4 p.m. (residents are asked to come 6 a.m.–2 p.m.); Saturday, 6 a.m.–noon. Landfill (brush and tires): Monday–Friday, 7 a.m.–2:45 p.m., closed on county holidays.",
+  "rules": [
+    "The centers are for Rutherford County residents and household waste only. No commercial waste.",
+    "One visit a day, up to about one level pickup-truck load of household trash.",
+    "Bulk items: up to 3 a day, and none on Sundays. On Sundays the centers take only household garbage and recycling.",
+    "Separate your recycling from your trash before you arrive, and wait your turn in line at the compactors.",
+    "You unload your own load. The open-top containers stand about 6 feet tall, so bring help if you need it.",
+    "Trailers can be up to 10 feet long, and the center will take the load on the trailer or the truck, not both. No box trucks, ever.",
+    "Fridges, freezers and air conditioners must be intact and free of contaminants. If yours is going to be recycled, don't remove the Freon or the compressor.",
+    "No dumping when a center is closed. Centers close on New Year's Day, Presidents' Day, Easter Sunday, Memorial Day, Juneteenth, Independence Day, Labor Day, Veterans Day, Thanksgiving, Christmas Eve and Christmas Day, and the county posts other closures on its Solid Waste News page."
+  ],
+  "fees": [
+    {
+      "key": "household",
+      "material": "Bagged household trash and recycling",
+      "where": "Every Convenience Center",
+      "fee": "No fee listed",
+      "limits": "1 visit a day, up to about a level pickup-truck load of household trash"
+    },
+    {
+      "key": "bulk",
+      "material": "Bulk items: couches, chairs, other furniture, household or garage contents",
+      "where": "Every Convenience Center",
+      "fee": "No fee listed",
+      "limits": "3 items a day, not on Sundays. Since Aug 1, 2026, the county requires mattresses and box springs to be recycled at the sites in the next row"
+    },
+    {
+      "key": "mattress",
+      "material": "Mattresses and box springs (recycled)",
+      "where": "Leanna, Smyrna or Rockvale Convenience Center, or the Transfer Station scale at the county landfill",
+      "fee": "$25 each",
+      "limits": "$25 for each mattress and each box spring, paid to Spring Back Recycling, the county's recycling partner. At the Transfer Station, pay by credit or debit card. You unload it yourself"
+    },
+    {
+      "key": "electronics",
+      "material": "Electronics: computers, laptops, phones, tablets, TVs, monitors, game consoles, cords",
+      "where": "Leanna, Smyrna, Rockvale",
+      "fee": "Free",
+      "limits": "Rutherford County residents, per the county's disposal page (see the heads-up above). No standalone household, tool or lithium-ion batteries, no damaged or swollen batteries, light bulbs, medical devices or large appliances"
+    },
+    {
+      "key": "oil_paint",
+      "material": "Oil-based paint",
+      "where": "Leanna",
+      "fee": "No fee listed",
+      "limits": "Call to confirm first (see the heads-up above). Latex paint doesn't go here: let it dry out, then put it in your household trash"
+    },
+    {
+      "key": "fluorescent",
+      "material": "Fluorescent tubes",
+      "where": "Leanna",
+      "fee": "No fee listed",
+      "limits": "4-foot and 8-foot tubes. Call to confirm first (see the heads-up above)"
+    },
+    {
+      "key": "cooking_oil",
+      "material": "Used cooking oil",
+      "where": "Smyrna, Walter Hill, Marshall Knob",
+      "fee": "No fee listed",
+      "limits": "Rutherford County residents"
+    },
+    {
+      "key": "donations",
+      "material": "Gently used clothing and home goods (donated to AMVETS)",
+      "where": "All 14 Convenience Centers",
+      "fee": "Donation",
+      "limits": "Smyrna and Sand Hill also have staffed areas for furniture and other household goods"
+    },
+    {
+      "key": "tires",
+      "material": "Tires, off the rim",
+      "where": "Rutherford County Landfill, 6025 Landfill Rd",
+      "fee": "$2 per tire",
+      "limits": "Monday–Friday, 7 a.m.–2:45 p.m. Count your tires before you arrive. For a large load, the county points to Liberty Tire: (404) 355-0547"
+    },
+    {
+      "key": "brush",
+      "material": "Brush",
+      "where": "Rutherford County Landfill, 6025 Landfill Rd",
+      "fee": "$30 a ton",
+      "limits": "Monday–Friday, 7 a.m.–2:45 p.m. Paper bags of trimmings aren't accepted. Yard waste and brush can also go to the Murfreesboro Mulch Facility, 4765 Florence Rd"
+    },
+    {
+      "key": "transfer",
+      "material": "Transfer Station loads, including construction debris and commercial waste",
+      "where": "Transfer Station, 6025 Landfill Rd",
+      "fee": "$50 under 1,000 lb (call to confirm)",
+      "limits": "The county's page lists cash rates effective July 1, 2026 ($50 flat under 1,000 lb; $104.50 flat for 1,000–1,999 lb; $104.50 a ton, prorated, from 1 ton up) but still calls the cash gate rate $95 a ton, so call 615-898-7739 to confirm. Hard hats and high-visibility clothing are required inside"
+    }
+  ],
+  "not_accepted": [
+    "Construction and demolition debris (take it to the Transfer Station)",
+    "Commercial waste",
+    "Yard waste and brush",
+    "Propane and gas tanks",
+    "Flammable fuels and oils",
+    "Light ballasts",
+    "Bulk items on Sundays",
+    "Box trucks"
+  ],
+  "sources": [
+    {
+      "title": "Rutherford County Solid Waste: Where to Dispose (household trash, bulk items, mattress recycling, electronics, paint, cooking oil, donations)",
+      "url": "https://rutherfordcountytn.gov/waste-disposal"
+    },
+    {
+      "title": "Rutherford County Solid Waste: Recycling (Convenience Center hours, rules and holiday closures)",
+      "url": "https://rutherfordcountytn.gov/recycling"
+    },
+    {
+      "title": "Rutherford County Solid Waste: Solid Waste (center and Transfer Station hours, Sunday rule)",
+      "url": "https://rutherfordcountytn.gov/solidwaste"
+    },
+    {
+      "title": "Rutherford County Solid Waste: Transfer Station (hours, rates, mattress recycling, safety gear)",
+      "url": "https://rutherfordcountytn.gov/transfer_station"
+    },
+    {
+      "title": "Rutherford County Solid Waste: Brush and Tires (Rutherford County Landfill)",
+      "url": "https://rutherfordcountytn.gov/landfill"
+    },
+    {
+      "title": "Rutherford County Solid Waste: Haley Road Electronic Waste & Recycle Center (closed for remodeling)",
+      "url": "https://rutherfordcountytn.gov/haley-road"
+    },
+    {
+      "title": "Rutherford County Solid Waste: News & Notices (holiday closures and center notices)",
+      "url": "https://rutherfordcountytn.gov/solid-waste-news"
+    }
+  ],
+  "haul_away": [
+    {
+      "name": "LoadUp",
+      "blurb": "Book online with an upfront price; pickup from inside your home or outside.",
+      "url": "https://goloadup.com/murfreesboro/bulk-item-pickup/",
+      "affiliate": false,
+      "checked": "2026-11-30"
+    }
+  ]
+}
