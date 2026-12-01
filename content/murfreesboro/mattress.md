@@ -59,7 +59,7 @@ The county says to take questions about your city garbage collection or trash ca
 
 ## On the same trip
 
-- **Couches, chairs and other furniture:** up to 3 bulk items a day at any of the 14 Convenience Centers, but not on Sundays.
+- **Couches, chairs and other furniture:** up to 3 bulk items a day at any of the 14 Convenience Centers, but not on Sundays. Our [couch and furniture guide]({{ url('/murfreesboro/couch-furniture/') }}) has the details.
 - **Electronics:** the county's disposal page says Leanna, Smyrna and Rockvale take computers, phones, TVs and other electronics free from Rutherford County residents. Its recycling page says the centers don't take TVs or computers, so call 615-898-7739 before you bring any.
 - **Clothes and home goods in good shape:** every Convenience Center takes donations of gently used clothing and home goods for AMVETS.
 

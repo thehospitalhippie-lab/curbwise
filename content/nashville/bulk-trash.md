@@ -115,7 +115,6 @@ Pickup days changed the week of February 2, 2026, when Metro moved trash and rec
 
 Metro updated its holiday schedule for the rest of 2026. When a holiday lands on your pickup day, your cart is picked up on a Monday instead:
 
-- **Thanksgiving week:** Thursday routes are picked up **Monday, Nov 30**.
 - **Christmas, Friday, Dec 25:** Friday routes are picked up **Monday, Dec 28**. Thursday, Dec 24 is a normal pickup day.
 - **New Year's Day, Friday, Jan 1, 2027:** Friday routes are picked up **Monday, Jan 4**.
 
