@@ -36,7 +36,7 @@ Metro's trash crews won't take furniture left at the curb, but Metro's bulky ite
 - **Cost:** free for Davidson County residents, the Sheriff's 2026 bulk pickup flyer says.
 - **Front curb, by 6:30 a.m.** Crews have up to seven business days from the date you're given (weekends and holidays don't count), so ask when to set things out.
 - **No glass or mirrored items, and nothing in bags.** A mirror can go to a Convenience Center instead.
-- **Apartment, condo or townhome?** The crews can't go onto complex property, so the Sheriff's Office asks that items go at the front curb by the property's main entrance.
+- **Apartment, condo or townhome?** The crews can't go onto complex property, so the Sheriff's Office asks that items go at the front curb by the property's main entrance. Our [renters guide]({{ url('/nashville/apartment-renters/') }}) has more for apartment and condo moves.
 
 Only put furniture out once you have a pickup date. Our [curbside pickup guide]({{ url('/nashville/bulk-trash/') }}) has the Sheriff's full list and rules.
 

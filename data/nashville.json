@@ -6,7 +6,7 @@
   "order": 1,
   "authority": "Nashville Department of Waste Services",
   "phone": "615-862-5000",
-  "last_checked": "2026-11-29",
+  "last_checked": "2026-12-02",
   "centers": [
     {
       "key": "anderson",
@@ -33,7 +33,7 @@
   "rules": [
     "Bring a Tennessee driver's license that shows a Davidson County address.",
     "You unload your own load.",
-    "Household (residential) material only — no commercial waste, and no vehicles with commercial advertising or commercial tags.",
+    "Household (residential) material only — no commercial waste, and no waste brought in a commercial vehicle (including any vehicle with commercial advertising) or a vehicle with commercial tags.",
     "Household trash must be bagged.",
     "Payment: cash (not at Omohundro), check, or card. Cards carry a 2.8% fee, minimum $1.95. Prices are set by Metro and aren't negotiable."
   ],
@@ -49,6 +49,13 @@
       "key": "recycling",
       "material": "Recycling and compost drop-off",
       "where": "All four centers",
+      "fee": "Free",
+      "limits": "1 visit a day"
+    },
+    {
+      "key": "foam",
+      "material": "Foam recycling: food-service foam and foam packaging",
+      "where": "East",
       "fee": "Free",
       "limits": "1 visit a day"
     },
@@ -120,7 +127,7 @@
       "material": "Anything else, under 1 cubic yard",
       "where": "All four centers",
       "fee": "$10",
-      "limits": "Up to 2 visits a day; load can't exceed the truck bed"
+      "limits": "Up to 2 visits a day; the load can't be piled higher than the top of the truck bed"
     },
     {
       "key": "volume_large",

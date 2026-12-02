@@ -31,7 +31,7 @@ Metro's curbside trash and recycling service is for **single-family homes in the
 ### Outside the USD, or in an apartment?
 
 - **Outside the USD:** Metro doesn't collect household trash, so you'll need to hire a private hauler. Metro requires private haulers to offer recycling to their trash customers, so ask for it. In a satellite city such as Belle Meade or Berry Hill? Ask your city what it offers.
-- **Apartments and other multi-family buildings:** ask your property manager about trash and recycling. Inside the USD, Metro provides dumpster service to a complex if the owner or manager asks for it.
+- **Apartments and other multi-family buildings:** ask your property manager about trash and recycling. Inside the USD, Metro provides dumpster service to a complex if the owner or manager asks for it. Moving furniture out of an apartment? See our [renters guide]({{ url('/nashville/apartment-renters/') }}).
 - **Either way,** you can still take household waste to the Convenience Centers. Bring a Tennessee driver's license showing a Davidson County address.
 - **Not sure which district you're in?** Call Waste Services at 615-862-5000 to confirm.
 
