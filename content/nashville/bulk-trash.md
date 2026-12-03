@@ -84,6 +84,7 @@ Recycling carts are {{ fee('recycling_cart')['fee'] | lower }}, and you can have
 - **Couches, chairs, dressers and tables:** one piece is free with your daily free visit. See [couches and furniture]({{ url('/nashville/couch-furniture/') }}).
 - **Mattresses and box springs:** {{ fee_text('mattress') }}. Metro recycles the ones dropped off at a center. See [mattresses]({{ url('/nashville/mattress/') }}).
 - **Fridges, washers, stoves and other appliances:** Metro recycles them as scrap metal, and one item (or up to three bags of scrap metal) is free. See [appliances]({{ url('/nashville/appliances/') }}), and read it first for fridges and freezers.
+- **Hot tubs, pianos and exercise equipment:** the Sheriff's crews take exercise equipment and a hot tub in two pieces, and Metro recycles sporting equipment as scrap metal. Pianos aren't named on either list. See [hot tubs, pianos and exercise equipment]({{ url('/nashville/hot-tub-piano-exercise-equipment/') }}).
 - **TVs and electronics:** {{ fee_text('electronics') }}. See [TVs and electronics]({{ url('/nashville/electronics-tvs/') }}).
 - **Tires:** without rims, {{ fee_text('tires') }}. On rims, {{ fee_text('tires_rims') }}. See [tires]({{ url('/nashville/tires/') }}).
 - **Oil-based paint and household chemicals:** {{ fee_text('hhw') }}. See [paint and chemicals]({{ url('/nashville/paint-chemicals/') }}).

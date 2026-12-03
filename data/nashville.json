@@ -6,7 +6,7 @@
   "order": 1,
   "authority": "Nashville Department of Waste Services",
   "phone": "615-862-5000",
-  "last_checked": "2026-12-02",
+  "last_checked": "2026-12-03",
   "centers": [
     {
       "key": "anderson",
@@ -44,6 +44,13 @@
       "where": "All four centers",
       "fee": "Free",
       "limits": "1 visit a day. Excludes mattresses, tires with rims, and construction debris"
+    },
+    {
+      "key": "scrap_metal",
+      "material": "Scrap metal: appliances, grills, lawn care and sporting equipment (Metro recycles it)",
+      "where": "Convenience Centers",
+      "fee": "Free",
+      "limits": "1 bulk item or up to 3 trash bags. Metro doesn't say which centers, so call to confirm"
     },
     {
       "key": "recycling",
