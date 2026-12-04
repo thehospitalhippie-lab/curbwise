@@ -76,7 +76,7 @@ If your cart is full every week, you can get **one extra trash cart for {{ fee('
 
 ### 3. Recycle more of it
 
-Recycling carts are {{ fee('recycling_cart')['fee'] | lower }}, and you can have up to two. Request one with [hubNashville's cart service form](https://hub.nashville.gov/s/request-type/a0ut0000000IlGWAA0/cart-service?language=en_US). The extra room helps with cardboard, which isn't allowed in your trash cart. Put boxes in your recycling cart, or take them to a Convenience Center or one of Metro's recycling drop-off sites.
+Recycling carts are {{ fee('recycling_cart')['fee'] | lower }}, and you can have up to two. Request one with [hubNashville's cart service form](https://hub.nashville.gov/s/request-type/a0ut0000000IlGWAA0/cart-service?language=en_US). The extra room helps with cardboard, which isn't allowed in your trash cart. Put boxes in your recycling cart, or take them to a Convenience Center or one of Metro's [recycling drop-off sites]({{ url('/nashville/recycling-drop-off/') }}).
 
 ## Where big items go
 
@@ -95,7 +95,7 @@ Recycling carts are {{ fee('recycling_cart')['fee'] | lower }}, and you can have
 Even if it fits, Metro bans these from curbside trash:
 
 - **Yard waste** (brush, leaves and grass clippings): save it for your next brush pickup, or drop it off free. See [yard waste]({{ url('/nashville/yard-waste/') }}).
-- **Cardboard:** use your recycling cart or a recycling drop-off site.
+- **Cardboard:** use your recycling cart or a [recycling drop-off site]({{ url('/nashville/recycling-drop-off/') }}).
 - **Electronics:** recycle them free at three Convenience Centers (see above).
 - **Construction debris:** hire a private hauler or have your contractor take it. Small DIY loads can go to Omohundro.
 - **Liquids, paint and chemicals:** no liquids in the trash. Let latex paint dry out before you toss the can. Oil-based paint and chemicals go to the free hazardous-waste drop-off.

@@ -6,7 +6,7 @@
   "order": 1,
   "authority": "Nashville Department of Waste Services",
   "phone": "615-862-5000",
-  "last_checked": "2026-12-03",
+  "last_checked": "2026-12-04",
   "centers": [
     {
       "key": "anderson",
@@ -54,7 +54,14 @@
     },
     {
       "key": "recycling",
-      "material": "Recycling and compost drop-off",
+      "material": "Recycling drop-off, glass bottles and jars included",
+      "where": "All four centers",
+      "fee": "Free",
+      "limits": "1 visit a day"
+    },
+    {
+      "key": "compost",
+      "material": "Food scraps and other compostable material",
       "where": "All four centers",
       "fee": "Free",
       "limits": "1 visit a day"
@@ -64,7 +71,7 @@
       "material": "Foam recycling: food-service foam and foam packaging",
       "where": "East",
       "fee": "Free",
-      "limits": "1 visit a day"
+      "limits": "1 visit a day. Rigid foam only: no packing peanuts or soft foam"
     },
     {
       "key": "electronics",
@@ -208,6 +215,18 @@
     {
       "title": "Nashville.gov: Convenience Center hours and locations (updated Oct 21, 2026)",
       "url": "https://www.nashville.gov/departments/waste-services/convenience-centers/hours-and-locations"
+    },
+    {
+      "title": "Nashville.gov: Drop-Off Recycling Services (updated Nov 10, 2026; what the recycling drop-off bins take)",
+      "url": "https://www.nashville.gov/departments/waste-services/drop-recycling-services"
+    },
+    {
+      "title": "Nashville.gov: Foam Recycling Drop-Off (updated Apr 20, 2026)",
+      "url": "https://www.nashville.gov/departments/waste-services/convenience-centers/foam-recycling-drop"
+    },
+    {
+      "title": "Nashville.gov: Drop-Off Composting (updated June 24, 2025)",
+      "url": "https://www.nashville.gov/departments/waste-services/composting-resources/dropoff"
     },
     {
       "title": "Nashville.gov: Household Hazardous Waste Collection (updated Apr 22, 2026)",
