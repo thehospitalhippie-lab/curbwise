@@ -6,7 +6,7 @@
   "order": 1,
   "authority": "Nashville Department of Waste Services",
   "phone": "615-862-5000",
-  "last_checked": "2026-12-04",
+  "last_checked": "2026-12-05",
   "centers": [
     {
       "key": "anderson",
@@ -107,6 +107,13 @@
       "where": "East, Ezell Pike",
       "fee": "Free",
       "limits": "Part of the hazardous-waste drop-off"
+    },
+    {
+      "key": "medicine",
+      "material": "Unused or expired medicine (Metro Nashville Police drop-off)",
+      "where": "Metro Nashville Police precincts and headquarters (10 locations, not the Convenience Centers)",
+      "fee": "No fee listed",
+      "limits": "Monday–Friday, 8 a.m.–4 p.m. Prescription, over-the-counter and pet medicine, inhalers, and liquids in leak-proof containers. No needles, thermometers, blood sugar equipment or IV bags"
     },
     {
       "key": "tires",
@@ -231,6 +238,10 @@
     {
       "title": "Nashville.gov: Household Hazardous Waste Collection (updated Apr 22, 2026)",
       "url": "https://www.nashville.gov/departments/waste-services/convenience-centers/household-hazardous-waste"
+    },
+    {
+      "title": "Nashville.gov (Metro Nashville Police): Safely Dispose of Unwanted Drugs (updated Mar 16, 2026; medicine drop-off at 10 police locations, weekday hours, what's accepted)",
+      "url": "https://www.nashville.gov/departments/police/support-services/evidence-storage/safely-dispose-unwanted-drugs"
     },
     {
       "title": "Nashville.gov: Electronic Waste Recycling (updated Sept 18, 2025)",

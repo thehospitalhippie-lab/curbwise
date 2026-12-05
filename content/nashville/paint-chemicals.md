@@ -65,8 +65,8 @@ These are Metro's tips for getting it there safely:
 ## What the drop-off won't take
 
 - **Latex or acrylic paint:** dry it out, as described above.
-- **Unused or expired medicine:** Metro Nashville Police takes it at 10 locations (its precincts and headquarters), weekdays 8 a.m.–4 p.m. It takes prescription, over-the-counter and pet medicines, inhalers, and liquids in leak-proof containers. It doesn't take needles, thermometers, blood sugar equipment or IV bags. (Mercury thermometers can go to the hazardous-waste drop-off.) Addresses are on the police department's page (see Sources).
-- **Needles:** Metro says you can put them in a red sharps container, or a 2-liter bottle with the lid on, and put that in your trash. Other medical waste isn't accepted at the drop-off.
+- **Unused or expired medicine:** Metro Nashville Police takes it at 10 locations (its precincts and headquarters), weekdays 8 a.m.–4 p.m. It takes prescription, over-the-counter and pet medicines, inhalers, and liquids in leak-proof containers. It doesn't take needles, thermometers, blood sugar equipment or IV bags. (Mercury thermometers can go to the hazardous-waste drop-off.) The addresses are in our [old medicine and needles guide]({{ url('/nashville/medicine-needles/') }}).
+- **Needles:** Metro says you can put them in a red sharps container, or a 2-liter bottle with the lid on, and put that in your trash. Other medical waste isn't accepted at the drop-off. See [old medicine and needles]({{ url('/nashville/medicine-needles/') }}).
 - **Water-based stains:** not accepted. Metro's trash guidelines say to dry them out like latex paint, by leaving the lid off or adding cat litter, before the can goes in your trash.
 - **Propane tanks:** not accepted. See [batteries, bulbs and propane]({{ url('/nashville/batteries-bulbs-propane/') }}) for what to do instead.
 - **Ammunition and explosives:** not accepted, and Metro's pages don't say where they go. Fireworks and flares aren't accepted at any Convenience Center, either.
