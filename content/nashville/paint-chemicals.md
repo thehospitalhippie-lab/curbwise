@@ -46,7 +46,7 @@ Oil-based paint is flammable, so it counts as household hazardous waste and can'
 Metro's list includes:
 
 - **Paint and finishes:** oil-based paint, stain (not water-based), varnish, paint thinner, caulk and adhesives
-- **Car and garage:** motor oil, antifreeze, brake fluid, transmission fluid, gasoline, windshield wiper fluid, car wax and cleaners, and lighter fluid
+- **Car and garage:** motor oil, antifreeze, brake fluid, transmission fluid, gasoline, windshield wiper fluid, car wax and cleaners, and lighter fluid (see [motor oil and car fluids]({{ url('/nashville/motor-oil-car-fluids/') }}))
 - **Cleaners:** bleach, household cleaners, drain opener, oven cleaner, toilet bowl cleaner, tub and tile cleaner, spot remover, detergent and shoe polish
 - **Bugs, weeds and pests:** pesticides, insecticide, weed killer, rat and mouse poison, insect repellent, flea collars, pet spray and dip, and mothballs
 - **Pool:** pool chemicals

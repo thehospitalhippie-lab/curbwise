@@ -6,7 +6,7 @@
   "order": 1,
   "authority": "Nashville Department of Waste Services",
   "phone": "615-862-5000",
-  "last_checked": "2026-12-05",
+  "last_checked": "2026-12-06",
   "centers": [
     {
       "key": "anderson",
@@ -107,6 +107,13 @@
       "where": "East, Ezell Pike",
       "fee": "Free",
       "limits": "Part of the hazardous-waste drop-off"
+    },
+    {
+      "key": "car_fluids",
+      "material": "Motor oil, antifreeze, brake and transmission fluid, gasoline and windshield wiper fluid",
+      "where": "East, Ezell Pike",
+      "fee": "Free",
+      "limits": "Part of the hazardous-waste drop-off. Oil filters aren't on Metro's list, so call to confirm"
     },
     {
       "key": "medicine",
