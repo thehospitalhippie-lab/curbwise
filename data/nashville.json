@@ -6,7 +6,7 @@
   "order": 1,
   "authority": "Nashville Department of Waste Services",
   "phone": "615-862-5000",
-  "last_checked": "2026-12-07",
+  "last_checked": "2026-12-08",
   "centers": [
     {
       "key": "anderson",
@@ -205,6 +205,20 @@
       "where": "Metro curbside service",
       "fee": "$65",
       "limits": "The owner pays"
+    },
+    {
+      "key": "row_container",
+      "material": "Dumpster, trailer or portable storage unit in the public right-of-way, like the street, an alley or the sidewalk (NDOT permit)",
+      "where": "Apply to NDOT through Metro's ePermits system",
+      "fee": "$10 a day, up to $2,000",
+      "limits": "Only when it sits in the public right-of-way. NDOT lists a $30-a-day violation fee, and separate permits for closing a sidewalk, bike lane or traffic lane"
+    },
+    {
+      "key": "sidewalk_closure",
+      "material": "Closing a sidewalk for construction or an event (NDOT sidewalk closure permit)",
+      "where": "Apply to NDOT through Metro's ePermits system",
+      "fee": "$160 for up to 5 days, then $10 a day",
+      "limits": "Triple fee ($480, then $30 a day after 5 days) if the sidewalk is closed before you have the permit. Needs a traffic-control plan"
     }
   ],
   "not_accepted": [
@@ -289,6 +303,18 @@
     {
       "title": "Nashville.gov (NDOT): Brush and Leaf Collection in Davidson County (updated Sept 22, 2026)",
       "url": "https://www.nashville.gov/departments/transportation/right-way-maintenance/brush-and-yard-waste-collection"
+    },
+    {
+      "title": "Nashville.gov (NDOT): Temporary Street Closure Permits (updated July 2, 2026; trailer, dumpster or storage unit in the right-of-way)",
+      "url": "https://www.nashville.gov/departments/transportation/permits/temporary-street-closure-permits"
+    },
+    {
+      "title": "Nashville.gov (Waste Services): Private Collection Permits (updated Nov 6, 2026; yearly permits for hauling vehicles and containers)",
+      "url": "https://www.nashville.gov/departments/waste-services/private-collection-permits"
+    },
+    {
+      "title": "Nashville.gov (NDOT): Instructional Bulletin 2022-3, Multimodal Access Closure Policy (revised, effective July 22, 2026; PDF)",
+      "url": "https://www.nashville.gov/sites/default/files/2026-11/NDOT_IB_2022-3_REV11.4.2026.pdf"
     }
   ],
   "haul_away": [

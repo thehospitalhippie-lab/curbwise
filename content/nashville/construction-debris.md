@@ -73,7 +73,7 @@ Metro's advice to builders is to send material to a landfill only when there's n
 Metro's rule is that residential construction waste must be collected by a private hauler or a contractor.
 
 - **Hiring a contractor?** Ask whether hauling away the debris is part of the job.
-- **Hiring a hauler or renting a dumpster?** Metro requires anyone who collects or hauls waste in Davidson County to get a permit every year for each vehicle and each roll-off container. Ask the company whether it has one. Permit questions: 615-767-2631.
+- **Hiring a hauler or renting a dumpster?** Metro requires anyone who collects or hauls waste in Davidson County to get a permit every year for each vehicle and each roll-off container. Ask the company whether it has one. Permit questions: 615-767-2631. Our [dumpster and hauler guide]({{ url('/nashville/dumpster-permits/') }}) covers when a dumpster needs a city permit and how to spot Metro's permit decal.
 - **Hauling a big load yourself?** Metro's [bulky-item page](https://www.nashville.gov/departments/waste-services/convenience-centers/bulky-item-collection) lists a few private sites that take larger loads and says to contact each one about fees. We couldn't confirm which of them take loads from homeowners, so call before you go.
 
 ## What not to do
