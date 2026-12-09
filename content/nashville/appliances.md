@@ -5,23 +5,23 @@ path: /nashville/appliances/
 kind: guide
 city: nashville
 item_label: Appliances
-summary: Free as scrap metal — one item per visit
+summary: Free as scrap metal — one item or up to three bags
 eyebrow: Nashville · Appliances
-lede: Metro recycles big appliances as scrap metal at its Convenience Centers, and one per visit is free. Can't haul it? Call the Sheriff's Office to schedule a curbside pickup.
+lede: Metro recycles big appliances as scrap metal at its Convenience Centers, and one item (or up to three bags of scrap metal) is free. Can't haul it? Call the Sheriff's Office to schedule a curbside pickup.
 updated: 2026-11-28
 order: 3
 ---
 
 <div class="answer" markdown="1">
-**Quick answer:** Take it to any Convenience Center. Metro recycles appliances as **scrap metal**, and **one bulk item (or up to three bags) is free**. Working appliances can go to a ReStore. **Can't haul it?** Call the Davidson County Sheriff's Office at **615-880-3897** to schedule a curbside pickup (**free** for Davidson County residents), and take the doors off a fridge or freezer before you set it out. Metro says scrap metal picked up at the curb isn't recycled.
+**Quick answer:** Take it to a Convenience Center. Metro recycles appliances as **scrap metal**, and **one bulk item (or up to three bags) is free**. Metro names the **East** center for appliances, so call 615-862-5000 before you take one to another center. Working appliances can go to a ReStore. **Can't haul it?** Call the Davidson County Sheriff's Office at **615-880-3897** to schedule a curbside pickup (**free** for Davidson County residents), and take the doors off a fridge or freezer before you set it out. Metro says scrap metal picked up at the curb isn't recycled.
 </div>
 
 ## Free: recycle it as scrap metal
 
 Metro's examples include refrigerators, ovens and ranges, washers and dryers, dishwashers, barbecue grills and other large household appliances.
 
-- **Cost:** one bulk item or up to three bags of scrap metal free. Extra loads are charged by volume ({{ fee_text('volume_small') }}).
-- **Where:** any of the four centers: {{ centers() }}
+- **Cost:** one bulk item or up to three bags of scrap metal free. Extra loads are charged by volume: under a cubic yard is **{{ fee('volume_small')['fee'] }}** ({{ fee('volume_small')['limits'] | lower }}).
+- **Where:** Metro's November 2025 release on the East center's reopening lists appliance disposal and scrap metal there. Metro's pages don't say whether the other three take them, so call 615-862-5000 before you go to one of those. {{ centers() }}
 - **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays.
 - **Bring:** a Tennessee driver's license with a Davidson County address, plus help lifting. You unload it yourself.
 
@@ -45,6 +45,10 @@ Our [curbside pickup guide]({{ url('/nashville/bulk-trash/') }}) has the Sheriff
 
 Habitat for Humanity's **ReStore** (414 Harding Place, 615-942-1291) sells donated appliances, and Habitat says most ReStores pick up large items. Call first, because each store's list of accepted donations is a little different.
 
+## Selling it for scrap?
+
+Call the scrap yard first: federal rules cover appliances that hold refrigerant. Our [scrap metal guide]({{ url('/nashville/scrap-metal/') }}) explains them and what to bring.
+
 ## Buying a new one?
 
 Ask the store whether delivery includes haul-away of the old one. It often costs less than hiring someone separately.
@@ -56,6 +60,7 @@ Ask the store whether delivery includes haul-away of the old one. It often costs
 ## Sources
 
 - Nashville.gov (Waste Services), *Bulky Item Collection* (updated Nov 10, 2026; scrap metal and appliances, free limit, scrap metal isn't recycled with curbside pickup, contact the Sheriff's Office for curbside pickup): <https://www.nashville.gov/departments/waste-services/convenience-centers/bulky-item-collection>
+- Nashville.gov (Waste Services news), *East Convenience Center Reopens Following Major Safety and Traffic Improvements* (Nov 18, 2025; East's accepted materials include scrap metal and appliance disposal): <https://www.nashville.gov/departments/waste-services/news/east-convenience-center-reopens-following-major-safety-and-traffic-improvements>
 - Nashville.gov (Waste Services), *Recycling and Waste Items Convenience Center Services* (updated Nov 10, 2026; fees, rules and requirements): <https://www.nashville.gov/departments/waste-services/convenience-centers>
 - Nashville.gov (Waste Services), *Recycling Drop-off Site and Convenience Center Hours and Locations* (updated Oct 21, 2026): <https://www.nashville.gov/departments/waste-services/convenience-centers/hours-and-locations>
 - Davidson County Sheriff's Office, *Bulk Item Removal* (appliances on its list, front curb by 6:30 a.m., up to seven business days, who can ask, complexes): <https://sheriff.nashville.gov/bulk-item-removal/>

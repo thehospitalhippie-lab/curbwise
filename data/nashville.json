@@ -6,7 +6,7 @@
   "order": 1,
   "authority": "Nashville Department of Waste Services",
   "phone": "615-862-5000",
-  "last_checked": "2026-12-08",
+  "last_checked": "2026-12-09",
   "centers": [
     {
       "key": "anderson",
@@ -47,10 +47,10 @@
     },
     {
       "key": "scrap_metal",
-      "material": "Scrap metal: appliances, grills, lawn care and sporting equipment (Metro recycles it)",
+      "material": "Scrap metal: appliances, grills, lawn care and sporting equipment, aluminum baking trays, expired license plates (Metro recycles it)",
       "where": "Convenience Centers",
       "fee": "Free",
-      "limits": "1 bulk item or up to 3 trash bags. Metro doesn't say which centers, so call to confirm"
+      "limits": "1 bulk scrap metal item or up to 3 trash bags of scrap metal. Metro names East for scrap metal; call to confirm the others"
     },
     {
       "key": "recycling",
@@ -271,6 +271,10 @@
     {
       "title": "Nashville.gov (Waste Services news): Fire Prevention Week release with the Nashville Fire Marshal on lithium-ion batteries (Oct 2, 2026)",
       "url": "https://www.nashville.gov/departments/waste-services/news/nashville-fire-marshal-kicks-fire-prevention-week-nashville-department-waste-services"
+    },
+    {
+      "title": "Nashville.gov (Waste Services news): East Convenience Center reopening release (Nov 18, 2025; East's accepted materials include scrap metal and appliance disposal)",
+      "url": "https://www.nashville.gov/departments/waste-services/news/east-convenience-center-reopens-following-major-safety-and-traffic-improvements"
     },
     {
       "title": "Metro Nashville Waste Services: Nashville Area Recycling Service Providers (2026, PDF)",

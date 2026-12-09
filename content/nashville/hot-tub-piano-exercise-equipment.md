@@ -36,7 +36,7 @@ Only set things out once you have a date. Our [curbside pickup guide]({{ url('/n
 
 - **The free visit (1 bulk item plus 3 bags of trash):** {{ fee_text('free_load') }}.
 - **Scrap metal:** Metro lists sporting equipment among the scrap metal it recycles. {{ fee_text('scrap_metal') }}.
-- **Call first:** Metro's pages don't name exercise equipment or machines like treadmills, and they don't say which centers recycle scrap metal. Call Waste Services at 615-862-5000, or check the Waste Wizard in the Nashville Waste and Recycling app (or call 615-924-2633), before you haul a big machine over.
+- **Call first:** Metro's pages don't name exercise equipment or machines like treadmills, and the only center they name for scrap metal is East. Call Waste Services at 615-862-5000, or check the Waste Wizard in the Nashville Waste and Recycling app (or call 615-924-2633), before you haul a big machine over.
 - **More than that:** Metro charges by volume for items its fee table doesn't price by type. Under a cubic yard is {{ fee_text('volume_small') }}.
 - **Where:** {{ centers() }}
 - **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays (the dates are in our [curbside pickup guide]({{ url('/nashville/bulk-trash/') }})).
@@ -98,6 +98,7 @@ Questions about the Convenience Centers: call Waste Services at 615-862-5000, or
 ## Sources
 
 - Nashville.gov (Waste Services), *Bulky Item Collection* (updated Nov 10, 2026; bulky items go to a Convenience Center; sporting equipment listed as scrap metal, 1 bulk item or up to 3 trash bags of scrap metal free; mirrors listed with furniture; contact the Sheriff's Office for curbside pickup): <https://www.nashville.gov/departments/waste-services/convenience-centers/bulky-item-collection>
+- Nashville.gov (Waste Services news), *East Convenience Center Reopens Following Major Safety and Traffic Improvements* (Nov 18, 2025; East's accepted materials include scrap metal): <https://www.nashville.gov/departments/waste-services/news/east-convenience-center-reopens-following-major-safety-and-traffic-improvements>
 - Nashville.gov (Waste Services), *Recycling and Waste Items Convenience Center Services* (updated Nov 10, 2026; the free visit, fees by volume, rules and requirements, the Waste Wizard and 615-924-2633): <https://www.nashville.gov/departments/waste-services/convenience-centers>
 - Nashville.gov (Waste Services), *Recycling Drop-off Site and Convenience Center Hours and Locations* (updated Oct 21, 2026): <https://www.nashville.gov/departments/waste-services/convenience-centers/hours-and-locations>
 - Davidson County Sheriff's Office, *Bulk Item Removal* (exercise equipment and bicycles on its list; a hot tub in two pieces; swing sets, basketball goals and storage sheds taken apart; no bags, glass, mirrored items, batteries, roofing, sand, dirt, rocks or concrete; front curb by 6:30 a.m.; up to seven business days; who can ask; no complexes, private roads, gated communities or businesses): <https://sheriff.nashville.gov/bulk-item-removal/>
