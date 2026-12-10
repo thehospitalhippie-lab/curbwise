@@ -20,7 +20,7 @@ order: 4
 
 Phones and smartphones, computers and computer parts (cables, keyboards, mice, hubs, external drives), monitors, printers, copiers, scanners, fax machines, **TVs**, microwaves, coffee makers and other kitchen appliances, hair dryers, electric toothbrushes and other bathroom appliances, stereos, radios, cassette and CD players, DVD and VCR players, tablets, e-readers, MP3 players, pagers and other handheld electronics, **string lights**, **rechargeable batteries**, and music or video cassettes and discs.
 
-**Loose rechargeable batteries:** Metro's October 2026 fire-safety notice says only East and Ezell Pike take lithium-ion batteries, so take loose rechargeable batteries to one of those two. Alkaline batteries go in your trash. See [batteries, bulbs and propane]({{ url('/nashville/batteries-bulbs-propane/') }}) for how to get them ready.
+**Loose rechargeable batteries:** Metro's October 2026 fire-safety notice says only East and Ezell Pike take lithium-ion batteries, so take loose rechargeable batteries to one of those two. Alkaline batteries go in your trash. See [batteries, bulbs and propane]({{ url('/nashville/batteries-bulbs-propane/') }}) for how to get them ready, and for button batteries and vapes.
 
 Big appliances like fridges, stoves and washers are recycled as scrap metal instead. See [appliances]({{ url('/nashville/appliances/') }}).
 
