@@ -103,5 +103,26 @@
       "title": "Couch & Furniture Removal in Murfreesboro | Curbwise",
       "description": "Get rid of a couch or furniture in Murfreesboro, Smyrna or La Vergne: county residents can drop off 3 bulk items a day. When to go and where to donate."
     }
+  },
+  "more_help": {
+    "note": "Also made in Nashville.",
+    "links": [
+      {
+        "label": "Donate a wheelchair, walker or hospital bed",
+        "url": "https://thehospitalhippie-lab.github.io/closet-compass/guides/donate-medical-equipment/"
+      },
+      {
+        "label": "Find trusted care at home in Nashville",
+        "url": "https://goldensoulcircus.org/care/"
+      },
+      {
+        "label": "Grief groups and memorials in Nashville",
+        "url": "https://goldensoulcircus.org/events/"
+      },
+      {
+        "label": "RV dump stations that are actually open",
+        "url": "https://thehospitalhippie-lab.github.io/dumpcheck/"
+      }
+    ]
   }
 }
