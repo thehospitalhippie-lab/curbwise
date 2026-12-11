@@ -86,7 +86,7 @@ Ask the company for its list of what it won't take. In Nashville, these items ha
 ## What not to do
 
 - **Don't set a dumpster in the street, an alley or on the sidewalk without NDOT's permit.** NDOT lists a $30-a-day violation fee.
-- **Don't dump.** Metro Codes calls it illegal dumping when waste, junk, furniture, tires or construction debris is left anywhere that isn't an authorized spot. It says dumping often turns up at construction sites, vacant lots and alleys. Don't fill a dumpster that isn't yours, either. To report dumping, use hubNashville or call the Codes hotline at 615-862-6590.
+- **Don't dump.** Metro Codes calls it illegal dumping when waste, junk, furniture, tires or construction debris is left anywhere that isn't an authorized spot. It says dumping often turns up at construction sites, vacant lots and alleys. Don't fill a dumpster that isn't yours, either. To report dumping, use hubNashville or call the Codes hotline at 615-862-6590. See [how to report illegal dumping]({{ url('/nashville/report-illegal-dumping/') }}) for who handles what.
 
 Not sure where something goes? Metro's Waste Wizard, in the Nashville Waste and Recycling app, looks it up, or you can call 615-924-2633.
 

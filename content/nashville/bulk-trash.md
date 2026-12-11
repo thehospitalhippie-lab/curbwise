@@ -57,6 +57,8 @@ Metro's bulky item page says to contact the Davidson County Sheriff's Office for
 
 **Only set things out once you have a date.** Metro's trash crews won't take anything left outside your cart.
 
+**Found junk dumped on a roadside, in an alley or on a vacant lot?** Report it through hubNashville or by calling 311. See [how to report illegal dumping]({{ url('/nashville/report-illegal-dumping/') }}).
+
 ## Too much for your cart? Three fixes
 
 ### 1. Drop the extra at a Convenience Center
