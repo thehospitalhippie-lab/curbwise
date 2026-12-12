@@ -6,7 +6,7 @@
   "order": 1,
   "authority": "Nashville Department of Waste Services",
   "phone": "615-862-5000",
-  "last_checked": "2026-12-11",
+  "last_checked": "2026-12-12",
   "centers": [
     {
       "key": "anderson",
@@ -327,14 +327,14 @@
       "blurb": "Book online with an upfront price; pickup from inside your home or outside.",
       "url": "https://goloadup.com/nashville/bulk-item-pickup/",
       "affiliate": false,
-      "checked": "2026-11-05"
+      "checked": "2026-12-12"
     },
     {
       "name": "College HUNKS Hauling Junk",
       "blurb": "Nashville junk removal; book online or get a free estimate.",
       "url": "https://www.collegehunkshaulingjunk.com/nashville/junk-removal",
       "affiliate": false,
-      "checked": "2026-11-05"
+      "checked": "2026-12-12"
     }
   ]
 }
