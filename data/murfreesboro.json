@@ -7,13 +7,13 @@
   "source_name": "Rutherford County",
   "authority": "Rutherford County Solid Waste Department",
   "phone": "615-898-7739",
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-13",
   "hub_lede": "Rutherford County, which includes Murfreesboro, Smyrna and La Vergne, runs 14 Convenience Centers for its residents' household trash, recycling and bulky items. Here's where to go, what each place takes, what it costs, and what to bring.",
   "hub_card": "Rutherford County's Convenience Centers, hours, fees and rules",
   "centers_heading": "Where to go",
   "hub_notes": [
     "Every Convenience Center takes bagged household trash and recycling, plus up to 3 bulk items a day. Leanna, Smyrna and Rockvale are the centers that take mattresses for recycling, and the county's disposal page says they take electronics too.",
-    "Some county pages now call the Convenience Centers “Recycling Centers,” and the county's solid waste site says that's their new name. They're the same places.",
+    "County pages call the centers Convenience Centers, Recycling Centers or both at once (“Recycling and Convenience Centers”). They're the same places.",
     "Heads up: the county's recycling page says the centers don't take paint, TVs, computers or fluorescent bulbs, while its disposal page lists Leanna, Smyrna and Rockvale for electronics and Leanna for oil-based paint and fluorescent tubes. Call 615-898-7739 to confirm before a trip for those.",
     "The county landfill on Landfill Road (not the Middle Point Landfill) takes only brush and tires. Construction debris and commercial waste go to the Transfer Station there.",
     "The county's Haley Road Electronic Waste & Recycle Center is closed for remodeling, and the county says it will announce when Haley Road takes all recycling again.",
@@ -32,6 +32,11 @@
       "key": "smyrna",
       "name": "Smyrna Convenience Center",
       "address": "112 G St, Smyrna, TN 37167"
+    },
+    {
+      "key": "sandhill",
+      "name": "Sand Hill Convenience Center",
+      "address": "300 Sand Hill Rd, La Vergne, TN 37086"
     },
     {
       "key": "rockvale",
@@ -109,8 +114,8 @@
       "key": "donations",
       "material": "Gently used clothing and home goods (donated to AMVETS)",
       "where": "All 14 Convenience Centers",
-      "fee": "Donation",
-      "limits": "Smyrna and Sand Hill also have staffed areas for furniture and other household goods"
+      "fee": "No fee listed",
+      "limits": "Smyrna and Sand Hill (La Vergne) also have staffed areas and larger bins for furniture and other household goods. The county says all donations go to the AMVETS National Service Foundation"
     },
     {
       "key": "tires",
@@ -146,16 +151,12 @@
   ],
   "sources": [
     {
-      "title": "Rutherford County Solid Waste: Where to Dispose (household trash, bulk items, mattress recycling, electronics, paint, cooking oil, donations)",
+      "title": "Rutherford County Solid Waste: Where to Dispose (Recycling and Convenience Centers; household trash, bulk items, mattress recycling, electronics, paint, cooking oil, donations at all 14 centers and Smyrna and Sand Hill)",
       "url": "https://rutherfordcountytn.gov/waste-disposal"
     },
     {
       "title": "Rutherford County Solid Waste: Recycling (Convenience Center hours, rules and holiday closures)",
       "url": "https://rutherfordcountytn.gov/recycling"
-    },
-    {
-      "title": "Rutherford County Solid Waste: Household Trash (Recycling Centers, formerly known as Convenience Centers; bulk items, 3 a day, none on Sundays)",
-      "url": "https://solidwaste.rutherfordcountytn.gov/electronic-waste"
     },
     {
       "title": "Rutherford County Solid Waste: Solid Waste (center and Transfer Station hours, Sunday rule)",
@@ -176,6 +177,10 @@
     {
       "title": "Rutherford County Solid Waste: News & Notices (holiday closures and center notices)",
       "url": "https://rutherfordcountytn.gov/solid-waste-news"
+    },
+    {
+      "title": "City of La Vergne: Staff Directory, Rutherford County Recycling Center (300 Sand Hill Road, La Vergne)",
+      "url": "https://www.lavergnetn.gov/m/directory/department?did=55"
     }
   ],
   "haul_away": [
@@ -184,7 +189,7 @@
       "blurb": "Book online with an upfront price; pickup from inside your home or outside.",
       "url": "https://goloadup.com/murfreesboro/bulk-item-pickup/",
       "affiliate": false,
-      "checked": "2026-11-30"
+      "checked": "2026-12-13"
     }
   ]
 }
