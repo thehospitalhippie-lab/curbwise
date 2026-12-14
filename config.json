@@ -97,7 +97,7 @@
     },
     "/murfreesboro/": {
       "title": "Rutherford County Convenience Centers: Hours & Rules",
-      "description": "Rutherford County Convenience Center hours, limits and rules for Murfreesboro, Smyrna and La Vergne, plus where mattresses and tires go. Plan your trip."
+      "description": "Rutherford County Convenience Center hours and rules for Murfreesboro, Smyrna and La Vergne, plus where mattresses, brush and tires go. Plan your trip."
     },
     "/murfreesboro/mattress/": {
       "title": "Mattress Disposal in Murfreesboro: $25 Recycling | Curbwise",
@@ -106,6 +106,10 @@
     "/murfreesboro/couch-furniture/": {
       "title": "Couch & Furniture Removal in Murfreesboro | Curbwise",
       "description": "Get rid of a couch in Murfreesboro, Smyrna or La Vergne: drop off 3 bulk items a day, donate at 2 county centers, or see if Goodwill picks up free."
+    },
+    "/murfreesboro/yard-waste/": {
+      "title": "Murfreesboro Leaf & Brush Pickup and Drop-Off | Curbwise",
+      "description": "Murfreesboro leaf pickup is free through Jan. 31, and brush pickup has no fee. Get pile rules for Murfreesboro, Smyrna and La Vergne, plus drop-off hours."
     }
   },
   "more_help": {

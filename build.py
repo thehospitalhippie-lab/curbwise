@@ -8,7 +8,8 @@ Layout:
   content/<page>.md           site pages (about, disclosures, suggest)
 
 Front matter keys: title, description, path, kind (guide|page), city, item_label,
-summary, eyebrow, lede, updated, order.
+summary, eyebrow, lede, updated, order. Optional: source_name (a guide's byline
+override, for guides that also rely on city or town pages).
 Optional city keys (data/<city>.json), each falling back to Nashville's wording:
 order (nav/home order), source_name (guide byline), hub_lede, hub_card,
 centers_heading, hub_notes (list of plain sentences), map_url + map_label,

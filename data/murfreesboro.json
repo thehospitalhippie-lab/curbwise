@@ -7,7 +7,7 @@
   "source_name": "Rutherford County",
   "authority": "Rutherford County Solid Waste Department",
   "phone": "615-898-7739",
-  "last_checked": "2026-12-13",
+  "last_checked": "2026-12-14",
   "hub_lede": "Rutherford County, which includes Murfreesboro, Smyrna and La Vergne, runs 14 Convenience Centers for its residents' household trash, recycling and bulky items. Here's where to go, what each place takes, what it costs, and what to bring.",
   "hub_card": "Rutherford County's Convenience Centers, hours, fees and rules",
   "centers_heading": "Where to go",
@@ -16,6 +16,7 @@
     "County pages call the centers Convenience Centers, Recycling Centers or both at once (“Recycling and Convenience Centers”). They're the same places.",
     "Heads up: the county's recycling page says the centers don't take paint, TVs, computers or fluorescent bulbs, while its disposal page lists Leanna, Smyrna and Rockvale for electronics and Leanna for oil-based paint and fluorescent tubes. Call 615-898-7739 to confirm before a trip for those.",
     "The county landfill on Landfill Road (not the Middle Point Landfill) takes only brush and tires. Construction debris and commercial waste go to the Transfer Station there.",
+    "Leaves, brush and other yard waste don't go to the Convenience Centers. Brush can go to the county landfill, which takes brush and tires only, and the City of Murfreesboro's mulch facility on Florence Road takes brush, limbs and leaves. Murfreesboro, Smyrna and La Vergne each pick up yard waste at the curb in their own way.",
     "The county's Haley Road Electronic Waste & Recycle Center is closed for remodeling, and the county says it will announce when Haley Road takes all recycling again.",
     "Live inside Murfreesboro city limits? The county says to take questions about your garbage collection or trash cart to Murfreesboro Solid Waste: (615) 893-3681."
   ],
@@ -47,9 +48,14 @@
       "key": "transfer",
       "name": "Rutherford County Landfill and Transfer Station",
       "address": "6025 Landfill Rd, Murfreesboro, TN 37130"
+    },
+    {
+      "key": "yardwaste",
+      "name": "Murfreesboro City Mulching Facility",
+      "address": "4765 Florence Rd, Murfreesboro, TN"
     }
   ],
-  "hours": "Convenience Centers: Tuesday, Wednesday and Friday, 9:30 a.m.–5 p.m.; Saturday and Sunday, 7:30 a.m.–3 p.m. (Sundays are for household garbage and recycling only). Closed Mondays, Thursdays and holidays. Transfer Station: Monday–Friday, 4 a.m.–4 p.m. (residents are asked to come 6 a.m.–2 p.m.); Saturday, 6 a.m.–noon. Landfill (brush and tires): Monday–Friday, 7 a.m.–2:45 p.m., closed on county holidays.",
+  "hours": "Convenience Centers (all but Haley Road): Tuesday, Wednesday and Friday, 9:30 a.m.–5 p.m.; Saturday and Sunday, 7:30 a.m.–3 p.m. (Sundays are for household garbage and recycling only). Closed Mondays, Thursdays and holidays. Transfer Station: Monday–Friday, 4 a.m.–4 p.m. (residents are asked to come 6 a.m.–2 p.m.); Saturday, 6 a.m.–noon. Landfill (brush and tires): Monday–Friday, 7 a.m.–2:45 p.m., closed on county holidays. City of Murfreesboro mulch facility (4765 Florence Road): Monday–Friday, 6 a.m.–2 p.m.",
   "rules": [
     "The centers are for Rutherford County residents and household waste only. No commercial waste.",
     "One visit a day, up to about one level pickup-truck load of household trash.",
@@ -122,14 +128,35 @@
       "material": "Tires, off the rim",
       "where": "Rutherford County Landfill, 6025 Landfill Rd",
       "fee": "$2 per tire",
-      "limits": "Monday–Friday, 7 a.m.–2:45 p.m. Count your tires before you arrive. For a large load, the county points to Liberty Tire: (404) 355-0547"
+      "limits": "Monday–Friday, 7 a.m.–2:45 p.m., closed on county holidays. Count your tires before you arrive. For a large load, the county points to Liberty Tire: (404) 355-0547"
     },
     {
       "key": "brush",
       "material": "Brush",
       "where": "Rutherford County Landfill, 6025 Landfill Rd",
       "fee": "$30 a ton",
-      "limits": "Monday–Friday, 7 a.m.–2:45 p.m. Paper bags of trimmings aren't accepted. Yard waste and brush can also go to the Murfreesboro Mulch Facility, 4765 Florence Rd"
+      "limits": "Monday–Friday, 7 a.m.–2:45 p.m., closed on county holidays. Brush only: paper bags of trimmings aren't accepted. Residents and businesses both pay"
+    },
+    {
+      "key": "yard_waste",
+      "material": "Brush, limbs and leaves (drop-off)",
+      "where": "Murfreesboro City Mulching Facility, 4765 Florence Rd",
+      "fee": "No fee listed",
+      "limits": "Monday–Friday, 6 a.m.–2 p.m. The city's leaf notice adds grass clippings and gives 4735 Florence Road for the drop-off, while its Solid Waste page and the county's and La Vergne's pages say 4765. La Vergne's pages say county residents' brush and yard waste are taken there at no charge. Call 615-893-3681 to confirm"
+    },
+    {
+      "key": "city_brush",
+      "material": "Brush and limbs at the curb (City of Murfreesboro residents)",
+      "where": "Curbside, inside Murfreesboro city limits",
+      "fee": "No fee",
+      "limits": "One pile, parallel to the street, with nothing longer than 6 feet or thicker than 8 inches. No set schedule: the city tries to get around town every 14–21 days. Its crews also pick up discarded Christmas trees"
+    },
+    {
+      "key": "loose_grass",
+      "material": "Loose grass clippings at the curb (City of Murfreesboro)",
+      "where": "Curbside, inside Murfreesboro city limits",
+      "fee": "$5 or $10 each time (call to confirm)",
+      "limits": "The city's yard-waste page says $10 per occurrence; its Solid Waste page says $10 in one line and $5 in another. Clippings in biodegradable paper bags avoid the charge"
     },
     {
       "key": "transfer",
@@ -142,7 +169,7 @@
   "not_accepted": [
     "Construction and demolition debris (take it to the Transfer Station)",
     "Commercial waste",
-    "Yard waste and brush",
+    "Yard waste and brush (brush can go to the county landfill; brush, limbs and leaves to the city's mulch facility)",
     "Propane and gas tanks",
     "Flammable fuels and oils",
     "Light ballasts",
@@ -167,7 +194,7 @@
       "url": "https://rutherfordcountytn.gov/transfer_station"
     },
     {
-      "title": "Rutherford County Solid Waste: Brush and Tires (Rutherford County Landfill)",
+      "title": "Rutherford County Solid Waste: Brush and Tires (Rutherford County Landfill: brush $30 a ton, no paper trimmings bags, tires off the rim, weekday hours)",
       "url": "https://rutherfordcountytn.gov/landfill"
     },
     {
@@ -181,6 +208,26 @@
     {
       "title": "City of La Vergne: Staff Directory, Rutherford County Recycling Center (300 Sand Hill Road, La Vergne)",
       "url": "https://www.lavergnetn.gov/m/directory/department?did=55"
+    },
+    {
+      "title": "City of Murfreesboro: City's Annual Fall Leaf Collection (news flash, Oct 8, 2026; free leaf collection through Jan 31; drop-off for grass clippings, limbs and brush, Monday–Friday 6 a.m.–2 p.m., given as 4735 Florence Road; leaves go to the mulch site at 4765 Florence Rd)",
+      "url": "https://www.murfreesborotn.gov/m/newsflash/home/detail/5626"
+    },
+    {
+      "title": "City of La Vergne: Brush Truck Service (free brush disposal for Rutherford County residents at the Murfreesboro Mulching Operation, 4765 Florence Road)",
+      "url": "https://www.lavergnetn.gov/288/Brush-Truck-Service"
+    },
+    {
+      "title": "City of Murfreesboro: Solid Waste (City Mulching Facility for brush, limb and leaf drop-off, 4765 Florence Road, Monday–Friday 6 a.m.–2 p.m.; brush pickup every 14–21 days; loose grass charge)",
+      "url": "https://www.murfreesborotn.gov/1544/Solid-Waste"
+    },
+    {
+      "title": "City of Murfreesboro: Yard Waste, Brush and Limb Collection (limbs, brush and discarded Christmas trees from all city residents, no fee; pile rules; $10 for loose grass; free mulch at 4765 Florence Road, Monday–Friday 6 a.m.–2 p.m.)",
+      "url": "https://www.murfreesborotn.gov/258/Yard-Waste-Collection"
+    },
+    {
+      "title": "City of La Vergne: Recycling & Waste Services (yard waste and brush taken at no charge at the Rutherford County Landfill or Murfreesboro Mulch Facility)",
+      "url": "https://www.lavergnetn.gov/401/Recycling-Waste-Services"
     }
   ],
   "haul_away": [
