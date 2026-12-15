@@ -1,19 +1,22 @@
 ---
 title: How to get rid of a couch or furniture in Murfreesboro and Rutherford County
-description: Get rid of a couch, chairs, a dresser or other furniture in Murfreesboro, Smyrna or La Vergne. Rutherford County residents can drop off up to 3 bulk items a day at the county's centers, or donate pieces in good shape at the Smyrna or Sand Hill center, through Goodwill's free pickup or to the Habitat ReStore. When to go, what to bring, and paid pickup.
+description: Get rid of a couch, chairs, a dresser or other furniture in Murfreesboro, Smyrna or La Vergne. Rutherford County residents can drop off up to 3 bulk items a day at the county's centers, Murfreesboro residents can book the city's curbside pickup ($10 an item for the first three), and pieces in good shape can be donated at the Smyrna or Sand Hill center, through Goodwill's free pickup or to the Habitat ReStore. When to go, what to bring, and paid pickup.
 path: /murfreesboro/couch-furniture/
 kind: guide
 city: murfreesboro
 item_label: Couch & furniture
-summary: Up to 3 bulk items a day at the county's centers (never Sundays), or donate it
+summary: Up to 3 a day at the county's centers (never Sundays), the city's paid curb pickup (from $10 an item), or donate it
 eyebrow: Murfreesboro · Furniture
-lede: Rutherford County's Convenience Centers let county residents, including people in Murfreesboro, Smyrna and La Vergne, drop off up to 3 pieces of furniture a day. Here's when to go, how it works, and where a piece in good shape can be donated, from two county centers with staffed donation areas to Goodwill's free pickup.
-updated: 2026-12-13
+lede: Rutherford County's Convenience Centers let county residents, including people in Murfreesboro, Smyrna and La Vergne, drop off up to 3 pieces of furniture a day, and the City of Murfreesboro picks furniture up at the curb for a fee. Here's when to go, how each one works, and where a piece in good shape can be donated, from two county centers with staffed donation areas to Goodwill's free pickup.
+updated: 2026-12-15
+source_name: Rutherford County and City of Murfreesboro
 order: 2
 ---
 
 <div class="answer" markdown="1">
 **Quick answer:** Take it to a Rutherford County **Convenience Center** (county pages also call them Recycling Centers). County residents can drop off up to **3 bulk items a day**, on one visit, like a couch, chairs or a dresser, and the county's pages list no fee for them. Go on a **Tuesday, Wednesday, Friday or Saturday** that isn't a holiday: the centers take no furniture on Sundays and are closed Mondays and Thursdays. You lift it into a tall container yourself, so bring help.
+
+**Inside Murfreesboro city limits and can't haul it?** The city picks it up at your curb by appointment: **$10 an item** for the first three, then $30 for each one after that, added to your water bill. Call 615-893-3681 to book before you set anything out.
 
 **Still in good shape?** Donate it. The county's **Smyrna** and **Sand Hill** (La Vergne) centers have staffed areas for donated furniture, and the county says all donations go to AMVETS. **Goodwill** picks up for free in parts of Rutherford County if you have 3–4 pieces of furniture or 5 boxes or bags to give.
 </div>
@@ -34,6 +37,19 @@ Rutherford County runs Convenience Centers for its residents' household trash, r
 - **You unload it.** The open-top containers stand about 6 feet tall, and you get the furniture over the side yourself, so bring someone to help lift.
 - **Trailers** can be up to 10 feet long. If you pull one, the center takes the load on the truck or the trailer, not both. **No box trucks**, ever.
 - **Never leave furniture outside a closed center.** The county doesn't allow dumping when a center is closed.
+
+## Inside Murfreesboro city limits: the city's curbside pickup
+
+Can't haul it yourself? The **City of Murfreesboro** collects couches, chairs and other large items at the curb, for a fee, when you schedule it ahead. The city says it won't pick up furniture you set out by the curb without an appointment, so book before you drag anything out.
+
+- **Cost:** {{ fee('city_bulky')['fee'] }}. The city's own examples: 3 items cost $30, and 4 cost $60. The charge goes on your water bill.
+- **What counts as 1 item:** a sectional sofa; a matching headboard, footboard and bed rails; or a mattress with its matching box spring.
+- **How to book:** call Murfreesboro Solid Waste at 615-893-3681, Monday–Friday, 6 a.m.–2:30 p.m. Only the person named on the water bill can schedule a pickup, so if the bill isn't in your name, that person has to call.
+- **Mattresses:** the city's page doesn't mention the county's mattress-recycling rule (see below), so ask about mattresses, and what you'll pay, when you call.
+
+### The City Convenience Center
+
+The city also runs its own **City Convenience Center**, open Tuesday, Wednesday and Friday, 7 a.m.–3 p.m.: {{ centers('citycc') }} The city's page says “Commercial tags not permitted,” and its resident information sheet says that if you forget to set your garbage at the curb, you can bring it there. Its pages don't say whether the center takes furniture, so call 615-893-3681 before you bring any.
 
 ## Donate it if it's still good
 
@@ -60,13 +76,13 @@ Habitat's national site says most ReStores pick up furniture and other large don
 
 ## More than 3 pieces?
 
-The centers allow one visit and up to 3 bulk items a day, so a big cleanout can take trips on a few different days. If the pieces are in good shape, Goodwill's free pickup (above) starts at 3–4 pieces of furniture.
+The centers allow one visit and up to 3 bulk items a day, so a big cleanout can take trips on a few different days. If the pieces are in good shape, Goodwill's free pickup (above) starts at 3–4 pieces of furniture. Inside Murfreesboro city limits, the city's curbside pickup (above) charges $10 an item for the first three and $30 for each item after that, so 4 items cost $60.
 
 Or call about the county's **Transfer Station**, at the county landfill: {{ centers('transfer') }} The county says residential customers are welcome there and asks them to come between 6 a.m. and 2 p.m. on weekdays, to avoid commercial traffic (it's open Monday–Friday, 4 a.m.–4 p.m., and Saturday, 6 a.m.–noon). It charges by weight. Its page lists new cash rates from July 1, 2026 but still shows an older per-ton rate too, so call 615-898-7739 to check the price and that it will take your load. Our [Murfreesboro and Rutherford County page]({{ hub_url() }}) has the rates as posted. Everyone inside the Transfer Station must wear a **hard hat and high-visibility clothing**, and the county asks you to bring them with you.
 
 ## Mattress or box spring?
 
-Since August 1, 2026, the county recycles mattresses and box springs instead of sending them to the landfill, for **{{ fee('mattress')['fee'] }}**. Its disposal page names the **Leanna, Smyrna and Rockvale** centers for them, with the fee paid to Spring Back Recycling, and the Transfer Station scale takes them too (pay by credit or debit card there). The county's Recycling page still lists a mattress among its bulk-item examples, so call 615-898-7739 if you're not sure where to go. Goodwill doesn't take mattresses or box springs. Our [mattress guide]({{ url('/murfreesboro/mattress/') }}) has where to take them and how to pay.
+Since August 1, 2026, the county recycles mattresses and box springs instead of sending them to the landfill, for **{{ fee('mattress')['fee'] }}**. Its disposal page names the **Leanna, Smyrna and Rockvale** centers for them, with the fee paid to Spring Back Recycling, and the Transfer Station scale takes them too (pay by credit or debit card there). The county's Recycling page still lists a mattress among its bulk-item examples, so call 615-898-7739 if you're not sure where to go. Inside Murfreesboro city limits, the city's curbside pickup counts a mattress and its matching box spring as one item, but ask about mattresses when you book. Goodwill doesn't take mattresses or box springs. Our [mattress guide]({{ url('/murfreesboro/mattress/') }}) has where to take them and how to pay.
 
 ## Live in Smyrna or La Vergne?
 
@@ -78,6 +94,7 @@ The county's centers are for all Rutherford County residents, and both Smyrna an
 - **The right vehicle:** no box trucks, and no trailer longer than 10 feet.
 - **The right day:** not a Sunday, a Monday, a Thursday or a county holiday.
 - **Household pieces only.** Furniture from a business doesn't go to the centers.
+- **Don't set furniture at the curb without booking.** Inside Murfreesboro city limits, the city won't pick up furniture left at the curb unless you've booked a bulky-item pickup.
 
 More places and rules are on our [Murfreesboro and Rutherford County page]({{ hub_url() }}).
 
@@ -94,6 +111,8 @@ More places and rules are on our [Murfreesboro and Rutherford County page]({{ hu
 - Rutherford County Solid Waste, *Transfer Station* (address; non-commercial and residential customers welcome, asked to come 6 a.m.–2 p.m. on weekdays to avoid commercial traffic; hours; rates, including the July 1, 2026 cash rates; hard hats and high-visibility clothing for everyone inside, bring them with you; mattresses and box springs recycled since Aug 1, 2026, $25 each, paid by credit or debit card): <https://rutherfordcountytn.gov/transfer_station>
 - Rutherford County Solid Waste, *News & Notices* (other holiday closures and center notices; Solid Waste Department phone): <https://rutherfordcountytn.gov/solid-waste-news>
 - City of La Vergne, *Staff Directory: Rutherford County Recycling Center* (300 Sand Hill Road, La Vergne; 615-898-7739; the county's center hours): <https://www.lavergnetn.gov/m/directory/department?did=55>
+- City of Murfreesboro, *Solid Waste* (no date shown; bulky item collection charges: $10 an item for the first three and $30 for each item after that, so 3 items cost $30 and 4 cost $60; a mattress and matching box spring, a matching headboard, footboard and bed rails, or a sectional sofa count as 1 item; call 615-893-3681 to schedule; charges go on the water bill, and only the person named on the water bill can schedule; its FAQ: crews won't pick up anything set out by the curb, so call to schedule furniture; no mention of the county's mattress-recycling program; the City Convenience Center, 648 West Main Street, Tuesday, Wednesday and Friday, 7 a.m.–3 p.m., commercial tags not permitted; Solid Waste calls taken 6 a.m.–2:30 p.m.): <https://www.murfreesborotn.gov/1544/Solid-Waste>
+- City of Murfreesboro, *Resident Information Sheet* (no date shown; large items such as chairs, couches and mattresses can be scheduled with the Solid Waste Department and collected for a fee; garbage you forgot to set at the curb can go to the City's Convenience Center, 648 West Main Street; Solid Waste, (615) 893-3681, Monday–Friday, 6 a.m.–2:30 p.m.): <https://www.murfreesborotn.gov/DocumentCenter/View/160/City-Neighborhood-Information-PDF>
 - Goodwill Industries of Middle Tennessee, *Schedule a Free Goodwill Pickup for Your Donations* (no date shown on the page; page metadata Oct 28, 2026; free pickup from homes in parts of Rutherford County and six other counties; the minimum; condition; 615-425-0100): <https://giveit2goodwill.org/pickups/>
 - Goodwill Industries of Middle Tennessee, *Rutherford County* (page metadata Nov 23, 2025; stores at 710 Memorial Blvd. and 2955 S. Church St., Murfreesboro, and 201 S. Lowry St., Smyrna; Donation Express Centers; hours): <https://giveit2goodwill.org/?p=18426>
 - Goodwill Industries of Middle Tennessee, *Donate Furniture, Clothes & More* (page metadata Oct 31, 2025; furniture at most locations, some items only at certain ones, check with the nearest center first; donation hours; furniture it won't take; (615) 742-4151): <https://giveit2goodwill.org/donatehouseholditems>

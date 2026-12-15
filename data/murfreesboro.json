@@ -7,22 +7,23 @@
   "source_name": "Rutherford County",
   "authority": "Rutherford County Solid Waste Department",
   "phone": "615-898-7739",
-  "last_checked": "2026-12-14",
-  "hub_lede": "Rutherford County, which includes Murfreesboro, Smyrna and La Vergne, runs 14 Convenience Centers for its residents' household trash, recycling and bulky items. Here's where to go, what each place takes, what it costs, and what to bring.",
+  "last_checked": "2026-12-15",
+  "hub_lede": "Rutherford County, which includes Murfreesboro, Smyrna and La Vergne, runs 14 Convenience Centers for its residents' household trash, recycling and bulky items, and the City of Murfreesboro picks up bulky items at the curb for a fee. Here's where to go, what each place takes, what it costs, and what to bring.",
   "hub_card": "Rutherford County's Convenience Centers, hours, fees and rules",
   "centers_heading": "Where to go",
   "hub_notes": [
-    "Every Convenience Center takes bagged household trash and recycling, plus up to 3 bulk items a day. Leanna, Smyrna and Rockvale are the centers that take mattresses for recycling, and the county's disposal page says they take electronics too.",
+    "Every county Convenience Center takes bagged household trash and recycling, plus up to 3 bulk items a day. Leanna, Smyrna and Rockvale are the centers that take mattresses for recycling, and the county's disposal page says they take electronics too.",
     "County pages call the centers Convenience Centers, Recycling Centers or both at once (“Recycling and Convenience Centers”). They're the same places.",
     "Heads up: the county's recycling page says the centers don't take paint, TVs, computers or fluorescent bulbs, while its disposal page lists Leanna, Smyrna and Rockvale for electronics and Leanna for oil-based paint and fluorescent tubes. Call 615-898-7739 to confirm before a trip for those.",
     "The county landfill on Landfill Road (not the Middle Point Landfill) takes only brush and tires. Construction debris and commercial waste go to the Transfer Station there.",
     "Leaves, brush and other yard waste don't go to the Convenience Centers. Brush can go to the county landfill, which takes brush and tires only, and the City of Murfreesboro's mulch facility on Florence Road takes brush, limbs and leaves. Murfreesboro, Smyrna and La Vergne each pick up yard waste at the curb in their own way.",
     "The county's Haley Road Electronic Waste & Recycle Center is closed for remodeling, and the county says it will announce when Haley Road takes all recycling again.",
-    "Live inside Murfreesboro city limits? The county says to take questions about your garbage collection or trash cart to Murfreesboro Solid Waste: (615) 893-3681."
+    "Live inside Murfreesboro city limits? The city picks up bulky items like couches, chairs and mattresses at the curb, by appointment only: $10 an item for the first three and $30 for each one after that, added to your water bill. Only the person named on the water bill can book it: call Murfreesboro Solid Waste at (615) 893-3681, Monday–Friday, 6 a.m.–2:30 p.m. The city's page doesn't mention the county's mattress-recycling rule, so ask about mattresses, and what it will cost, when you call.",
+    "The City of Murfreesboro also runs its own City Convenience Center at 648 West Main Street, open Tuesday, Wednesday and Friday, 7 a.m.–3 p.m. Its page says “Commercial tags not permitted.” The city's resident information sheet says that if you forget to set your garbage at the curb, you can bring it there. Its pages don't list what else the center takes, so call (615) 893-3681 before you bring anything bigger."
   ],
   "map_url": "https://storymaps.arcgis.com/stories/c1cb9c490de94a3c9983ea97a3248e16",
   "map_label": "Find the closest of the 14 centers on the county's map",
-  "not_accepted_heading": "Not accepted at the Convenience Centers",
+  "not_accepted_heading": "Not accepted at the county's Convenience Centers",
   "centers": [
     {
       "key": "leanna",
@@ -53,31 +54,36 @@
       "key": "yardwaste",
       "name": "Murfreesboro City Mulching Facility",
       "address": "4765 Florence Rd, Murfreesboro, TN"
+    },
+    {
+      "key": "citycc",
+      "name": "Murfreesboro City Convenience Center",
+      "address": "648 West Main St, Murfreesboro, TN 37130"
     }
   ],
-  "hours": "Convenience Centers (all but Haley Road): Tuesday, Wednesday and Friday, 9:30 a.m.–5 p.m.; Saturday and Sunday, 7:30 a.m.–3 p.m. (Sundays are for household garbage and recycling only). Closed Mondays, Thursdays and holidays. Transfer Station: Monday–Friday, 4 a.m.–4 p.m. (residents are asked to come 6 a.m.–2 p.m.); Saturday, 6 a.m.–noon. Landfill (brush and tires): Monday–Friday, 7 a.m.–2:45 p.m., closed on county holidays. City of Murfreesboro mulch facility (4765 Florence Road): Monday–Friday, 6 a.m.–2 p.m.",
+  "hours": "County Convenience Centers (all but Haley Road): Tuesday, Wednesday and Friday, 9:30 a.m.–5 p.m.; Saturday and Sunday, 7:30 a.m.–3 p.m. (Sundays are for household garbage and recycling only). Closed Mondays, Thursdays and holidays. Transfer Station: Monday–Friday, 4 a.m.–4 p.m. (residents are asked to come 6 a.m.–2 p.m.); Saturday, 6 a.m.–noon. Landfill (brush and tires): Monday–Friday, 7 a.m.–2:45 p.m., closed on county holidays. City of Murfreesboro mulch facility (4765 Florence Road): Monday–Friday, 6 a.m.–2 p.m. City of Murfreesboro's City Convenience Center (648 West Main Street): Tuesday, Wednesday and Friday, 7 a.m.–3 p.m.",
   "rules": [
-    "The centers are for Rutherford County residents and household waste only. No commercial waste.",
+    "The county's centers are for Rutherford County residents and household waste only. No commercial waste.",
     "One visit a day, up to about one level pickup-truck load of household trash.",
-    "Bulk items: up to 3 a day, and none on Sundays. On Sundays the centers take only household garbage and recycling.",
+    "Bulk items at the county's centers: up to 3 a day, and none on Sundays. On Sundays the county's centers take only household garbage and recycling.",
     "Separate your recycling from your trash before you arrive, and wait your turn in line at the compactors.",
     "You unload your own load. The open-top containers stand about 6 feet tall, so bring help if you need it.",
     "Trailers can be up to 10 feet long, and the center will take the load on the trailer or the truck, not both. No box trucks, ever.",
     "Fridges, freezers and air conditioners must be intact and free of contaminants. If yours is going to be recycled, don't remove the Freon or the compressor.",
-    "No dumping when a center is closed. Centers close on New Year's Day, Presidents' Day, Easter Sunday, Memorial Day, Juneteenth, Independence Day, Labor Day, Veterans Day, Thanksgiving, Christmas Eve and Christmas Day, and the county posts other closures on its Solid Waste News page."
+    "No dumping when a county center is closed. County centers close on New Year's Day, Presidents' Day, Easter Sunday, Memorial Day, Juneteenth, Independence Day, Labor Day, Veterans Day, Thanksgiving, Christmas Eve and Christmas Day, and the county posts other closures on its Solid Waste News page."
   ],
   "fees": [
     {
       "key": "household",
       "material": "Bagged household trash and recycling",
-      "where": "Every Convenience Center",
+      "where": "Every county Convenience Center",
       "fee": "No fee listed",
       "limits": "1 visit a day, up to about a level pickup-truck load of household trash"
     },
     {
       "key": "bulk",
       "material": "Bulk items: couches, chairs, other furniture, household or garage contents",
-      "where": "Every Convenience Center",
+      "where": "Every county Convenience Center",
       "fee": "No fee listed",
       "limits": "3 items a day, not on Sundays. Since Aug 1, 2026, the county requires mattresses and box springs to be recycled at the sites in the next row"
     },
@@ -86,7 +92,21 @@
       "material": "Mattresses and box springs (recycled)",
       "where": "Leanna, Smyrna or Rockvale Convenience Center, or the Transfer Station scale at the county landfill",
       "fee": "$25 each",
-      "limits": "$25 for each mattress and each box spring, paid to Spring Back Recycling, the county's recycling partner. At the Transfer Station, pay by credit or debit card. You unload it yourself"
+      "limits": "$25 for each mattress and each box spring. At Leanna, Smyrna and Rockvale the county says the fee goes to its recycling partner, Spring Back Recycling, whose own page says it takes credit or debit cards only, no cash. At the Transfer Station, pay by credit or debit card. You unload it yourself"
+    },
+    {
+      "key": "city_bulky",
+      "material": "Bulky items at the curb, like couches, chairs and mattresses (City of Murfreesboro residents)",
+      "where": "Curbside, inside Murfreesboro city limits, by appointment",
+      "fee": "$10 each for the first 3; $30 each after that",
+      "limits": "Call 615-893-3681, Monday–Friday, 6 a.m.–2:30 p.m., to schedule. The city won't pick up furniture or other bulky items left at the curb without an appointment. The charge goes on your water bill, and only the person named on the water bill can schedule. A mattress and its matching box spring count as 1 item, and so do a matching headboard, footboard and bed rails, or a sectional sofa. The city's page doesn't mention the county's mattress-recycling rule, so ask about mattresses, and what it will cost, when you call"
+    },
+    {
+      "key": "city_cc",
+      "material": "Household garbage you forgot to set at the curb",
+      "where": "Murfreesboro City Convenience Center, 648 West Main St",
+      "fee": "No fee listed",
+      "limits": "Tuesday, Wednesday and Friday, 7 a.m.–3 p.m. The city's page says “Commercial tags not permitted.” Its pages don't say what else the center takes or who may use it, so call 615-893-3681 first"
     },
     {
       "key": "electronics",
@@ -218,8 +238,20 @@
       "url": "https://www.lavergnetn.gov/288/Brush-Truck-Service"
     },
     {
-      "title": "City of Murfreesboro: Solid Waste (City Mulching Facility for brush, limb and leaf drop-off, 4765 Florence Road, Monday–Friday 6 a.m.–2 p.m.; brush pickup every 14–21 days; loose grass charge)",
+      "title": "City of Murfreesboro: Solid Waste (bulky item collection: $10 an item for the first 3 and $30 each after that, added to the water bill, scheduled at 615-893-3681 by the person named on the water bill; a mattress and matching box spring, a matching headboard, footboard and rails, or a sectional sofa count as 1 item; its FAQ: nothing set out by the curb is picked up, and furniture needs an appointment; City Convenience Center, 648 West Main Street, Tuesday, Wednesday and Friday 7 a.m.–3 p.m., commercial tags not permitted; City Mulching Facility for brush, limb and leaf drop-off, 4765 Florence Road, Monday–Friday 6 a.m.–2 p.m.; brush pickup every 14–21 days; loose grass charge)",
       "url": "https://www.murfreesborotn.gov/1544/Solid-Waste"
+    },
+    {
+      "title": "City of Murfreesboro: Resident Information Sheet (no date shown; chairs, couches and mattresses collected for a fee when scheduled with the Solid Waste Department; garbage you forgot to set at the curb can go to the City's Convenience Center, 648 West Main Street; Solid Waste (615) 893-3681, Monday–Friday 6 a.m.–2:30 p.m.)",
+      "url": "https://www.murfreesborotn.gov/DocumentCenter/View/160/City-Neighborhood-Information-PDF"
+    },
+    {
+      "title": "Rutherford County Solid Waste: Mattress Recycling notice (required since Aug 1, 2026 at the Leanna, Smyrna and Rockvale centers; $25 for each mattress and each box spring, paid to Spring Back Recycling, none kept by the county)",
+      "url": "https://rutherfordcountytn.gov/index.asp?DE=853B13C2-0043-4A4A-8183-4EA7B9057D99&SEC=F48E93EF-24E4-4EDD-8CFF-D01BCEFB03EC"
+    },
+    {
+      "title": "Spring Back Recycling: Rutherford County Resident Recycling (the recycler's own page; page metadata Sept 16, 2026; credit or debit card only, no cash)",
+      "url": "https://www.springbackrecyclingtn.com/rutherford-county-resident-recycling/"
     },
     {
       "title": "City of Murfreesboro: Yard Waste, Brush and Limb Collection (limbs, brush and discarded Christmas trees from all city residents, no fee; pile rules; $10 for loose grass; free mulch at 4765 Florence Road, Monday–Friday 6 a.m.–2 p.m.)",
