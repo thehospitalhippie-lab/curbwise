@@ -97,7 +97,7 @@ La Vergne vacuums up loose leaves by request, and this season it takes requests 
 - **Where:** {{ fee('brush')['where'] }}. It's the county's own landfill, not the Middle Point Landfill, which is a separate site.
 - **Cost:** {{ fee('brush')['fee'] }} for brush. Residents and businesses both pay. (La Vergne's recycling page says the landfill takes yard waste and brush at no charge, but the county's own landfill page lists the fee, so call 615-898-7739 if you want to check.)
 - **When:** Monday–Friday, 7 a.m.–2:45 p.m. Closed on Rutherford County holidays.
-- **Brush only:** paper bags of trimmings aren't accepted. The landfill takes only brush and tires (off the rim, {{ fee('tires')['fee'] }}), and no other waste.
+- **Brush only:** paper bags of trimmings aren't accepted. The landfill takes only brush and tires (off the rim, {{ fee('tires')['fee'] }}; see our [tires guide]({{ url('/murfreesboro/tires/') }})), and no other waste.
 - **Questions:** Rutherford County Solid Waste, 615-898-7739.
 
 ## Turn it into mulch

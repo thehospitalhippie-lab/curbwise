@@ -34,7 +34,7 @@ order: 6
 ### More than 4 tires?
 
 - **Spread them out.** Metro's free drop-off has a monthly limit, so you can bring the rest in later months.
-- **Rutherford County's landfill** (6025 Landfill Road, Murfreesboro) says it's open to the public. It takes tires off the rim only, for $2 each, Monday–Friday, 7 a.m.–2:45 p.m. (closed on county holidays), and asks you to know how many tires you have before you arrive. It's a drive, so call 615-898-7739 before you go.
+- **Rutherford County's landfill** (6025 Landfill Road, Murfreesboro) says it's open to the public. It takes tires off the rim only, for $2 each, Monday–Friday, 7 a.m.–2:45 p.m. (closed on county holidays), and asks you to know how many tires you have before you arrive. It's a drive, so call 615-898-7739 before you go. Our [Murfreesboro tires guide]({{ url('/murfreesboro/tires/') }}) has the details.
 - **Paying someone to haul them?** The state's environment department (TDEC) says tires have to end up at a county waste tire collection site or a permitted tire processor, so ask where your tires are going.
 
 ## Keep tires out of the trash and off the curb
@@ -67,9 +67,9 @@ Other options:
 
 ## Outside Davidson County?
 
-Metro's drop-off is for Davidson County residents. TDEC says every Tennessee county has to provide at least one waste tire collection site, and it keeps a [list of county sites](https://tn.gov/environment/program-areas/sw-mm-waste-tire-program/sw-mm-waste-tire-collection-sites.html). That list was last updated July 12, 2023, so call your county's site before you go. In Rutherford County (Murfreesboro, Smyrna and La Vergne), see our [Murfreesboro and Rutherford County page]({{ url('/murfreesboro/') }}) for the landfill's tire rules.
+Metro's drop-off is for Davidson County residents. TDEC says every Tennessee county has to provide at least one waste tire collection site, and it keeps a [list of county sites](https://tn.gov/environment/program-areas/sw-mm-waste-tire-program/sw-mm-waste-tire-collection-sites.html). That list was last updated July 12, 2023, so call your county's site before you go. In Rutherford County (Murfreesboro, Smyrna and La Vergne), see our [Murfreesboro tires guide]({{ url('/murfreesboro/tires/') }}) for the landfill's tire rules.
 
-## Where the tires end up
+## What old tires can be used for
 
 TDEC's waste tire page lists the uses Tennessee law allows for old tires: fuel for permitted industrial plants, crumb rubber, shredded tire material for engineering projects, civil engineering uses TDEC approves, and other uses it reviews case by case.
 
