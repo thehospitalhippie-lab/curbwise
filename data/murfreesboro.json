@@ -7,19 +7,20 @@
   "source_name": "Rutherford County",
   "authority": "Rutherford County Solid Waste Department",
   "phone": "615-898-7739",
-  "last_checked": "2026-12-15",
-  "hub_lede": "Rutherford County, which includes Murfreesboro, Smyrna and La Vergne, runs 14 Convenience Centers for its residents' household trash, recycling and bulky items, and the City of Murfreesboro picks up bulky items at the curb for a fee. Here's where to go, what each place takes, what it costs, and what to bring.",
+  "last_checked": "2026-12-17",
+  "hub_lede": "Rutherford County, which includes Murfreesboro, Smyrna and La Vergne, runs 14 Convenience Centers for its residents' household trash, recycling and bulky items, and the City of Murfreesboro empties garbage carts each week and picks up bulky items at the curb for a fee. Here's where to go, what each place takes, what it costs, and what to bring.",
   "hub_card": "Rutherford County's Convenience Centers, hours, fees and rules",
   "centers_heading": "Where to go",
   "hub_notes": [
-    "Every county Convenience Center takes bagged household trash and recycling, plus up to 3 bulk items a day. Leanna, Smyrna and Rockvale are the centers that take mattresses for recycling, and the county's disposal page says they take electronics too.",
+    "Every county Convenience Center takes household trash and recycling, plus up to 3 bulk items a day. Leanna, Smyrna and Rockvale are the centers that take mattresses for recycling, and the county's disposal page says they take electronics too.",
     "County pages call the centers Convenience Centers, Recycling Centers or both at once (“Recycling and Convenience Centers”). They're the same places.",
     "Heads up: the county's recycling page says the centers don't take paint, TVs, computers or fluorescent bulbs, while its disposal page lists Leanna, Smyrna and Rockvale for electronics and Leanna for oil-based paint and fluorescent tubes. Call 615-898-7739 to confirm before a trip for those.",
     "The county landfill on Landfill Road (not the Middle Point Landfill) takes only brush and tires. Construction debris and commercial waste go to the Transfer Station there.",
     "Leaves, brush and other yard waste don't go to the Convenience Centers. Brush can go to the county landfill, which takes brush and tires only, and the City of Murfreesboro's mulch facility on Florence Road takes brush, limbs and leaves. Murfreesboro, Smyrna and La Vergne each pick up yard waste at the curb in their own way.",
     "The county's Haley Road Electronic Waste & Recycle Center is closed for remodeling, and the county says it will announce when Haley Road takes all recycling again.",
-    "Live inside Murfreesboro city limits? The city picks up bulky items like couches, chairs and mattresses at the curb, by appointment only: $10 an item for the first three and $30 for each one after that, added to your water bill. Only the person named on the water bill can book it: call Murfreesboro Solid Waste at (615) 893-3681, Monday–Friday, 6 a.m.–2:30 p.m. The city's page doesn't mention the county's mattress-recycling rule, so ask about mattresses, and what it will cost, when you call.",
-    "The City of Murfreesboro also runs its own City Convenience Center at 648 West Main Street, open Tuesday, Wednesday and Friday, 7 a.m.–3 p.m. Its page says “Commercial tags not permitted.” The city's resident information sheet says that if you forget to set your garbage at the curb, you can bring it there. Its pages don't list what else the center takes, so call (615) 893-3681 before you bring anything bigger."
+    "Live inside Murfreesboro city limits? The city empties one 96-gallon garbage cart a week: bag your garbage and have the cart at the curb by 6 a.m. on your pickup day. Crews take only what's inside the cart. Since July 1, 2026, the city's residential charge is $15.50 a cart a month, on your water bill.",
+    "The city also picks up bulky items like couches, chairs and mattresses at the curb, by appointment only: $10 an item for the first three and $30 for each one after that, added to your water bill. Only the person named on the water bill can book it: call Murfreesboro Solid Waste at (615) 893-3681, Monday–Friday, 6 a.m.–2:30 p.m. The city's page doesn't mention the county's mattress-recycling rule, so ask about mattresses, and what it will cost, when you call.",
+    "The City of Murfreesboro also runs its own City Convenience Center at 648 West Main Street, open Tuesday, Wednesday and Friday, 7 a.m.–3 p.m. The city's recycling page calls it the City's Recycling Convenience Center and lists corrugated cardboard, newspapers, No. 1 and No. 2 plastics, steel and aluminum cans, and white paper. Its Solid Waste page says “Commercial tags not permitted.” An undated city resident information sheet says you can also bring garbage you forgot to set at the curb, but the recycling page lists only recyclables, so call (615) 893-3681 before you bring garbage or anything bigger."
   ],
   "map_url": "https://storymaps.arcgis.com/stories/c1cb9c490de94a3c9983ea97a3248e16",
   "map_label": "Find the closest of the 14 centers on the county's map",
@@ -63,7 +64,7 @@
   ],
   "hours": "County Convenience Centers (all but Haley Road): Tuesday, Wednesday and Friday, 9:30 a.m.–5 p.m.; Saturday and Sunday, 7:30 a.m.–3 p.m. (Sundays are for household garbage and recycling only). Closed Mondays, Thursdays and holidays. Transfer Station: Monday–Friday, 4 a.m.–4 p.m. (residents are asked to come 6 a.m.–2 p.m.); Saturday, 6 a.m.–noon. Landfill (brush and tires): Monday–Friday, 7 a.m.–2:45 p.m., closed on county holidays. City of Murfreesboro mulch facility (4765 Florence Road): Monday–Friday, 6 a.m.–2 p.m. City of Murfreesboro's City Convenience Center (648 West Main Street): Tuesday, Wednesday and Friday, 7 a.m.–3 p.m.",
   "rules": [
-    "The county's centers are for Rutherford County residents and household waste only. No commercial waste.",
+    "The county's centers are for Rutherford County residents and household waste only. No commercial waste. Be ready to show proof of residency.",
     "One visit a day, up to about one level pickup-truck load of household trash.",
     "Bulk items at the county's centers: up to 3 a day, and none on Sundays. On Sundays the county's centers take only household garbage and recycling.",
     "Separate your recycling from your trash before you arrive, and wait your turn in line at the compactors.",
@@ -75,10 +76,10 @@
   "fees": [
     {
       "key": "household",
-      "material": "Bagged household trash and recycling",
+      "material": "Household trash and recycling",
       "where": "Every county Convenience Center",
-      "fee": "No fee listed",
-      "limits": "1 visit a day, up to about a level pickup-truck load of household trash"
+      "fee": "Free (county residents)",
+      "limits": "1 visit a day, up to about a level pickup-truck load of household trash. Be ready to show proof that you live in Rutherford County"
     },
     {
       "key": "bulk",
@@ -95,6 +96,20 @@
       "limits": "$25 for each mattress and each box spring. At Leanna, Smyrna and Rockvale the county says the fee goes to its recycling partner, Spring Back Recycling, whose own page says it takes credit or debit cards only, no cash. At the Transfer Station, pay by credit or debit card. You unload it yourself"
     },
     {
+      "key": "city_garbage",
+      "material": "Weekly garbage cart pickup (City of Murfreesboro residents)",
+      "where": "Curbside, inside Murfreesboro city limits",
+      "fee": "$15.50 a cart a month",
+      "limits": "Since July 1, 2026, on your water bill. The city's June 5, 2026 budget news release says the residential fee rose from $13.50 to $15.50 a month, though its FAQ still shows $13.50, so call 615-893-3681 if your bill looks wrong. Each single-family home gets one 96-gallon cart, emptied once a week; regular routes run Monday–Thursday. Bag your garbage, have the cart at the curb by 6 a.m. on your day, and take it back the same day. Crews empty only what's inside the cart"
+    },
+    {
+      "key": "extra_cart",
+      "material": "Extra garbage cart (City of Murfreesboro residents)",
+      "where": "City of Murfreesboro Solid Waste Department, 4765 Florence Rd, or by phone or mail",
+      "fee": "$74.75 each",
+      "limits": "Tax included (since Nov 1, 2025). Each cart also adds $15.50 a month to your water bill (since July 1, 2026). Only the person named on the water bill can buy one: call 615-893-3681, mail a check or money order, or pay in person Monday–Friday, 6 a.m.–2 p.m. (check, money order, or cash in exact change). Non-refundable; delivered the next business day after payment"
+    },
+    {
       "key": "city_bulky",
       "material": "Bulky items at the curb, like couches, chairs and mattresses (City of Murfreesboro residents)",
       "where": "Curbside, inside Murfreesboro city limits, by appointment",
@@ -103,10 +118,10 @@
     },
     {
       "key": "city_cc",
-      "material": "Household garbage you forgot to set at the curb",
-      "where": "Murfreesboro City Convenience Center, 648 West Main St",
+      "material": "Recycling: corrugated cardboard, newspapers, No. 1 and No. 2 plastics, steel and aluminum cans, white paper (City of Murfreesboro)",
+      "where": "Murfreesboro City Convenience Center (the city's Recycling Convenience Center), 648 West Main St",
       "fee": "No fee listed",
-      "limits": "Tuesday, Wednesday and Friday, 7 a.m.–3 p.m. The city's page says “Commercial tags not permitted.” Its pages don't say what else the center takes or who may use it, so call 615-893-3681 first"
+      "limits": "Tuesday, Wednesday and Friday, 7 a.m.–3 p.m. The city's Solid Waste page says “Commercial tags not permitted.” An undated city resident information sheet says garbage you forgot to set at the curb can go there too, but the city's recycling page lists only recyclables, so call 615-893-3681 before you bring garbage"
     },
     {
       "key": "electronics",
@@ -210,7 +225,7 @@
       "url": "https://rutherfordcountytn.gov/solidwaste"
     },
     {
-      "title": "Rutherford County Solid Waste: Transfer Station (hours, rates, mattress recycling, safety gear)",
+      "title": "Rutherford County Solid Waste: Transfer Station (household waste from county residents collected free of charge at the 14 Convenience Centers, with proof of residency; hours, rates, mattress recycling, safety gear)",
       "url": "https://rutherfordcountytn.gov/transfer_station"
     },
     {
@@ -238,7 +253,7 @@
       "url": "https://www.lavergnetn.gov/288/Brush-Truck-Service"
     },
     {
-      "title": "City of Murfreesboro: Solid Waste (bulky item collection: $10 an item for the first 3 and $30 each after that, added to the water bill, scheduled at 615-893-3681 by the person named on the water bill; a mattress and matching box spring, a matching headboard, footboard and rails, or a sectional sofa count as 1 item; its FAQ: nothing set out by the curb is picked up, and furniture needs an appointment; City Convenience Center, 648 West Main Street, Tuesday, Wednesday and Friday 7 a.m.–3 p.m., commercial tags not permitted; City Mulching Facility for brush, limb and leaf drop-off, 4765 Florence Road, Monday–Friday 6 a.m.–2 p.m.; brush pickup every 14–21 days; loose grass charge)",
+      "title": "City of Murfreesboro: Solid Waste (curbside collection of household garbage and yard waste; regular collection days Monday–Thursday; one free 96-gallon cart, emptied once a week; bulky item collection: $10 an item for the first 3 and $30 each after that, added to the water bill, scheduled at 615-893-3681 by the person named on the water bill; a mattress and matching box spring, a matching headboard, footboard and rails, or a sectional sofa count as 1 item; its FAQ: nothing set out by the curb is picked up, and furniture needs an appointment; City Convenience Center, 648 West Main Street, Tuesday, Wednesday and Friday 7 a.m.–3 p.m., commercial tags not permitted; City Mulching Facility for brush, limb and leaf drop-off, 4765 Florence Road, Monday–Friday 6 a.m.–2 p.m.; brush pickup every 14–21 days; loose grass charge)",
       "url": "https://www.murfreesborotn.gov/1544/Solid-Waste"
     },
     {
@@ -260,6 +275,42 @@
     {
       "title": "City of La Vergne: Recycling & Waste Services (yard waste and brush taken at no charge at the Rutherford County Landfill or Murfreesboro Mulch Facility)",
       "url": "https://www.lavergnetn.gov/401/Recycling-Waste-Services"
+    },
+    {
+      "title": "City of Murfreesboro: Garbage Collection Procedures (weekly residential collection; cart at the curb by 6 a.m. on collection day, garbage bagged, cart removed the same day; one 96-gallon cart for each single-family household; new homes call for a cart; apartment complexes usually tell residents their options; additional carts $74.75 each, tax included, from Nov 1, 2025; from July 1, 2026, residential service fees of $15.50 per cart, per month, on the water resource bill)",
+      "url": "https://www.murfreesborotn.gov/1545/Garbage-Collection-Procedures"
+    },
+    {
+      "title": "City of Murfreesboro: Additional Trash Cart ($74.75 each; $15.50 per residential cart, per month, from July 1, 2026; only the person listed on the water bill may buy carts; by mail or in person at 4765 Florence Road, cash in exact change only; non-refundable; delivered the next business day after payment)",
+      "url": "https://www.murfreesborotn.gov/1756/Additional-Trash-Cart"
+    },
+    {
+      "title": "City of Murfreesboro: Holiday Garbage Collection (no change to residential pickup for Christmas Eve or Christmas Day 2026 or New Year's Day 2027; the 2027 schedule; text borogarbage to 38276 for schedule-change alerts)",
+      "url": "https://www.murfreesborotn.gov/1548/Holiday-Garbage-Collection"
+    },
+    {
+      "title": "City of Murfreesboro: Residential ASL Garbage Collection Holiday Schedule, 2026 (PDF)",
+      "url": "https://www.murfreesborotn.gov/DocumentCenter/View/35871/2026-Residential-ASL-Garbage-Collection-Holiday-Schedule"
+    },
+    {
+      "title": "City of Murfreesboro: Residential ASL Garbage Collection Holiday Schedule, 2027 (PDF; five Monday holidays slide the week's pickups one day; Veterans Day and Thanksgiving move Thursday pickups to Friday; no change for Christmas Day, observed Monday, Dec 27, or the other holidays)",
+      "url": "https://www.murfreesborotn.gov/DocumentCenter/View/41290/2027-Residential-ASL-Garbage-Collection-Holiday-Schedule-PDF"
+    },
+    {
+      "title": "City of Murfreesboro: Solid Waste FAQs (residential garbage fee listed as $13.50; brush every 14–21 days; nothing set out by the curb is picked up, so call to schedule furniture)",
+      "url": "https://www.murfreesborotn.gov/Faq.aspx?TID=21"
+    },
+    {
+      "title": "Consolidated Utility District of Rutherford County: Solid Waste Billing FAQ (no date shown; CUD bills the City of Murfreesboro's $15.50 monthly, per-container charge to about 17,500 of its customers; one answer also mentions a $5 fee)",
+      "url": "https://www.cudrc.com/frequently-asked-questions/solid-waste-billing-faq/"
+    },
+    {
+      "title": "City of Murfreesboro: Recycling and Hazardous Waste Collections (the City's Recycling Convenience Center, 648 W. Main St., Tuesday, Wednesday and Friday 7 a.m.–3 p.m.: corrugated cardboard, newspapers, No. 1 and No. 2 plastics, steel and aluminum cans, white paper; oil-based paint collected by Rutherford County Solid Waste by appointment only)",
+      "url": "https://www.murfreesborotn.gov/1546/Recycling"
+    },
+    {
+      "title": "City of Murfreesboro: City Council approves FY27 Budget with no Property Tax Hike (news flash, June 5, 2026; residential solid waste fee up $2.00, from $13.50 to $15.50 per month)",
+      "url": "https://www.murfreesborotn.gov/m/newsflash/home/detail/5522"
     }
   ],
   "haul_away": [

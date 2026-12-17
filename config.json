@@ -114,6 +114,10 @@
     "/murfreesboro/tires/": {
       "title": "Tire Disposal in Murfreesboro: $2 a Tire | Curbwise",
       "description": "Tire disposal in Murfreesboro, Smyrna and La Vergne: the county landfill takes tires off the rim for $2 each on weekdays. See hours and what to bring."
+    },
+    "/murfreesboro/bulk-trash/": {
+      "title": "Murfreesboro Trash Pickup: Carts & Bulk Items | Curbwise",
+      "description": "Murfreesboro trash pickup: one cart a week, out by 6 a.m. Big items: 3 a day at county centers, or from $10 an item by appointment. See holiday weeks."
     }
   },
   "more_help": {

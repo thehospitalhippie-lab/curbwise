@@ -28,7 +28,7 @@ Since August 1, 2026, Rutherford County Solid Waste requires mattresses and box 
 - **Where:** {{ centers('leanna', 'smyrna', 'rockvale') }}
 - **Cost:** $25 for each mattress and $25 for each box spring.
 - **When:** Tuesday, Wednesday and Friday, 9:30 a.m.–5 p.m., or Saturday, 7:30 a.m.–3 p.m. Skip Sundays: the centers take only household garbage and recycling then, and no bulk items. They're closed Mondays, Thursdays and holidays such as Thanksgiving, Christmas Eve, Christmas Day and New Year's Day.
-- **Who:** Rutherford County residents only.
+- **Who:** Rutherford County residents only. Be ready to show proof of residency.
 - **Unloading:** you place your mattress and box spring yourself, where staff tell you, so bring enough help to lift them safely.
 - **Paying:** the county's pages don't say how the fee is paid at the centers, but Spring Back's own Rutherford County page says it takes **credit or debit cards only** and no cash. Call the Solid Waste Department at 615-898-7739 with questions.
 
@@ -52,7 +52,7 @@ The county says its recycling program doesn't affect mattress stores' haul-away 
 
 The **City of Murfreesboro** picks up bulky items at the curb, by appointment, for **$10 an item** for the first three and $30 for each one after that, added to your water bill. The city's page counts a mattress and its matching box spring as **one item**. Call Murfreesboro Solid Waste at 615-893-3681, Monday–Friday, 6 a.m.–2:30 p.m., to book. Only the person named on the water bill can schedule, and the city won't pick up furniture or a mattress set out by the curb without an appointment.
 
-The city's page doesn't mention the county's mattress-recycling rule, which began August 1, 2026, so ask about mattresses, and what you'll pay, when you call. The county also sends questions about city garbage collection or trash carts to that number.
+The city's page doesn't mention the county's mattress-recycling rule, which began August 1, 2026, so ask about mattresses, and what you'll pay, when you call. The county also sends questions about city garbage collection or trash carts to that number. Our [Murfreesboro trash and bulk pickup guide]({{ url('/murfreesboro/bulk-trash/') }}) has the city's cart rules and holiday weeks.
 
 ## What to bring, and what to skip
 
@@ -79,7 +79,7 @@ More places and rules are on our [Murfreesboro and Rutherford County page]({{ hu
 
 - Rutherford County Solid Waste, *Where to Dispose* (mattress and box spring recycling since Aug 1, 2026 at Leanna, Smyrna and Rockvale; $25 each, paid to Spring Back Recycling, none kept by the county; you unload with your own help; store haul-away not affected; residents only; electronics; donations; Murfreesboro Solid Waste's number): <https://rutherfordcountytn.gov/waste-disposal>
 - Rutherford County Solid Waste, *Mattress Recycling* (news notice, no date shown; required since Aug 1, 2026 at the Leanna, Smyrna and Rockvale centers; $25 for each mattress and each box spring, paid to Spring Back Recycling, none kept by the county; store haul-away not affected; unload your own, with enough help): <https://rutherfordcountytn.gov/index.asp?DE=853B13C2-0043-4A4A-8183-4EA7B9057D99&SEC=F48E93EF-24E4-4EDD-8CFF-D01BCEFB03EC>
-- Rutherford County Solid Waste, *Transfer Station* (mattresses no longer sent to the landfill; residents and commercial customers take them to the Transfer Station scale; $25 each by credit or debit card; no company named; hours; residents asked to come 6 a.m.–2 p.m. on weekdays; hard hats and high-visibility clothing): <https://rutherfordcountytn.gov/transfer_station>
+- Rutherford County Solid Waste, *Transfer Station* (residents should be ready to show proof of residency at the 14 Convenience Centers; mattresses no longer sent to the landfill; residents and commercial customers take them to the Transfer Station scale; $25 each by credit or debit card; no company named; hours; residents asked to come 6 a.m.–2 p.m. on weekdays; hard hats and high-visibility clothing): <https://rutherfordcountytn.gov/transfer_station>
 - Rutherford County Solid Waste, *Recycling* (Convenience Center hours; no bulk items on Sundays; 3 bulk items a day, with a mattress among its examples; centers don't take paint, TVs or computers; trailers and box trucks; no dumping when closed; holiday closures): <https://rutherfordcountytn.gov/recycling>
 - Rutherford County Solid Waste, *Solid Waste* (center and Transfer Station hours; Sundays are household garbage only): <https://rutherfordcountytn.gov/solidwaste>
 - Rutherford County Solid Waste, *News & Notices* (other holiday closures and center notices): <https://rutherfordcountytn.gov/solid-waste-news>
