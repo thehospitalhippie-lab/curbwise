@@ -118,6 +118,14 @@
     "/murfreesboro/bulk-trash/": {
       "title": "Murfreesboro Trash Pickup: Carts & Bulk Items | Curbwise",
       "description": "Murfreesboro trash pickup: one cart a week, out by 6 a.m. Big items: 3 a day at county centers, or from $10 an item by appointment. See holiday weeks."
+    },
+    "/clarksville/": {
+      "title": "Bi-County Landfill Hours & Convenience Centers | Curbwise",
+      "description": "Bi-County landfill and drop-off hours for Clarksville and Montgomery County, what residents pay, mattress fees and holiday closures. Plan your trip."
+    },
+    "/clarksville/bulk-trash/": {
+      "title": "Clarksville Trash Pickup: No City Service | Curbwise",
+      "description": "Clarksville has no city trash pickup. Drop off everyday trash and recycling at Bi-County sites at no extra charge, or hire a hauler. See hours and fees."
     }
   },
   "more_help": {

@@ -1,0 +1,262 @@
+{
+  "slug": "clarksville",
+  "name": "Clarksville",
+  "state": "TN",
+  "county": "Montgomery County",
+  "order": 3,
+  "source_name": "Bi-County and Montgomery County",
+  "authority": "Bi-County Solid Waste Management office",
+  "phone": "931-648-5751",
+  "last_checked": "2026-12-18",
+  "hub_lede": "Neither the City of Clarksville nor Montgomery County picks up household trash or recycling at the curb. Bi-County Solid Waste Management runs the landfill and the drop-off sites where Montgomery County residents take everyday household trash and recycling at no extra charge. Here's where they are, when they're open, what they take, what it costs, and what to bring.",
+  "hub_card": "Bi-County's landfill and drop-off sites: hours, fees and rules",
+  "centers_heading": "Bi-County's sites in Montgomery County",
+  "hub_notes": [
+    "There's no city or county trash truck: Montgomery County's sustainability FAQ says the city and county don't collect household trash or recycling at homes or businesses. You can hire a private trash company, or take it yourself to one of the Bi-County sites below.",
+    "Bi-County Solid Waste Management is the solid waste authority that Montgomery and Stewart counties formed in 1974. It serves both counties and Fort Campbell and gets no tax dollars for landfill operations. This page covers its Montgomery County sites.",
+    "Since Jan. 1, 2023, Bi-County charges for heavy loads, mattresses, box springs, Freon appliances, wood waste over 500 lbs a day and demolition waste at its landfill (see the table). Mattresses, box springs and Freon appliances go only to the main landfill on Dover Road, and so do all trailers.",
+    "Holidays: Bi-County says all its operations close on Christmas Eve (Thursday, Dec. 24) and Christmas Day (Friday, Dec. 25). On New Year's Eve (Thursday, Dec. 31) the landfills keep regular hours, and everything closes on New Year's Day (Friday, Jan. 1, 2027).",
+    "Heads up: Bi-County says the Transfer Station's pit at 1230 Highway Drive has been closed since Friday, Dec. 11, 2026, for mechanical repairs, until further notice. The Highway Drive complex also has a convenience center, and both close on Thursdays. Call 931-648-5751 before you take anything there."
+  ],
+  "not_accepted_heading": "Not taken at the convenience centers",
+  "centers": [
+    {
+      "key": "landfill",
+      "name": "Bi-County Main Landfill",
+      "address": "3212 Dover Rd, Woodlawn, TN"
+    },
+    {
+      "key": "woodlawn",
+      "name": "Woodlawn Convenience Center",
+      "address": "3210 Dover Rd, Woodlawn, TN (entrance at Dover Road/Hwy 79 and 101st Airborne Division Road)"
+    },
+    {
+      "key": "bopeep",
+      "name": "Bo Peep Center",
+      "address": "191 Bo Peep Ln"
+    },
+    {
+      "key": "fredonia",
+      "name": "Fredonia Center",
+      "address": "4675 Ashland City Hwy (Hwy 12), about 8 miles from the 41-A Bypass, just past Fredonia One-Stop Market"
+    },
+    {
+      "key": "ferry",
+      "name": "Ferry Road Convenience Center",
+      "address": "2351 Ferry Rd, where old and new Highway 48/13 meet"
+    },
+    {
+      "key": "sango",
+      "name": "Sango Center",
+      "address": "77 Quail Hollow Rd, off Highway 41-A South"
+    },
+    {
+      "key": "southside",
+      "name": "Southside Center",
+      "address": "5068 Highway 48, at the corner of Southside Road"
+    },
+    {
+      "key": "arcata",
+      "name": "Arcata/St. Bethlehem Convenience Center",
+      "address": "3801 Guthrie Hwy (Highway 79 North), about 1½ miles past the I-24 overpasses"
+    },
+    {
+      "key": "transfer",
+      "name": "Transfer Station (Highway Drive complex)",
+      "address": "1230 Highway Dr, Clarksville, TN"
+    },
+    {
+      "key": "bargepoint",
+      "name": "Barge Point Road Station",
+      "address": "730 Barge Point Rd, Clarksville, TN"
+    },
+    {
+      "key": "cd",
+      "name": "St. Bethlehem Construction and Demolition Landfill",
+      "address": "4577 Guthrie Hwy (Highway 79 North, at I-24 exit 4)"
+    }
+  ],
+  "hours": "Convenience centers, the Transfer Station and Barge Point Road Station: 7 a.m.–6 p.m. on the days each one is open. Woodlawn: every day. Bo Peep, Fredonia, Ferry Road, Sango, Arcata/St. Bethlehem and Barge Point Road: Monday, Wednesday, Friday, Saturday and Sunday. Southside: Monday, Wednesday, Friday and Saturday. Transfer Station and the Highway Drive Convenience Center: every day but Thursday (the Transfer Station's pit is closed for repairs; see above). Main Landfill: Monday–Friday, 5:30 a.m.–4 p.m.; Saturday, 7 a.m.–4 p.m. St. Bethlehem Construction and Demolition Landfill: Monday–Friday, 6:30 a.m.–3:30 p.m.",
+  "rules": [
+    "The convenience centers are for Montgomery County residents, and staff check residency by your license plate. Just moved here and don't have a Montgomery County plate yet? You may be asked for a Bi-County user fee bill, a utility bill or a rental agreement.",
+    "Your Bi-County user fee ($5 a month) covers everyday drop-offs: household trash and recyclables at the convenience centers, and loads up to 500 lbs at the main landfill. Montgomery County's November 2022 release says free small loads depend on Bi-County verifying your name, address and up-to-date user fee payments.",
+    "Sort your recyclables into the separate bins. Bi-County has no sorting facility, so it can't separate a mixed load later.",
+    "Trailers and heavy loads go to the main landfill at 3212 Dover Road. Bi-County's brochure says the convenience centers limit how much they take, and Montgomery County's November 2022 release says the Transfer Station no longer takes trailers.",
+    "Mattresses, box springs and Freon appliances like refrigerators and air conditioners go only to the main landfill, $10 each. Bi-County removes the refrigerant gases and recycles fridges and AC units.",
+    "No limbs or brush at the convenience centers. The Transfer Station takes limbs up to 4 feet long and 3 inches across, and Bi-County asks you to bring limbs and brush to the main landfill when you can, to be ground into mulch.",
+    "Bringing tires? Bi-County's main page says it now requires private individuals to give their name, address and number of tires, which it keeps on file for the state.",
+    "Car batteries go in the battery container or area at a convenience center or the Transfer Station. Ask the attendant how.",
+    "Paying a landfill charge: Bi-County's page says it takes cash, check, Mastercard and Visa, but lists the $10 charge for mattresses and Freon appliances as cash or check only."
+  ],
+  "fees": [
+    {
+      "key": "household",
+      "material": "Household trash and recycling",
+      "where": "Every Bi-County convenience center",
+      "fee": "No extra charge (covered by the Bi-County user fee)",
+      "limits": "Montgomery County residents. Staff check your license plate; new residents may be asked for a Bi-County bill, a utility bill or a rental agreement. Sort recyclables into the separate bins. The centers limit how much they take, so bring big loads to the main landfill"
+    },
+    {
+      "key": "landfill_loads",
+      "material": "Household waste loads at the main landfill (by weight)",
+      "where": "Main landfill, 3212 Dover Rd, Woodlawn",
+      "fee": "Up to 500 lbs: no extra charge. 501–1,000 lbs: $20. 1,001–2,500 lbs: $30. 2,501 lbs and up: $48 a ton",
+      "limits": "Since Jan. 1, 2023. Montgomery County's November 2022 release says free small loads depend on Bi-County verifying your name, address and up-to-date user fee payments. One line on Bi-County's page for the heaviest loads also shows $30, so call to confirm. All trailers go to the main landfill. The county's 2022 release priced trailer loads by size ($20 or $30) instead, so ask what a trailer load will cost"
+    },
+    {
+      "key": "user_fee",
+      "material": "Bi-County user fee (every occupied home)",
+      "where": "Billed by Bi-County every 3 months",
+      "fee": "$5 a month ($15 a quarter, or $60 a year)",
+      "limits": "One fee per household, not per person, in the name of the household member on the electric bill. It isn't a trash pickup service. Pay online by card (a convenience fee applies), by check or money order by mail, or at any Legends Bank in Clarksville or Dover. Late fines start after 90 days"
+    },
+    {
+      "key": "mattress",
+      "material": "Mattresses and box springs",
+      "where": "Main landfill only, 3212 Dover Rd, Woodlawn",
+      "fee": "$10 each",
+      "limits": "Since Jan. 1, 2023. Bi-County lists this charge as cash or check only"
+    },
+    {
+      "key": "fridge",
+      "material": "Freon appliances: refrigerators, air conditioners and other cooling units",
+      "where": "Main landfill only, 3212 Dover Rd, Woodlawn",
+      "fee": "$10 each",
+      "limits": "Bi-County removes the refrigerant gases and recycles the unit. It lists this charge as cash or check only"
+    },
+    {
+      "key": "wood_waste",
+      "material": "Wood waste",
+      "where": "Main landfill, 3212 Dover Rd, Woodlawn",
+      "fee": "$46 a ton above the first 500 lbs a day",
+      "limits": "Since Jan. 1, 2023. The first 500 lbs a day is covered by the user fee"
+    },
+    {
+      "key": "limbs",
+      "material": "Limbs and brush",
+      "where": "Transfer Station (small limbs) or the main landfill",
+      "fee": "No separate fee listed",
+      "limits": "Not at the convenience centers. The Transfer Station takes limbs up to 4 feet long and 3 inches across (call first while its pit is closed). Bi-County asks you to bring limbs and brush to the main landfill when you can, to be ground into mulch; ask whether its wood-waste charge applies to a big load"
+    },
+    {
+      "key": "demolition",
+      "material": "Demolition and remodel waste (private individuals)",
+      "where": "Bi-County's landfill (call to ask which site)",
+      "fee": "$10 a cubic yard",
+      "limits": "Since Jan. 1, 2023. The user fee covers a standard pickup truck bed, SUV or passenger vehicle load. Shingle trailers of 5 yards or more pay a $100 surcharge, and all trailers go to the main landfill. Bi-County also runs the St. Bethlehem Construction and Demolition Landfill, open Monday–Friday, 6:30 a.m.–3:30 p.m."
+    },
+    {
+      "key": "latex_paint",
+      "material": "Latex paint",
+      "where": "Main landfill, 3212 Dover Rd, Woodlawn",
+      "fee": "No fee listed",
+      "limits": "Taken separately, only when the scales are open"
+    },
+    {
+      "key": "electronics",
+      "material": "Electronics: TVs, computers, laptops, cell phones",
+      "where": "Main landfill, 3212 Dover Rd, Woodlawn",
+      "fee": "No fee listed",
+      "limits": "Taken for recycling, only when the scales are open. Bi-County's pages don't list a charge, so ask"
+    },
+    {
+      "key": "tires",
+      "material": "Tires, off the rim",
+      "where": "Main landfill, 3212 Dover Rd, Woodlawn",
+      "fee": "Call for the price",
+      "limits": "Bi-County's services page lists tires off the rims among the wastes it accepts, and its main page says private individuals must give their name, address and number of tires. Its pages don't give a price or say where tires still on the rim go"
+    },
+    {
+      "key": "motor_oil",
+      "material": "Used motor oil",
+      "where": "Any convenience center",
+      "fee": "No fee listed",
+      "limits": "Montgomery County residents"
+    },
+    {
+      "key": "car_battery",
+      "material": "Car batteries (wet cell)",
+      "where": "A convenience center or the Transfer Station",
+      "fee": "No fee listed",
+      "limits": "Use the battery container or area, and ask the attendant how"
+    },
+    {
+      "key": "rechargeable",
+      "material": "Rechargeable batteries",
+      "where": "Main landfill, 3212 Dover Rd, Woodlawn",
+      "fee": "No fee listed",
+      "limits": "Bi-County says alkaline batteries can go in the garbage"
+    },
+    {
+      "key": "hhw",
+      "material": "Household hazardous waste: chemicals, lawn and garden products, car fluids",
+      "where": "Bi-County's collection days",
+      "fee": "Free",
+      "limits": "Montgomery County's Feb. 27, 2026 notice announced one for Saturday, March 28, 2026, at Veterans Plaza, 350 Pageant Lane. Check Bi-County's page or call 931-648-5751 for the next date"
+    }
+  ],
+  "not_accepted": [
+    "Limbs and brush (small limbs go to the Transfer Station; Bi-County asks you to bring limbs and brush to the main landfill when you can)",
+    "Mattresses, box springs and Freon appliances like refrigerators and air conditioners (main landfill only, $10 each)",
+    "Trailer loads and heavy loads (main landfill)"
+  ],
+  "sources": [
+    {
+      "title": "Bi-County Solid Waste Management: Welcome to Bi-County (no date shown; landfill charges effective Jan. 1, 2023, for loads over 500 lbs, mattresses, box springs, Freon appliances, wood waste and demolition waste; all trailers to the main landfill; payment; tire records; the new Woodlawn Convenience Center; the Highway Drive complex closed Thursdays; holiday schedule; Transfer Station pit closed from Friday, Dec. 11, 2026, until further notice; formed in 1974 by Montgomery and Stewart counties; serves both counties and Fort Campbell)",
+      "url": "https://montgomerytn.gov/bi-county"
+    },
+    {
+      "title": "Bi-County: Convenience/Recycling Center Locations and Hours (no date shown; every site's address, days and hours)",
+      "url": "https://montgomerytn.gov/bi-county/locations"
+    },
+    {
+      "title": "Bi-County: User Fee Frequently Asked Questions (no date shown; $15 a quarter or $60 a year, per household; residents drop off household trash and recyclables at the centers and main landfill at no additional cost; not a trash service; payment options and late fines)",
+      "url": "https://montgomerytn.gov/bi-county/user-fee-faq"
+    },
+    {
+      "title": "Bi-County: Accepted Items FAQs (no date shown; refrigerators and cooling devices to the landfill, $10 each; tree limbs; car batteries; used motor oil)",
+      "url": "https://montgomerytn.gov/bi-county/faq"
+    },
+    {
+      "title": "Bi-County: Operations and Services (no date shown; wastes accepted, including tires off the rims; alkaline and rechargeable batteries; latex paint and electronics at the Dover Road site when the scales are open)",
+      "url": "https://montgomerytn.gov/bi-county/services"
+    },
+    {
+      "title": "Bi-County: Facts About the Landfill (undated older page; the main landfill is open to residents for large items and loads that trash services can't handle, latex paint and electronics; household hazardous waste days at no additional cost)",
+      "url": "https://montgomerytn.gov/bi-county/facts-about-landfill"
+    },
+    {
+      "title": "Bi-County Solid Waste Management brochure (undated; $5 a month flat fee; new residents' first bill; the Transfer Station and convenience centers limit how much they take)",
+      "url": "https://montgomerytn.gov/storage/departments/comm/bi-county.pdf"
+    },
+    {
+      "title": "Montgomery County Green Certification Program: FAQs (no date shown; no city or county trash or recycling pickup at homes or businesses; residency checked by license plate; recyclables sorted on site)",
+      "url": "https://montgomerytn.gov/green/sustain/faqs"
+    },
+    {
+      "title": "Montgomery County Green Certification Program: Recycling (no date shown; Bi-County site hours; Bi-County among the electronics drop-offs)",
+      "url": "https://montgomerytn.gov/green/sustain/recycling"
+    },
+    {
+      "title": "Montgomery County Government: Bi-County Solid Waste Management Helps Residents with Spring Cleaning (Feb. 27, 2026; free household hazardous waste day, Saturday, March 28, 2026)",
+      "url": "https://montgomerytn.gov/article/id/451"
+    },
+    {
+      "title": "Montgomery County Government news archive: Fee Structure Changes Set for Bi-County Landfill (Nov. 22, 2022, last edited April 17, 2025; fees approved by the Bi-County Board for large loads, effective Jan. 1, 2023; small loads free subject to verification; trailers no longer taken at the Transfer Station)",
+      "url": "https://montgomerytn.gov/archived-articles/gov?page=31"
+    },
+    {
+      "title": "Tennessee Department of Environment and Conservation: Household Hazardous Waste, Acceptable and Unacceptable Items (updated Oct. 14, 2025)",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program/hhw-acceptable-unacceptable-items.html"
+    }
+  ],
+  "haul_away": [
+    {
+      "name": "LoadUp",
+      "blurb": "Book online with an upfront price; pickup from inside your home or outside.",
+      "url": "https://goloadup.com/clarksville-tn/bulk-item-pickup/",
+      "affiliate": false,
+      "checked": "2026-12-18"
+    }
+  ]
+}
