@@ -1,19 +1,21 @@
 ---
-title: Where to recycle glass, boxes and foam in Nashville
-description: Glass can't go in Nashville's curbside recycling cart. Where to take glass bottles and jars, extra boxes, foam coolers and packaging, and food scraps: Metro's seven recycling drop-off sites and its four Convenience Centers, with hours and what each one takes.
+title: Where to recycle glass, boxes, foam and plastic bags in Nashville
+description: Glass, foam and plastic bags can't go in Nashville's curbside recycling cart. Where to take glass bottles and jars, extra boxes, foam coolers and packaging, plastic bags and bubble wrap, and food scraps: Metro's seven recycling drop-off sites and four Convenience Centers, with hours and what each one takes, plus the store bins Kroger, Publix and Walmart describe.
 path: /nashville/recycling-drop-off/
 kind: guide
 city: nashville
-item_label: Glass, boxes & foam recycling
-summary: Glass and extra boxes go to 7 drop-off sites or any center; foam goes free to East
+item_label: Glass, boxes, foam & bags
+summary: Glass and boxes to 7 drop-off sites or any center; foam free at East; plastic bags to store bins
 eyebrow: Nashville · Recycling drop-off
-lede: Glass and foam can't go in your curbside recycling cart, and holiday boxes can fill it fast. Metro takes all three at drop-off spots, with foam at just one center. Here's where they are, what each one takes, and how to get it ready.
-updated: 2026-12-04
+lede: Glass, foam and plastic bags can't go in your curbside recycling cart, and holiday boxes can fill it fast. Metro takes glass and boxes at its drop-off spots and foam at one center, and some stores have bins for plastic bags and bubble wrap. Here's where they are, what each one takes, and how to get it ready.
+updated: 2026-12-19
 order: 14
 ---
 
 <div class="answer" markdown="1">
-**Quick answer:** **Glass bottles and jars** can't go in your curbside recycling cart. Take them, along with anything else your cart takes (cardboard, paper, cans, and plastic bottles, jugs and jars), to one of Metro's **seven recycling drop-off sites** or any of its **four Convenience Centers**. Recycling is **free** at the centers, Metro lists no fee for the drop-off sites, and five of the sites are open 24 hours a day. Everything goes in **loose, clean, empty and dry**, sorted into the labeled bins, with boxes flattened. Clean, rigid **foam** (coolers, packing blocks, and foam egg cartons, trays, plates, cups and takeout containers) goes free to the **East Convenience Center** only. No packing peanuts or soft foam. **Food scraps** are free at any Convenience Center.
+**Quick answer:** **Glass bottles and jars** can't go in your curbside recycling cart. Take them, along with anything else your cart takes (cardboard, paper, cans, and plastic bottles, jugs and jars), to one of Metro's **seven recycling drop-off sites** or any of its **four Convenience Centers**. Recycling is **free** at the centers, Metro lists no fee for the drop-off sites, and five of the sites are open 24 hours a day. Everything goes in **loose, clean, empty and dry**, sorted into the labeled bins, with boxes flattened. Clean, rigid **foam** (coolers, packing blocks, and foam egg cartons, trays, plates, cups and takeout containers) goes free to the **East Convenience Center**, Metro's only foam drop-off. No packing peanuts or soft foam. **Food scraps** are free at any Convenience Center.
+
+**Plastic bags, plastic wrap and bubble wrap** don't go in Metro's recycling at all. Kroger and Publix say bins at their stores take plastic bags, package wrap and bubble wrap, and Walmart says it began offering bins for bags and film in 2021. Check that your store has one. **Packing peanuts:** Metro's recycling and its foam drop-off don't take them, and Publix says its bins don't either, so save them to reuse.
 </div>
 
 ## What the drop-off bins take
@@ -65,12 +67,27 @@ Metro's four Convenience Centers take everything the drop-off sites do, glass in
 - **Cardboard can't go in your trash cart.** Metro Code bans it from household trash. Flatten boxes and put them in your recycling cart, or take them to a drop-off site or a Convenience Center.
 - **Cart full?** Curbside recycling is picked up every other week, and boxes set beside your cart won't be picked up. Recycling carts are {{ fee('recycling_cart')['fee'] | lower }}, and you can have up to two: request one with [hubNashville's cart service form](https://hub.nashville.gov/s/request-type/a0ut0000000IlGWAA0/cart-service?language=en_US). Holidays can move your pickup day: Friday routes are picked up Monday, Dec 28 for Christmas and Monday, Jan 4, 2027 for New Year's. Christmas Eve, Thursday, Dec 24, is a normal pickup day, even though the Convenience Centers are closed. Our [curbside pickup guide]({{ url('/nashville/bulk-trash/') }}) has the details.
 - **Foam that came in the box** (the blocks around a new TV, appliance or piece of furniture) goes to East's foam drop-off, below. It can't go in your recycling cart or the drop-off bins.
-- **Plastic bags, plastic wrap and bubble wrap** aren't taken in Metro's recycling, curbside or drop-off. To find a drop-off for plastic bags, Metro's How to Recycle Right guide points to the search on plasticfilmrecycling.org. Call ahead to make sure a spot it lists still takes them.
-- **Packing peanuts** aren't taken at East's foam drop-off, and they aren't on Metro's recycling list. Reuse them, or check the Waste Wizard (see the end of this page).
-- **Wrapping paper and tissue paper** can't be recycled, Metro's How to Recycle Right guide says: wrapping paper has dyes and additives, and tissue paper's fibers are too short. The guide doesn't mention ribbons or bows, so check the Waste Wizard for those.
+- **Plastic bags, bubble wrap and air pillows:** The only plastic Metro's recycling takes is bottles, jars and jugs. So plastic bags, plastic wrap, bubble wrap and the air pillows from shipping boxes can't go in, curbside or at drop-off. Some stores have bins for bags and film, but not for hard plastic: see the next section.
+- **Packing peanuts** aren't on Metro's recycling list, East's foam drop-off doesn't take them, and Publix says its store bins don't either. Save them to reuse the next time you ship something. Still not sure? Check the Waste Wizard (see the end of this page).
+- **Wrapping paper and tissue paper** can't be recycled, Metro's How to Recycle Right guide says: wrapping paper has dyes and additives, and tissue paper's fibers are too short.
+- **Ribbons and bows** aren't on Metro's list of what recycling takes, and Metro's drop-off page says to put only the listed items in the bins, so keep them out of recycling. Save them to use again.
 - **Old string lights** don't go in recycling, because Metro's recycling doesn't take wires or electronics. Its electronics drop-off takes string lights free at East, Ezell Pike and Omohundro. See [TVs and electronics]({{ url('/nashville/electronics-tvs/') }}).
 
-## Foam: East Convenience Center only
+## Plastic bags and bubble wrap: store bins
+
+Metro's recycling doesn't take plastic bags, plastic wrap or bubble wrap, in carts or at drop-off. The EPA says many grocery and department stores accept plastic bags and wrap instead, and it says to cut off any zippers first.
+
+These stores' own pages describe bins for bags and film. None of them says every store has one, so look near the entrance, or ask before you bring a big bag:
+
+- **Kroger:** its Zero Hunger | Zero Waste bins at the front of its stores take plastic grocery bags, bread and produce bags, dry-cleaning bags and clean sandwich bags. They also take newspaper sleeves, cereal box liners, the plastic wrap around paper towels, bubble wrap and plastic shipping envelopes. Kroger's recycling tips say to make sure items are empty, clean and dry.
+- **Publix:** its storefront recycling bins take soft, flexible plastic that's clean and dry, with no food on it. That means shopping bags; pharmacy, bread, produce, cereal and dry-cleaning bags; newspaper sleeves; and ice, salt and wood pellet bags. It also means zip-top and other resealable bags with the zipper cut off, package wrap (like the plastic around toilet paper, napkins and paper towels), air pillows, bubble wrap, and anything with a How2Recycle "Store Drop-off" label. The bins don't take bottles, food containers, plastic cups, lids or straws, jugs, or hard plastic.
+- **Walmart:** its page says it began offering collection bins for plastic bags and film in its U.S. stores in 2021. It doesn't say which bags and film count, so ask at the store.
+
+Metro's How to Recycle Right guide also points to the drop-off search at plasticfilmrecycling.org. Call ahead to make sure a spot it lists still takes them.
+
+Don't put a bag of bags in your recycling cart or a drop-off bin. Metro's recycling goes in loose, and plastic bags aren't taken at all.
+
+## Foam: East Convenience Center (Metro's only foam drop-off)
 
 Metro started recycling foam on Earth Day 2026. Davidson County residents can drop it off free at {{ centers('east') }}
 
@@ -81,6 +98,8 @@ Metro started recycling foam on Earth Day 2026. Davidson County residents can dr
 - **It won't take:** dirty food or drink containers; packing peanuts; plastic film, wrap or tape; gel ice packs; bubble wrap; soft or flexible foam; egg crate foam; foam mattress pads; craft foam; pool noodles; pipe insulation; or foam board insulation.
 
 Foam isn't allowed in your curbside recycling cart. Metro's Earth Day release says a machine at East melts the foam into a dense material that's easier to haul, and it goes to a company in La Vergne that reuses it in products like insulation, roof tiles and new packaging.
+
+**Foam egg cartons and meat trays at Publix:** Publix says its storefront bins also take clean, dry foam egg cartons, takeout trays and cups, and meat trays. They don't take packing peanuts, the large foam blocks from electronics boxes, or the lids and straws from foam cups. Its page doesn't say every store has a bin, so check yours before you bring a bag of trays.
 
 ## Food scraps: any Convenience Center
 
@@ -100,7 +119,7 @@ Metro doesn't give curbside recycling carts to buildings that use dumpsters for 
 
 - **No glass in your curbside cart.** Glass goes to drop-off only.
 - **No bags.** Recycling goes in loose, in carts and in drop-off bins.
-- **No foam, plastic cups or tubs, or plastic takeout containers** in your cart. Metro's curbside recycling takes only plastic bottles, jugs and jars. Rigid foam goes to East.
+- **For plastic, only bottles, jars and jugs** go in your cart or the drop-off bins. No foam, plastic cups or tubs, takeout containers, plastic bags, wrap or bubble wrap. Rigid foam goes to East, and bags and film to a store bin.
 - **No greasy cardboard.** Metro's guide says greasy cardboard can't be recycled. Pizza boxes with food on them can go to the food-scrap drop-off at any Convenience Center, torn to fit.
 - **No hoses, wires, chains, electronics, yard waste, clothing or linens** in recycling. Donate clothes that are still wearable.
 - **No batteries** in carts or drop-off bins. See [batteries, bulbs and propane]({{ url('/nashville/batteries-bulbs-propane/') }}) for where each kind goes.
@@ -114,17 +133,23 @@ Not sure where something goes? Metro says to search the Waste Wizard in the Nash
 
 ## Sources
 
-- Nashville.gov (Waste Services), *Drop-Off Recycling Services* (updated Nov 10, 2026; what goes in the recycling drop-off bins, including glass bottles and jars; clean, empty and dry; loose, not in a plastic bag; caps on or thrown away; flatten cardboard; sort into the labeled containers): <https://www.nashville.gov/departments/waste-services/drop-recycling-services>
+- Nashville.gov (Waste Services), *Accepted Materials for Recycling* (updated Dec 8, 2026; what curbside carts take: paper and cartons, cardboard, cans, and plastic bottles, jugs and food jars; glass bottles and jars at drop-off only; clean, empty and dry; loose, not in a plastic bag; caps on or thrown away; flatten cardboard; sort at drop-off sites; no plastic bags, plastic wrap or bubble wrap; no plastic of any kind that isn't a bottle, jar or jug; no takeout containers, Styrofoam, plastic cups or tubs; no hoses, wires, chains, electronics, yard waste, clothing or linens): <https://www.nashville.gov/departments/waste-services/trash-and-recycling-services/recycle-right/accepted-materials-recycling>
+- Nashville.gov (Waste Services), *Drop-Off Recycling Services* (updated Nov 10, 2026; place only the listed items in the recycling drop-off bins, including glass bottles and jars; clean, empty and dry; loose, not in a plastic bag; caps on or thrown away; flatten cardboard; sort into the labeled containers): <https://www.nashville.gov/departments/waste-services/drop-recycling-services>
 - Nashville.gov (Waste Services), *Recycling Drop-off Site and Convenience Center Hours and Locations* (updated Oct 21, 2026; the seven drop-off sites with addresses and hours; Convenience Center addresses and hours; centers closed on Metro holidays; centers take all curbside recyclables plus glass and compostable materials): <https://www.nashville.gov/departments/waste-services/convenience-centers/hours-and-locations>
-- Nashville.gov (Waste Services), *Recycle Right* (updated Oct 23, 2026; what curbside carts take; no glass in carts, glass at drop-off only; no plastic bags, plastic wrap, bubble wrap, Styrofoam, plastic cups, tubs or takeout containers, hoses, wires, chains, electronics, yard waste, clothing or linens; no carts for buildings that use dumpsters; private haulers must offer recycling): <https://www.nashville.gov/departments/waste-services/trash-and-recycling-services/recycle-right>
+- Nashville.gov (Waste Services), *Recycle Right* (updated Dec 8, 2026; up to two recycling carts at no cost, collected every other week, in the Urban Services District; residents in the General Services District or a multi-family complex contact their private hauler, and all private haulers are required to offer a recycling option; no curbside recycling carts for buildings that use dumpsters): <https://www.nashville.gov/departments/waste-services/trash-and-recycling-services/recycle-right>
+- Nashville.gov (Waste Services), *Waste Wizard* (updated Dec 8, 2026; a feature of the Nashville Waste and Recycling app for checking what can and can't be recycled; Waste Services 615-862-5000): <https://www.nashville.gov/departments/waste-services/trash-and-recycling-services/recycle-right/waste-wizard>
 - Nashville.gov (Waste Services), *Recycling and Waste Items Convenience Center Services* (updated Nov 10, 2026; recycling, compostable material and foam drop-off free, 1 visit a day; cardboard banned from household trash by Metro Code; Tennessee driver's license showing Davidson County; no commercial waste or commercial vehicles; the Waste Wizard or 615-924-2633): <https://www.nashville.gov/departments/waste-services/convenience-centers>
-- Nashville.gov (Waste Services), *Foam Recycling Drop-Off* (updated Apr 20, 2026; East Convenience Center; free for Davidson County residents; what foam it takes and doesn't; rigid foam that snaps when bent; remove tape, labels, foil and adhesives; rinse food-service foam): <https://www.nashville.gov/departments/waste-services/convenience-centers/foam-recycling-drop>
+- Nashville.gov (Waste Services), *Foam Recycling Drop-Off* (updated Apr 20, 2026; East Convenience Center; free for Davidson County residents; what foam it takes and doesn't, including no packing peanuts, plastic film or bubble wrap; rigid foam that snaps when bent; remove tape, labels, foil and adhesives; rinse food-service foam): <https://www.nashville.gov/departments/waste-services/convenience-centers/foam-recycling-drop>
 - Nashville.gov (Waste Services news), *Mayor Freddie O'Connell and Nashville Department of Waste Services Launch City's First Foam Recycling Program on Earth Day* (Apr 22, 2026; how the foam is melted down at East and reused by a La Vergne company): <https://www.nashville.gov/departments/waste-services/news/mayor-freddie-oconnell-and-nashville-department-waste-services-launch-citys-first-foam-recycling-program-earth-day>
 - Nashville.gov (Waste Services), *Drop-Off Composting* (updated June 24, 2025; food scraps and compostable material at any Metro Convenience Center for Davidson County residents at no cost; what it takes and doesn't; how to bring it): <https://www.nashville.gov/departments/waste-services/composting-resources/dropoff>
-- Nashville.gov (Waste Services), *Curbside Trash and Recycling Services* (updated Oct 19, 2026; recycling every other week; up to two recycling carts at no extra cost; items outside carts aren't picked up; Christmas and New Year's pickup dates): <https://www.nashville.gov/departments/waste-services/trash-and-recycling-services>
-- Nashville.gov (Waste Services), *Electronic Waste Recycling* (updated Sept 18, 2025; string lights; East, Ezell Pike and Omohundro; no fee): <https://www.nashville.gov/departments/waste-services/convenience-centers/electronic-waste-recycling>
-- Nashville.gov, *Metro Holidays* (Christmas Eve, Christmas Day and New Year's Day): <https://www.nashville.gov/departments/government/holidays>
-- Metro Nashville, *How to Recycle Right in Nashville* (dated Sept 25, 2020, still posted on Nashville.gov; take lids and corks off glass; window glass, mirror glass and Pyrex aren't recyclable as glass; wrapping paper and tissue paper can't be recycled; greasy cardboard can't be recycled; plastic bag drop-off search at plasticfilmrecycling.org): <https://www.nashville.gov/sites/default/files/2025-10/HowToRecycleRightNashville.pdf>
+- Nashville.gov (Waste Services), *Curbside Trash and Recycling Services* (updated Oct 19, 2026; recycling every other week; up to two recycling carts at no extra cost; items outside carts aren't picked up; Friday routes collected Monday, Dec 28, 2026 for Christmas and Monday, Jan 4, 2027 for New Year's Day; Christmas Eve collected as normal): <https://www.nashville.gov/departments/waste-services/trash-and-recycling-services>
+- Nashville.gov (Waste Services), *Electronic Waste Recycling* (updated Sept 18, 2025; string lights among the electronics taken; East, Ezell Pike and Omohundro; no fee): <https://www.nashville.gov/departments/waste-services/convenience-centers/electronic-waste-recycling>
+- Nashville.gov, *Metro Holidays* (updated Oct 9, 2025; Christmas Eve, Thursday, Dec 24, 2026; Christmas Day, Friday, Dec 25, 2026; New Year's Day, Jan 1): <https://www.nashville.gov/departments/government/holidays>
+- Metro Nashville, *How to Recycle Right in Nashville* (dated Sept 25, 2020; read on Nashville.gov on Dec 4, 2026; take lids and corks off glass; window glass, mirror glass and Pyrex aren't recyclable as glass; wrapping paper and tissue paper can't be recycled; greasy cardboard can't be recycled; plastic bag drop-off search at plasticfilmrecycling.org): <https://www.nashville.gov/sites/default/files/2025-10/HowToRecycleRightNashville.pdf>
 - Nashville.gov (older Waste and Recycling pages), *Recycle Right at Drop-Off Sites* (no date shown; still lists Granbery Elementary School): <https://nashville.gov/departments/water/waste-and-recycling/recycling/recycling-drop-sites>
+- U.S. Environmental Protection Agency, *Frequent Questions on Recycling* (updated Jan 22, 2026; generally, plastic bags and wraps can't go in a curbside recycling bin; many grocery and department stores accept plastic bags and wrap or film; cut off the zippers first if needed): <https://www.epa.gov/recycle/frequent-questions-about-recycling>
+- Kroger, *Be a Zero Hero* (Kroger's own page; no date shown; Zero Hunger | Zero Waste bins at the front of its stores for films, overwraps and grocery bags, including bubble wrap, bread and produce bags, dry-cleaning bags, newspaper sleeves, paper towel overwrap, cereal box liners, clean sandwich bags and plastic shipping envelopes; its recycling tips say to make sure items are empty, clean and dry): <https://www.kroger.com/blog/food/be-a-zero-hero>
+- Publix, *Customer Recycling* (Publix's own page; published Oct 20, 2023, page metadata Oct 13, 2026; what its storefront recycling bins take and don't take: clean, dry, soft, flexible plastics, including overwrap from packages like toilet paper and paper towels, air pillows and bubble wrap, and foam egg cartons, takeout trays and cups, and meat trays; no packing peanuts, large foam blocks from electronics packaging, or anything that isn't clean and dry or has food on it): <https://csr.publix.com/customer-recycling/>
+- Walmart, *What is Walmart doing about plastic waste?* (Walmart's own page; page metadata Aug 4, 2025; began offering collection bins for plastic bags and films in its U.S. stores in 2021): <https://corporate.walmart.com/askwalmart/what-is-walmart-doing-about-plastic-waste>
 
 </div>

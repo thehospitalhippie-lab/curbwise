@@ -6,7 +6,7 @@
   "order": 1,
   "authority": "Nashville Department of Waste Services",
   "phone": "615-862-5000",
-  "last_checked": "2026-12-12",
+  "last_checked": "2026-12-19",
   "centers": [
     {
       "key": "anderson",
@@ -247,6 +247,10 @@
     {
       "title": "Nashville.gov: Drop-Off Recycling Services (updated Nov 10, 2026; what the recycling drop-off bins take)",
       "url": "https://www.nashville.gov/departments/waste-services/drop-recycling-services"
+    },
+    {
+      "title": "Nashville.gov: Accepted Materials for Recycling (updated Dec 8, 2026; what curbside carts take; glass at drop-off only; no plastic bags, plastic wrap or bubble wrap)",
+      "url": "https://www.nashville.gov/departments/waste-services/trash-and-recycling-services/recycle-right/accepted-materials-recycling"
     },
     {
       "title": "Nashville.gov: Foam Recycling Drop-Off (updated Apr 20, 2026)",
