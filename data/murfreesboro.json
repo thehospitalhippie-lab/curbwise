@@ -7,7 +7,7 @@
   "source_name": "Rutherford County",
   "authority": "Rutherford County Solid Waste Department",
   "phone": "615-898-7739",
-  "last_checked": "2026-12-17",
+  "last_checked": "2026-12-20",
   "hub_lede": "Rutherford County, which includes Murfreesboro, Smyrna and La Vergne, runs 14 Convenience Centers for its residents' household trash, recycling and bulky items, and the City of Murfreesboro empties garbage carts each week and picks up bulky items at the curb for a fee. Here's where to go, what each place takes, what it costs, and what to bring.",
   "hub_card": "Rutherford County's Convenience Centers, hours, fees and rules",
   "centers_heading": "Where to go",
@@ -20,7 +20,7 @@
     "The county's Haley Road Electronic Waste & Recycle Center is closed for remodeling, and the county says it will announce when Haley Road takes all recycling again.",
     "Live inside Murfreesboro city limits? The city empties one 96-gallon garbage cart a week: bag your garbage and have the cart at the curb by 6 a.m. on your pickup day. Crews take only what's inside the cart. Since July 1, 2026, the city's residential charge is $15.50 a cart a month, on your water bill.",
     "The city also picks up bulky items like couches, chairs and mattresses at the curb, by appointment only: $10 an item for the first three and $30 for each one after that, added to your water bill. Only the person named on the water bill can book it: call Murfreesboro Solid Waste at (615) 893-3681, Monday–Friday, 6 a.m.–2:30 p.m. The city's page doesn't mention the county's mattress-recycling rule, so ask about mattresses, and what it will cost, when you call.",
-    "The City of Murfreesboro also runs its own City Convenience Center at 648 West Main Street, open Tuesday, Wednesday and Friday, 7 a.m.–3 p.m. The city's recycling page calls it the City's Recycling Convenience Center and lists corrugated cardboard, newspapers, No. 1 and No. 2 plastics, steel and aluminum cans, and white paper. Its Solid Waste page says “Commercial tags not permitted.” An undated city resident information sheet says you can also bring garbage you forgot to set at the curb, but the recycling page lists only recyclables, so call (615) 893-3681 before you bring garbage or anything bigger."
+    "The City of Murfreesboro also runs its own City Convenience Center at 648 West Main Street, open Tuesday, Wednesday and Friday, 7 a.m.–3 p.m. The city's recycling page calls it the City's Recycling Convenience Center and lists corrugated cardboard, newspapers, No. 1 and No. 2 plastics, steel and aluminum cans, and white paper. Its Solid Waste page says “Commercial tags not permitted.” An undated city resident information sheet says you can also bring garbage you forgot to set at the curb, but the recycling page lists only recyclables, so call (615) 893-3681 before you bring garbage or anything bigger. The city's holiday news releases say it's closed Dec. 24 and 25, 2026, and Jan. 1 and 2, 2027."
   ],
   "map_url": "https://storymaps.arcgis.com/stories/c1cb9c490de94a3c9983ea97a3248e16",
   "map_label": "Find the closest of the 14 centers on the county's map",
@@ -62,11 +62,11 @@
       "address": "648 West Main St, Murfreesboro, TN 37130"
     }
   ],
-  "hours": "County Convenience Centers (all but Haley Road): Tuesday, Wednesday and Friday, 9:30 a.m.–5 p.m.; Saturday and Sunday, 7:30 a.m.–3 p.m. (Sundays are for household garbage and recycling only). Closed Mondays, Thursdays and holidays. Transfer Station: Monday–Friday, 4 a.m.–4 p.m. (residents are asked to come 6 a.m.–2 p.m.); Saturday, 6 a.m.–noon. Landfill (brush and tires): Monday–Friday, 7 a.m.–2:45 p.m., closed on county holidays. City of Murfreesboro mulch facility (4765 Florence Road): Monday–Friday, 6 a.m.–2 p.m. City of Murfreesboro's City Convenience Center (648 West Main Street): Tuesday, Wednesday and Friday, 7 a.m.–3 p.m.",
+  "hours": "County Convenience Centers (all but Haley Road): Tuesday, Wednesday and Friday, 9:30 a.m.–5 p.m.; Saturday and Sunday, 7:30 a.m.–3 p.m. (on Sundays, household garbage and recycling only, says the county's recycling page; its Solid Waste page says household garbage only). Closed Mondays, Thursdays and holidays. Transfer Station: Monday–Friday, 4 a.m.–4 p.m. (residents are asked to come 6 a.m.–2 p.m.); Saturday, 6 a.m.–noon. Landfill (brush and tires): Monday–Friday, 7 a.m.–2:45 p.m., closed on county holidays. City of Murfreesboro mulch facility (4765 Florence Road): Monday–Friday, 6 a.m.–2 p.m. City of Murfreesboro's City Convenience Center (648 West Main Street): Tuesday, Wednesday and Friday, 7 a.m.–3 p.m.",
   "rules": [
     "The county's centers are for Rutherford County residents and household waste only. No commercial waste. Be ready to show proof of residency.",
     "One visit a day, up to about one level pickup-truck load of household trash.",
-    "Bulk items at the county's centers: up to 3 a day, and none on Sundays. On Sundays the county's centers take only household garbage and recycling.",
+    "Bulk items at the county's centers: up to 3 a day, and none on Sundays. On Sundays the county's centers take only household garbage and recycling, says the county's recycling page, though its Solid Waste page lists Sundays as household garbage only, so call 615-898-7739 on a weekday before a Sunday recycling trip.",
     "Separate your recycling from your trash before you arrive, and wait your turn in line at the compactors.",
     "You unload your own load. The open-top containers stand about 6 feet tall, so bring help if you need it.",
     "Trailers can be up to 10 feet long, and the center will take the load on the trailer or the truck, not both. No box trucks, ever.",
@@ -76,10 +76,10 @@
   "fees": [
     {
       "key": "household",
-      "material": "Household trash and recycling",
+      "material": "Household trash and recycling (cans, cardboard and paper, and plastic #1 and #2 in one compactor; glass food containers and bulk metal in their own containers)",
       "where": "Every county Convenience Center",
       "fee": "Free (county residents)",
-      "limits": "1 visit a day, up to about a level pickup-truck load of household trash. Be ready to show proof that you live in Rutherford County"
+      "limits": "1 visit a day, up to about a level pickup-truck load of household trash. Separate your recycling from your trash before you arrive. Be ready to show proof that you live in Rutherford County"
     },
     {
       "key": "bulk",
@@ -187,6 +187,13 @@
       "limits": "One pile, parallel to the street, with nothing longer than 6 feet or thicker than 8 inches. No set schedule: the city tries to get around town every 14–21 days. Its crews also pick up discarded Christmas trees"
     },
     {
+      "key": "christmas_tree",
+      "material": "Live Christmas trees (City of Murfreesboro residents)",
+      "where": "Curbside, or drop off at the city's Mulching Facility (4765 Florence Rd) or Cannonsburgh Village (312 S. Front St)",
+      "fee": "Free",
+      "limits": "Take off all lights, ornaments and decorations first. Mulching Facility: Monday–Friday, 6 a.m.–2 p.m. The city's Dec. 11, 2026 holiday release gives no hours for Cannonsburgh Village, no end date and no word on artificial trees, so call 615-893-3681 with questions"
+    },
+    {
       "key": "loose_grass",
       "material": "Loose grass clippings at the curb (City of Murfreesboro)",
       "where": "Curbside, inside Murfreesboro city limits",
@@ -217,11 +224,11 @@
       "url": "https://rutherfordcountytn.gov/waste-disposal"
     },
     {
-      "title": "Rutherford County Solid Waste: Recycling (Convenience Center hours, rules and holiday closures)",
+      "title": "Rutherford County Solid Waste: Recycling (Convenience Center hours, rules and holiday closures; recyclables separated from trash before arrival; household garbage and recyclables only on Sundays)",
       "url": "https://rutherfordcountytn.gov/recycling"
     },
     {
-      "title": "Rutherford County Solid Waste: Solid Waste (center and Transfer Station hours, Sunday rule)",
+      "title": "Rutherford County Solid Waste: Solid Waste (center and Transfer Station hours; lists Sundays as household garbage only, while the Recycling page says household garbage and recyclables; Haley Road)",
       "url": "https://rutherfordcountytn.gov/solidwaste"
     },
     {
@@ -289,6 +296,18 @@
       "url": "https://www.murfreesborotn.gov/1548/Holiday-Garbage-Collection"
     },
     {
+      "title": "City of Murfreesboro: Holiday Schedule: December 24-25 (Alert Center, posted Dec 18, 2026; the City Convenience Center, 648 W. Main St., closed Dec 24 and 25; no changes in the residential collection schedule)",
+      "url": "https://www.murfreesborotn.gov/AlertCenter.aspx?AID=Holiday-Schedule-December-2425-57"
+    },
+    {
+      "title": "City of Murfreesboro: City announces Christmas and New Year's Day holiday closures and service schedules (news flash, posted Dec 11, 2026, updated Dec 16, 2026; the Main Street Convenience Center closed Dec 24 and 25, 2026 and Jan 1 and 2, 2027; free Christmas tree collection and recycling for city residents, at the curb or at the Mulching Facility, 4765 Florence Rd., Monday–Friday 6 a.m.–2 p.m., or Cannonsburgh Village, 312 S. Front St.; remove all lights, ornaments and decorations)",
+      "url": "https://www.murfreesborotn.gov/CivicAlerts.aspx?AID=5689"
+    },
+    {
+      "title": "City of Murfreesboro: City offices closing in observance of the Christmas and New Year Holidays Dec. 24, 25, and Jan. 1 (news flash, posted Dec 18, 2026; the City Convenience Center on Main Street closed Christmas Eve, Christmas Day, New Year's Day and Jan 2)",
+      "url": "https://www.murfreesborotn.gov/CivicAlerts.aspx?AID=5691"
+    },
+    {
       "title": "City of Murfreesboro: Residential ASL Garbage Collection Holiday Schedule, 2026 (PDF)",
       "url": "https://www.murfreesborotn.gov/DocumentCenter/View/35871/2026-Residential-ASL-Garbage-Collection-Holiday-Schedule"
     },
@@ -305,7 +324,7 @@
       "url": "https://www.cudrc.com/frequently-asked-questions/solid-waste-billing-faq/"
     },
     {
-      "title": "City of Murfreesboro: Recycling and Hazardous Waste Collections (the City's Recycling Convenience Center, 648 W. Main St., Tuesday, Wednesday and Friday 7 a.m.–3 p.m.: corrugated cardboard, newspapers, No. 1 and No. 2 plastics, steel and aluminum cans, white paper; oil-based paint collected by Rutherford County Solid Waste by appointment only)",
+      "title": "City of Murfreesboro: Recycling and Hazardous Waste Collections (the City's Recycling Convenience Center, 648 W. Main St., Tuesday, Wednesday and Friday 7 a.m.–3 p.m.: corrugated cardboard, newspapers, No. 1 and No. 2 plastics, steel and aluminum cans, white paper; private businesses provide curbside residential recycling in the city; return batteries to the vendor that sold them; oil-based paint collected by Rutherford County Solid Waste by appointment only)",
       "url": "https://www.murfreesborotn.gov/1546/Recycling"
     },
     {

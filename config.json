@@ -109,7 +109,7 @@
     },
     "/murfreesboro/yard-waste/": {
       "title": "Murfreesboro Leaf & Brush Pickup and Drop-Off | Curbwise",
-      "description": "Murfreesboro leaf pickup is free through Jan. 31, and brush pickup has no fee. Get pile rules for Murfreesboro, Smyrna and La Vergne, plus drop-off hours."
+      "description": "Murfreesboro leaf pickup is free through Jan. 31, brush pickup has no fee, and live Christmas trees go free at the curb. See pile rules and drop-off hours."
     },
     "/murfreesboro/tires/": {
       "title": "Tire Disposal in Murfreesboro: $2 a Tire | Curbwise",
@@ -118,6 +118,10 @@
     "/murfreesboro/bulk-trash/": {
       "title": "Murfreesboro Trash Pickup: Carts & Bulk Items | Curbwise",
       "description": "Murfreesboro trash pickup: one cart a week, out by 6 a.m. Big items: 3 a day at county centers, or from $10 an item by appointment. See holiday weeks."
+    },
+    "/murfreesboro/recycling/": {
+      "title": "Murfreesboro Recycling: Where to Drop It Off | Curbwise",
+      "description": "Murfreesboro's city pickup is for garbage and yard waste. Drop off cans, boxes, paper and #1 and #2 plastic at 14 county centers or West Main. See hours."
     },
     "/clarksville/": {
       "title": "Bi-County Landfill Hours & Convenience Centers | Curbwise",

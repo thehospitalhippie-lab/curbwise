@@ -1,6 +1,6 @@
 ---
 title: How to get rid of leaves, brush and yard waste in Murfreesboro and Rutherford County
-description: Murfreesboro's free leaf collection runs through Jan. 31, and its crews pick up brush with no fee. How it works, Smyrna's and La Vergne's brush trucks, La Vergne's leaf requests, the city's mulch facility and the county landfill's brush fee.
+description: Murfreesboro's free leaf collection runs through Jan. 31, its crews pick up brush with no fee, and live Christmas trees go free at the curb or to two drop-offs. How it works, Smyrna's and La Vergne's brush trucks, La Vergne's leaf requests, the city's mulch facility and the county landfill's brush fee.
 path: /murfreesboro/yard-waste/
 kind: guide
 city: murfreesboro
@@ -8,7 +8,7 @@ item_label: Leaves, brush & yard waste
 summary: City leaf and brush pickup, town brush trucks, or haul it to Florence Road
 eyebrow: Murfreesboro · Leaves & brush
 lede: Rutherford County's Convenience Centers don't take yard waste. Murfreesboro, Smyrna and La Vergne each pick up leaves and brush at the curb in their own way, and there are two places to haul it yourself. Here's how each one works this winter.
-updated: 2026-12-14
+updated: 2026-12-20
 order: 3
 source_name: Rutherford County, Murfreesboro, Smyrna and La Vergne
 ---
@@ -106,9 +106,14 @@ Your yard waste doesn't have to end up in a landfill. The City of Murfreesboro g
 
 ## Real Christmas tree?
 
-**In Murfreesboro,** the city's yard-waste page says its brush crews pick up discarded Christmas trees from city residents, along with limbs and brush. The page doesn't give dates or say how to get a tree ready.
+**In Murfreesboro,** the city offers free Christmas tree collection and recycling for city residents this season, its Dec. 11 holiday news release (updated Dec. 16, 2026) says. Its yard-waste page says the brush crews pick up discarded Christmas trees along with limbs and brush.
 
-No Murfreesboro, Smyrna, La Vergne or Rutherford County notice about this season's Christmas trees had been posted when we checked on December 14, 2026. Outside Murfreesboro, call your city or town before you set a tree out. Their numbers are above.
+- **At the curb:** set a live tree out at no charge.
+- **Or drop it off:** at the city's Mulching Facility, 4765 Florence Road, Monday–Friday, 6 a.m.–2 p.m., or at Cannonsburgh Village, 312 S. Front St. The release gives no drop-off hours for Cannonsburgh Village.
+- **Get it ready:** take off all lights, ornaments and decorations first.
+- **Not covered:** the release gives no end date and doesn't mention artificial trees, so call Murfreesboro Solid Waste at 615-893-3681 with questions.
+
+We found no Smyrna, La Vergne or Rutherford County notice about this season's Christmas trees when we checked on December 20, 2026. Outside Murfreesboro, call your city or town before you set a tree out. Their numbers are above. The county's Convenience Centers don't take trees, since they don't take yard waste or brush.
 
 ## What not to do
 
@@ -128,6 +133,7 @@ More places and rules are on our [Murfreesboro and Rutherford County page]({{ hu
 
 - City of Murfreesboro, *City's Annual Fall Leaf Collection* (news flash, posted Oct 8, 2026; leaf collection through January 31, free during that time; heaviest pickups usually end before Christmas; within 5 to 10 feet of the street so the vacuums can reach them, and no more than 5 feet from the curb or shoulder; rows no more than 2 feet deep, not in the street; biodegradable paper bags only, sold at grocery and hardware stores; no limbs, stumps, metal, lumber or other debris in leaf piles, which may injure employees or damage equipment; don't block storm drain inlets; a drop-off for residents' grass clippings, limbs and brush, normally open Monday–Friday 6 a.m.–2 p.m., given as 4735 Florence Road; collected leaves go to the mulch site at 4765 Florence Rd; Solid Waste 615-893-3681 and Public Works 615-893-4380): <https://www.murfreesborotn.gov/m/newsflash/home/detail/5626>
 - City of Murfreesboro, *Yard Waste, Brush and Limb Collection* (no date shown; limbs, brush and discarded Christmas trees from all residents in the city, no fee for brush and limb collection; the goal is to circle the city every 14 days; one pile, parallel to the street; nothing longer than 6 feet or over 8 inches in diameter; not in ditches or around mailboxes, fences, meter lids, utility lines, utility poles or drainage grates; not under low-lying power and cable lines; no lumber or household trash; no brush on vacant lots; no parking near the pile in daylight; biodegradable yard waste bags for grass, no loose clippings in the curb or gutter, $10 per occurrence for loose grass; collected yard waste is ground into mulch at 4765 Florence Road, free to the public Monday–Friday 6 a.m.–2 p.m.; (615) 893-3681, weekdays 6 a.m.–2:30 p.m.): <https://www.murfreesborotn.gov/258/Yard-Waste-Collection>
+- City of Murfreesboro, *City announces Christmas and New Year's Day holiday closures and service schedules* (news flash, posted Dec 11, 2026, updated Dec 16, 2026; free Christmas tree collection and recycling for city residents: live trees at the curb at no charge, or drop-off at the Mulching Facility, 4765 Florence Rd., Monday–Friday 6 a.m.–2 p.m., or Cannonsburgh Village, 312 S. Front St.; remove all lights, ornaments and decorations first; no end date given): <https://www.murfreesborotn.gov/CivicAlerts.aspx?AID=5689>
 - City of Murfreesboro, *Solid Waste* (no date shown; the City Mulching Facility for brush, limb and leaf drop-off, 4765 Florence Road, Monday–Friday 6 a.m.–2 p.m., 615-893-3681; brush pickup not on a set schedule, every 14–21 days; loose grass $10 per occurrence in one line and a $5 charge in another, avoided with a biodegradable paper bag): <https://www.murfreesborotn.gov/1544/Solid-Waste>
 - Town of Smyrna, *Brush Service* (update: brush trucks start back up 12/14 in E1, W1 and W2, no year given; residential only, not apartment complexes or commercial properties; only brush the owner cut, contractors remove their own; no need to call; one pile within 5 feet of the road, 2 feet behind a sidewalk, clear of trees, mailboxes, fences, utilities, overhead wires and ditches; limbs up to 6 feet long and 8 inches across; piles up to 10 by 10 by 5 feet; special pickups and door hangers; noncompliant piles left and tagged; leaves in brown paper biodegradable bags, no plastic, composted and mulched; Public Works (615) 459-9766, weekdays 8 a.m.–4:30 p.m.): <https://townofsmyrna.org/departments/public_works/brush_service.php>
 - City of La Vergne, *Brush Truck Service* (free all year for city residents; no need to call; one section at a time, across town over a 6-week period, subject to change with heavy workload or bad weather; Facebook updates; within 4 feet of the road edge, not on the pavement, cut ends toward the curb, the ditch rule; limbs up to 6 inches across, no stumps, no piece over 10 feet; piles up to 5 by 5 by 10 feet; no vines, loose leaves, root balls, plastic, metal, wire, cardboard, paper or glass; no limbs cut by a commercial service or any third party; free brush disposal for Rutherford County residents at the Murfreesboro Mulching Operation, 4765 Florence Road; 615-793-9891): <https://www.lavergnetn.gov/288/Brush-Truck-Service>
