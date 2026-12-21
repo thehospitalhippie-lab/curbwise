@@ -125,10 +125,10 @@
     },
     {
       "key": "electronics",
-      "material": "Electronics: computers, laptops, phones, tablets, TVs, monitors, game consoles, cords",
+      "material": "Electronics: computers and laptops, phones, tablets, TVs, monitors, game consoles, cords and chargers, small devices with a cord or a battery inside, records, VHS tapes and video games",
       "where": "Leanna, Smyrna, Rockvale",
       "fee": "Free",
-      "limits": "Rutherford County residents, per the county's disposal page (see the heads-up above). No standalone household, tool or lithium-ion batteries, no damaged or swollen batteries, light bulbs, medical devices or large appliances"
+      "limits": "Rutherford County residents, per the county's disposal page (see the heads-up above). No batteries on their own (household, tool or lithium-ion), no damaged or swollen batteries, light bulbs, medical devices, hazardous waste or liquids, or large appliances. Not for electronics from businesses or organizations, though the county's list says laptops are fine. The county sends non-residential electronics, large quantities and specialized materials to City eWaste, 615-807-0520"
     },
     {
       "key": "oil_paint",
@@ -220,7 +220,7 @@
   ],
   "sources": [
     {
-      "title": "Rutherford County Solid Waste: Where to Dispose (Recycling and Convenience Centers; household trash, bulk items, mattress recycling, electronics, paint, cooking oil, donations at all 14 centers and Smyrna and Sand Hill)",
+      "title": "Rutherford County Solid Waste: Where to Dispose (Recycling and Convenience Centers; household trash, bulk items, mattress recycling, electronics at Leanna, Smyrna and Rockvale with what is and isn't taken, data security, and City eWaste for non-residential electronics and large quantities; paint, cooking oil, donations at all 14 centers and Smyrna and Sand Hill)",
       "url": "https://rutherfordcountytn.gov/waste-disposal"
     },
     {
