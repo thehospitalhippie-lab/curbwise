@@ -7,7 +7,7 @@
   "source_name": "Bi-County and Montgomery County",
   "authority": "Bi-County Solid Waste Management office",
   "phone": "931-648-5751",
-  "last_checked": "2026-12-18",
+  "last_checked": "2026-12-23",
   "hub_lede": "Neither the City of Clarksville nor Montgomery County picks up household trash or recycling at the curb. Bi-County Solid Waste Management runs the landfill and the drop-off sites where Montgomery County residents take everyday household trash and recycling at no extra charge. Here's where they are, when they're open, what they take, what it costs, and what to bring.",
   "hub_card": "Bi-County's landfill and drop-off sites: hours, fees and rules",
   "centers_heading": "Bi-County's sites in Montgomery County",
@@ -15,8 +15,8 @@
     "There's no city or county trash truck: Montgomery County's sustainability FAQ says the city and county don't collect household trash or recycling at homes or businesses. You can hire a private trash company, or take it yourself to one of the Bi-County sites below.",
     "Bi-County Solid Waste Management is the solid waste authority that Montgomery and Stewart counties formed in 1974. It serves both counties and Fort Campbell and gets no tax dollars for landfill operations. This page covers its Montgomery County sites.",
     "Since Jan. 1, 2023, Bi-County charges for heavy loads, mattresses, box springs, Freon appliances, wood waste over 500 lbs a day and demolition waste at its landfill (see the table). Mattresses, box springs and Freon appliances go only to the main landfill on Dover Road, and so do all trailers.",
-    "Holidays: Bi-County says all its operations close on Christmas Eve (Thursday, Dec. 24) and Christmas Day (Friday, Dec. 25). On New Year's Eve (Thursday, Dec. 31) the landfills keep regular hours, and everything closes on New Year's Day (Friday, Jan. 1, 2027).",
-    "Heads up: Bi-County says the Transfer Station's pit at 1230 Highway Drive has been closed since Friday, Dec. 11, 2026, for mechanical repairs, until further notice. The Highway Drive complex also has a convenience center, and both close on Thursdays. Call 931-648-5751 before you take anything there."
+    "Holidays: Bi-County's administrative offices close at noon on Wednesday, Dec. 23, while its sites keep regular hours. All its operations close on Christmas Eve (Thursday, Dec. 24) and Christmas Day (Friday, Dec. 25). On New Year's Eve (Thursday, Dec. 31) the landfills keep regular hours, and everything closes on New Year's Day (Friday, Jan. 1, 2027).",
+    "Transfer Station pit: Bi-County's main page said the pit at 1230 Highway Drive closed Friday, Dec. 11, 2026, for mechanical issues, until further notice. That notice was gone from the page by Dec. 22, but the page doesn't say the pit has reopened, so call 931-648-5751 before you take a load there. The Highway Drive complex also has a convenience center, and both close on Thursdays."
   ],
   "not_accepted_heading": "Not taken at the convenience centers",
   "centers": [
@@ -76,11 +76,13 @@
       "address": "4577 Guthrie Hwy (Highway 79 North, at I-24 exit 4)"
     }
   ],
-  "hours": "Convenience centers, the Transfer Station and Barge Point Road Station: 7 a.m.–6 p.m. on the days each one is open. Woodlawn: every day. Bo Peep, Fredonia, Ferry Road, Sango, Arcata/St. Bethlehem and Barge Point Road: Monday, Wednesday, Friday, Saturday and Sunday. Southside: Monday, Wednesday, Friday and Saturday. Transfer Station and the Highway Drive Convenience Center: every day but Thursday (the Transfer Station's pit is closed for repairs; see above). Main Landfill: Monday–Friday, 5:30 a.m.–4 p.m.; Saturday, 7 a.m.–4 p.m. St. Bethlehem Construction and Demolition Landfill: Monday–Friday, 6:30 a.m.–3:30 p.m.",
+  "hours": "Convenience centers, the Transfer Station and Barge Point Road Station: 7 a.m.–6 p.m. on the days each one is open. Woodlawn: every day. Bo Peep, Fredonia, Ferry Road, Sango, Arcata/St. Bethlehem and Barge Point Road: Monday, Wednesday, Friday, Saturday and Sunday. Southside: Monday, Wednesday, Friday and Saturday. Transfer Station and the Highway Drive Convenience Center: every day but Thursday (call before you take a load to the Transfer Station's pit; see above). Main Landfill: Monday–Friday, 5:30 a.m.–4 p.m.; Saturday, 7 a.m.–4 p.m. St. Bethlehem Construction and Demolition Landfill: Monday–Friday, 6:30 a.m.–3:30 p.m.",
   "rules": [
     "The convenience centers are for Montgomery County residents, and staff check residency by your license plate. Just moved here and don't have a Montgomery County plate yet? You may be asked for a Bi-County user fee bill, a utility bill or a rental agreement.",
     "Your Bi-County user fee ($5 a month) covers everyday drop-offs: household trash and recyclables at the convenience centers, and loads up to 500 lbs at the main landfill. Montgomery County's November 2022 release says free small loads depend on Bi-County verifying your name, address and up-to-date user fee payments.",
     "Sort your recyclables into the separate bins. Bi-County has no sorting facility, so it can't separate a mixed load later.",
+    "Recycling: Bi-County's list takes corrugated cardboard and chipboard boxes, brown paper bags and packing paper, glass food and drink containers, aluminum, tin and steel cans, and plastic bottles with a neck marked #1 or #2. No plastic bags, tubs or other plastics.",
+    "Electronics, cooking oil, latex paint and antifreeze go only to the main landfill at 3212 Dover Road. Bi-County takes electronics and latex paint there only when the scales are open.",
     "Trailers and heavy loads go to the main landfill at 3212 Dover Road. Bi-County's brochure says the convenience centers limit how much they take, and Montgomery County's November 2022 release says the Transfer Station no longer takes trailers.",
     "Mattresses, box springs and Freon appliances like refrigerators and air conditioners go only to the main landfill, $10 each. Bi-County removes the refrigerant gases and recycles fridges and AC units.",
     "No limbs or brush at the convenience centers. The Transfer Station takes limbs up to 4 feet long and 3 inches across, and Bi-County asks you to bring limbs and brush to the main landfill when you can, to be ground into mulch.",
@@ -95,6 +97,13 @@
       "where": "Every Bi-County convenience center",
       "fee": "No extra charge (covered by the Bi-County user fee)",
       "limits": "Montgomery County residents. Staff check your license plate; new residents may be asked for a Bi-County bill, a utility bill or a rental agreement. Sort recyclables into the separate bins. The centers limit how much they take, so bring big loads to the main landfill"
+    },
+    {
+      "key": "recycling",
+      "material": "Recycling: cardboard, glass, cans and #1 and #2 plastic bottles",
+      "where": "Any Bi-County convenience center or station",
+      "fee": "No extra charge (covered by the Bi-County user fee)",
+      "limits": "Montgomery County residents. Sort each material into its own bin. Glass: food and beverage containers only. Plastic: only bottles with a neck marked #1 or #2. Not taken: plastic bags, tubs and other plastics, pet food cans, aluminum foil and pie pans, freezer boxes and soiled pizza boxes"
     },
     {
       "key": "landfill_loads",
@@ -136,7 +145,7 @@
       "material": "Limbs and brush",
       "where": "Transfer Station (small limbs) or the main landfill",
       "fee": "No separate fee listed",
-      "limits": "Not at the convenience centers. The Transfer Station takes limbs up to 4 feet long and 3 inches across (call first while its pit is closed). Bi-County asks you to bring limbs and brush to the main landfill when you can, to be ground into mulch; ask whether its wood-waste charge applies to a big load"
+      "limits": "Not at the convenience centers. The Transfer Station takes limbs up to 4 feet long and 3 inches across (call first: see the note on its pit). Bi-County asks you to bring limbs and brush to the main landfill when you can, to be ground into mulch; ask whether its wood-waste charge applies to a big load"
     },
     {
       "key": "demolition",
@@ -148,16 +157,37 @@
     {
       "key": "latex_paint",
       "material": "Latex paint",
-      "where": "Main landfill, 3212 Dover Rd, Woodlawn",
+      "where": "Main landfill only, 3212 Dover Rd, Woodlawn",
       "fee": "No fee listed",
       "limits": "Taken separately, only when the scales are open"
     },
     {
       "key": "electronics",
       "material": "Electronics: TVs, computers, laptops, cell phones",
+      "where": "Main landfill only, 3212 Dover Rd, Woodlawn",
+      "fee": "No fee listed",
+      "limits": "Taken for recycling, only when the scales are open. Bi-County's recycling list takes electronics at 3212 Dover Road only. Its pages don't list a charge, so ask"
+    },
+    {
+      "key": "office_paper",
+      "material": "Office paper",
       "where": "Main landfill, 3212 Dover Rd, Woodlawn",
       "fee": "No fee listed",
-      "limits": "Taken for recycling, only when the scales are open. Bi-County's pages don't list a charge, so ask"
+      "limits": "During scale hours. For shredding, Bi-County's page says to call (931) 553-5190 for an appointment. Its list doesn't name newspapers, magazines or mail, and an undated county list says the centers take paper, including magazines and mail, so call 931-648-5751 to ask"
+    },
+    {
+      "key": "cooking_oil",
+      "material": "Used cooking oil",
+      "where": "Main landfill only, 3212 Dover Rd, Woodlawn",
+      "fee": "No fee listed",
+      "limits": "Bi-County's recycling list takes it at 3212 Dover Road only"
+    },
+    {
+      "key": "antifreeze",
+      "material": "Antifreeze",
+      "where": "Main landfill only, 3212 Dover Rd, Woodlawn",
+      "fee": "No fee listed",
+      "limits": "Bi-County's recycling list takes it at 3212 Dover Road only"
     },
     {
       "key": "tires",
@@ -198,11 +228,13 @@
   "not_accepted": [
     "Limbs and brush (small limbs go to the Transfer Station; Bi-County asks you to bring limbs and brush to the main landfill when you can)",
     "Mattresses, box springs and Freon appliances like refrigerators and air conditioners (main landfill only, $10 each)",
-    "Trailer loads and heavy loads (main landfill)"
+    "Trailer loads and heavy loads (main landfill)",
+    "In the recycling bins: plastic bags, tubs and any plastic that isn't a #1 or #2 bottle with a neck; pet food cans; aluminum foil and pie pans; freezer boxes and soiled pizza boxes; window or plate glass, mirrors, light bulbs, and ceramic, medicine or perfume bottles",
+    "Electronics, cooking oil, latex paint and antifreeze (main landfill on Dover Road only)"
   ],
   "sources": [
     {
-      "title": "Bi-County Solid Waste Management: Welcome to Bi-County (no date shown; landfill charges effective Jan. 1, 2023, for loads over 500 lbs, mattresses, box springs, Freon appliances, wood waste and demolition waste; all trailers to the main landfill; payment; tire records; the new Woodlawn Convenience Center; the Highway Drive complex closed Thursdays; holiday schedule; Transfer Station pit closed from Friday, Dec. 11, 2026, until further notice; formed in 1974 by Montgomery and Stewart counties; serves both counties and Fort Campbell)",
+      "title": "Bi-County Solid Waste Management: Welcome to Bi-County (no date shown; read Dec. 23, 2026, from a Dec. 22 copy; landfill charges effective Jan. 1, 2023, for loads over 500 lbs, mattresses, box springs, Freon appliances, wood waste and demolition waste; all trailers to the main landfill; payment; tire records; the new Woodlawn Convenience Center; the Highway Drive complex closed Thursdays; holiday schedule, with the offices closing at noon on Dec. 23 while the sites keep regular hours; its Dec. 11, 2026 Transfer Station pit closure notice no longer shown; serves Montgomery County, Stewart County and Fort Campbell)",
       "url": "https://montgomerytn.gov/bi-county"
     },
     {
@@ -222,6 +254,10 @@
       "url": "https://montgomerytn.gov/bi-county/services"
     },
     {
+      "title": "Bi-County: Recyclable Items (no date shown; read Dec. 23, 2026; corrugated cardboard, chipboard boxes and brown paper; glass food and beverage containers; aluminum, tin and steel cans, but no pet food cans; plastic bottles with a neck marked #1 or #2 only; motor oil and lead acid batteries; office paper at the landfill during scale hours, with a number for shredding appointments; electronics, cooking oil, latex paint, antifreeze and Freon appliances at 3212 Dover Road only; what isn't accepted)",
+      "url": "https://montgomerytn.gov/bi-county/recycle"
+    },
+    {
       "title": "Bi-County: Facts About the Landfill (undated older page; the main landfill is open to residents for large items and loads that trash services can't handle, latex paint and electronics; household hazardous waste days at no additional cost)",
       "url": "https://montgomerytn.gov/bi-county/facts-about-landfill"
     },
@@ -236,6 +272,10 @@
     {
       "title": "Montgomery County Green Certification Program: Recycling (no date shown; Bi-County site hours; Bi-County among the electronics drop-offs)",
       "url": "https://montgomerytn.gov/green/sustain/recycling"
+    },
+    {
+      "title": "Montgomery County Green Certification Program: Recyclable Items list (PDF, no date shown; read Dec. 23, 2026; paper (white paper, magazines, mail), cardboard, glass, aluminum cans and type 1 and 2 plastics with a neck listed for drop-off at Bi-County's convenience centers)",
+      "url": "https://montgomerytn.gov/storage/departments/green/documents/GreenCubeItems.pdf"
     },
     {
       "title": "Montgomery County Government: Bi-County Solid Waste Management Helps Residents with Spring Cleaning (Feb. 27, 2026; free household hazardous waste day, Saturday, March 28, 2026)",

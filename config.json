@@ -134,6 +134,10 @@
     "/clarksville/bulk-trash/": {
       "title": "Clarksville Trash Pickup: No City Service | Curbwise",
       "description": "Clarksville has no city trash pickup. Drop off everyday trash and recycling at Bi-County sites at no extra charge, or hire a hauler. See hours and fees."
+    },
+    "/clarksville/recycling/": {
+      "title": "Clarksville Recycling: What Bi-County Takes | Curbwise",
+      "description": "Clarksville recycling: what Bi-County's drop-offs take, from boxes and glass to #1 and #2 bottles, what they turn away and holiday closures. See the list."
     }
   },
   "more_help": {
