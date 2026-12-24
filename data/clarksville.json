@@ -7,14 +7,14 @@
   "source_name": "Bi-County and Montgomery County",
   "authority": "Bi-County Solid Waste Management office",
   "phone": "931-648-5751",
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-24",
   "hub_lede": "Neither the City of Clarksville nor Montgomery County picks up household trash or recycling at the curb. Bi-County Solid Waste Management runs the landfill and the drop-off sites where Montgomery County residents take everyday household trash and recycling at no extra charge. Here's where they are, when they're open, what they take, what it costs, and what to bring.",
   "hub_card": "Bi-County's landfill and drop-off sites: hours, fees and rules",
   "centers_heading": "Bi-County's sites in Montgomery County",
   "hub_notes": [
     "There's no city or county trash truck: Montgomery County's sustainability FAQ says the city and county don't collect household trash or recycling at homes or businesses. You can hire a private trash company, or take it yourself to one of the Bi-County sites below.",
     "Bi-County Solid Waste Management is the solid waste authority that Montgomery and Stewart counties formed in 1974. It serves both counties and Fort Campbell and gets no tax dollars for landfill operations. This page covers its Montgomery County sites.",
-    "Since Jan. 1, 2023, Bi-County charges for heavy loads, mattresses, box springs, Freon appliances, wood waste over 500 lbs a day and demolition waste at its landfill (see the table). Mattresses, box springs and Freon appliances go only to the main landfill on Dover Road, and so do all trailers.",
+    "Since Jan. 1, 2023, Bi-County charges for heavy loads, mattresses, box springs, Freon appliances, wood waste over 500 lbs a day and demolition waste at its landfill (see the table). Mattresses, box springs and Freon appliances go only to the main landfill on Dover Road, and so do all trailers. For now, bring cash or a check: Bi-County's main page says credit card payments are temporarily unavailable at the landfill scales.",
     "Holidays: Bi-County's administrative offices close at noon on Wednesday, Dec. 23, while its sites keep regular hours. All its operations close on Christmas Eve (Thursday, Dec. 24) and Christmas Day (Friday, Dec. 25). On New Year's Eve (Thursday, Dec. 31) the landfills keep regular hours, and everything closes on New Year's Day (Friday, Jan. 1, 2027).",
     "Transfer Station pit: Bi-County's main page said the pit at 1230 Highway Drive closed Friday, Dec. 11, 2026, for mechanical issues, until further notice. That notice was gone from the page by Dec. 22, but the page doesn't say the pit has reopened, so call 931-648-5751 before you take a load there. The Highway Drive complex also has a convenience center, and both close on Thursdays."
   ],
@@ -88,7 +88,7 @@
     "No limbs or brush at the convenience centers. The Transfer Station takes limbs up to 4 feet long and 3 inches across, and Bi-County asks you to bring limbs and brush to the main landfill when you can, to be ground into mulch.",
     "Bringing tires? Bi-County's main page says it now requires private individuals to give their name, address and number of tires, which it keeps on file for the state.",
     "Car batteries go in the battery container or area at a convenience center or the Transfer Station. Ask the attendant how.",
-    "Paying a landfill charge: Bi-County's page says it takes cash, check, Mastercard and Visa, but lists the $10 charge for mattresses and Freon appliances as cash or check only."
+    "Paying a landfill charge: bring cash or a check for now. Bi-County's main page says credit card payments are temporarily unavailable at the landfill scales. It otherwise lists cash, check, Mastercard and Visa, but it lists the $10 charge for mattresses and Freon appliances as cash or check only."
   ],
   "fees": [
     {
@@ -166,7 +166,7 @@
       "material": "Electronics: TVs, computers, laptops, cell phones",
       "where": "Main landfill only, 3212 Dover Rd, Woodlawn",
       "fee": "No fee listed",
-      "limits": "Taken for recycling, only when the scales are open. Bi-County's recycling list takes electronics at 3212 Dover Road only. Its pages don't list a charge, so ask"
+      "limits": "Taken for recycling when the scales are open, at 3212 Dover Road only (not the convenience centers). Bi-County's pages list no charge, so ask. Montgomery County's recycling page lists Bi-County and two other places for electronics, free for most items, without saying which place or which items"
     },
     {
       "key": "office_paper",
@@ -234,11 +234,11 @@
   ],
   "sources": [
     {
-      "title": "Bi-County Solid Waste Management: Welcome to Bi-County (no date shown; read Dec. 23, 2026, from a Dec. 22 copy; landfill charges effective Jan. 1, 2023, for loads over 500 lbs, mattresses, box springs, Freon appliances, wood waste and demolition waste; all trailers to the main landfill; payment; tire records; the new Woodlawn Convenience Center; the Highway Drive complex closed Thursdays; holiday schedule, with the offices closing at noon on Dec. 23 while the sites keep regular hours; its Dec. 11, 2026 Transfer Station pit closure notice no longer shown; serves Montgomery County, Stewart County and Fort Campbell)",
+      "title": "Bi-County Solid Waste Management: Welcome to Bi-County (no date shown; read Dec. 23, 2026, from a Dec. 22 copy, and re-read Dec. 24 from a copy retrieved that day; landfill charges effective Jan. 1, 2023, for loads over 500 lbs, mattresses, box springs, Freon appliances, wood waste and demolition waste; all trailers to the main landfill; payment, with credit card payments temporarily unavailable at the landfill scales as of Dec. 24; tire records; the new Woodlawn Convenience Center; the Highway Drive complex closed Thursdays; holiday schedule, with the offices closing at noon on Dec. 23 while the sites keep regular hours; its Dec. 11, 2026 Transfer Station pit closure notice no longer shown, and no reopening notice; serves Montgomery County, Stewart County and Fort Campbell)",
       "url": "https://montgomerytn.gov/bi-county"
     },
     {
-      "title": "Bi-County: Convenience/Recycling Center Locations and Hours (no date shown; every site's address, days and hours)",
+      "title": "Bi-County: Convenience/Recycling Center Locations and Hours (no date shown; re-read Dec. 24, 2026, from a Dec. 23 copy; every site's address, days and hours)",
       "url": "https://montgomerytn.gov/bi-county/locations"
     },
     {
@@ -250,27 +250,27 @@
       "url": "https://montgomerytn.gov/bi-county/faq"
     },
     {
-      "title": "Bi-County: Operations and Services (no date shown; wastes accepted, including tires off the rims; alkaline and rechargeable batteries; latex paint and electronics at the Dover Road site when the scales are open)",
+      "title": "Bi-County: Operations and Services (no date shown; re-read Dec. 24, 2026; wastes accepted, including tires off the rims; alkaline and rechargeable batteries; latex paint and electronics at the Dover Road site when the scales are open)",
       "url": "https://montgomerytn.gov/bi-county/services"
     },
     {
-      "title": "Bi-County: Recyclable Items (no date shown; read Dec. 23, 2026; corrugated cardboard, chipboard boxes and brown paper; glass food and beverage containers; aluminum, tin and steel cans, but no pet food cans; plastic bottles with a neck marked #1 or #2 only; motor oil and lead acid batteries; office paper at the landfill during scale hours, with a number for shredding appointments; electronics, cooking oil, latex paint, antifreeze and Freon appliances at 3212 Dover Road only; what isn't accepted)",
+      "title": "Bi-County: Recyclable Items (no date shown; read Dec. 23, 2026, and re-read Dec. 24; corrugated cardboard, chipboard boxes and brown paper; glass food and beverage containers; aluminum, tin and steel cans, but no pet food cans; plastic bottles with a neck marked #1 or #2 only; motor oil and lead acid batteries; office paper at the landfill during scale hours, with a number for shredding appointments; electronics, cooking oil, latex paint, antifreeze and Freon appliances at 3212 Dover Road only; what isn't accepted)",
       "url": "https://montgomerytn.gov/bi-county/recycle"
     },
     {
-      "title": "Bi-County: Facts About the Landfill (undated older page; the main landfill is open to residents for large items and loads that trash services can't handle, latex paint and electronics; household hazardous waste days at no additional cost)",
+      "title": "Bi-County: Facts About the Landfill (undated older page; re-read Dec. 24, 2026, from a Dec. 23 copy; the main landfill is open to residents for large items and loads that trash services can't handle, latex paint and electronics; household hazardous waste days at no additional cost)",
       "url": "https://montgomerytn.gov/bi-county/facts-about-landfill"
     },
     {
-      "title": "Bi-County Solid Waste Management brochure (undated; $5 a month flat fee; new residents' first bill; the Transfer Station and convenience centers limit how much they take)",
+      "title": "Bi-County Solid Waste Management brochure (undated; re-read Dec. 24, 2026; $5 a month flat fee; new residents' first bill; the Transfer Station and convenience centers limit how much they take)",
       "url": "https://montgomerytn.gov/storage/departments/comm/bi-county.pdf"
     },
     {
-      "title": "Montgomery County Green Certification Program: FAQs (no date shown; no city or county trash or recycling pickup at homes or businesses; residency checked by license plate; recyclables sorted on site)",
+      "title": "Montgomery County Green Certification Program: FAQs (no date shown; re-read Dec. 24, 2026; no city or county trash or recycling pickup at homes or businesses; residency checked by license plate; recyclables sorted on site)",
       "url": "https://montgomerytn.gov/green/sustain/faqs"
     },
     {
-      "title": "Montgomery County Green Certification Program: Recycling (no date shown; Bi-County site hours; Bi-County among the electronics drop-offs)",
+      "title": "Montgomery County Green Certification Program: Recycling (no date shown; re-read Dec. 24, 2026; Bi-County site hours; electronics such as TVs, computers, laptops and cell phones: Bi-County, ERS (Nashville) and the Humane Society (cell phones) listed, with drop-off available at Bi-County and the row's cost given as free for most items)",
       "url": "https://montgomerytn.gov/green/sustain/recycling"
     },
     {
