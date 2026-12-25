@@ -7,7 +7,7 @@
   "source_name": "Bi-County and Montgomery County",
   "authority": "Bi-County Solid Waste Management office",
   "phone": "931-648-5751",
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "hub_lede": "Neither the City of Clarksville nor Montgomery County picks up household trash or recycling at the curb. Bi-County Solid Waste Management runs the landfill and the drop-off sites where Montgomery County residents take everyday household trash and recycling at no extra charge. Here's where they are, when they're open, what they take, what it costs, and what to bring.",
   "hub_card": "Bi-County's landfill and drop-off sites: hours, fees and rules",
   "centers_heading": "Bi-County's sites in Montgomery County",
@@ -88,6 +88,7 @@
     "No limbs or brush at the convenience centers. The Transfer Station takes limbs up to 4 feet long and 3 inches across, and Bi-County asks you to bring limbs and brush to the main landfill when you can, to be ground into mulch.",
     "Bringing tires? Bi-County's main page says it now requires private individuals to give their name, address and number of tires, which it keeps on file for the state.",
     "Car batteries go in the battery container or area at a convenience center or the Transfer Station. Ask the attendant how.",
+    "Batteries: Bi-County says alkaline ones can go in your garbage, and it collects rechargeable ones, including lithium-ion, at the main landfill, 3212 Dover Road. The state says lithium batteries never go in the garbage or the recycling bins, and it says to tape the ends. Call 931-648-5751 before you bring button or single-use lithium batteries.",
     "Paying a landfill charge: bring cash or a check for now. Bi-County's main page says credit card payments are temporarily unavailable at the landfill scales. It otherwise lists cash, check, Mastercard and Visa, but it lists the $10 charge for mattresses and Freon appliances as cash or check only."
   ],
   "fees": [
@@ -207,22 +208,22 @@
       "key": "car_battery",
       "material": "Car batteries (wet cell)",
       "where": "A convenience center or the Transfer Station",
-      "fee": "No fee listed",
-      "limits": "Use the battery container or area, and ask the attendant how"
+      "fee": "No extra charge",
+      "limits": "Use the battery container or area, and ask the attendant how. A Montgomery County household hazardous waste sheet says Bi-County takes lead-acid batteries at no extra charge, and Bi-County's user fee page says residents drop off recyclables at the centers at no additional cost"
     },
     {
       "key": "rechargeable",
-      "material": "Rechargeable batteries",
+      "material": "Rechargeable and lithium-ion batteries",
       "where": "Main landfill, 3212 Dover Rd, Woodlawn",
       "fee": "No fee listed",
-      "limits": "Bi-County says alkaline batteries can go in the garbage"
+      "limits": "For recycling, during the landfill's normal operating hours. The state says lithium batteries never go in the garbage or the recycling bins; tape the ends. Alkaline batteries can go in the garbage. Call 931-648-5751 before you bring button or single-use lithium batteries"
     },
     {
       "key": "hhw",
-      "material": "Household hazardous waste: chemicals, lawn and garden products, car fluids",
+      "material": "Household hazardous waste: chemicals, lawn and garden products, car fluids, fluorescent tubes and CFLs",
       "where": "Bi-County's collection days",
       "fee": "Free",
-      "limits": "Montgomery County's Feb. 27, 2026 notice announced one for Saturday, March 28, 2026, at Veterans Plaza, 350 Pageant Lane. Check Bi-County's page or call 931-648-5751 for the next date"
+      "limits": "Up to 100 lbs of items. Montgomery County's Feb. 27, 2026 notice announced one for Saturday, March 28, 2026, at Veterans Plaza, 350 Pageant Lane, and pointed to the state's list of what's accepted, which includes fluorescent tubes and CFLs. Check Bi-County's page or call 931-648-5751 for the next date"
     }
   ],
   "not_accepted": [
@@ -234,51 +235,59 @@
   ],
   "sources": [
     {
-      "title": "Bi-County Solid Waste Management: Welcome to Bi-County (no date shown; read Dec. 23, 2026, from a Dec. 22 copy, and re-read Dec. 24 from a copy retrieved that day; landfill charges effective Jan. 1, 2023, for loads over 500 lbs, mattresses, box springs, Freon appliances, wood waste and demolition waste; all trailers to the main landfill; payment, with credit card payments temporarily unavailable at the landfill scales as of Dec. 24; tire records; the new Woodlawn Convenience Center; the Highway Drive complex closed Thursdays; holiday schedule, with the offices closing at noon on Dec. 23 while the sites keep regular hours; its Dec. 11, 2026 Transfer Station pit closure notice no longer shown, and no reopening notice; serves Montgomery County, Stewart County and Fort Campbell)",
+      "title": "Bi-County Solid Waste Management: Welcome to Bi-County (no date shown; read Dec. 23, 2026, from a Dec. 22 copy, re-read Dec. 24 from a copy retrieved that day, and re-read Dec. 25 for its notices, payment and holiday lines; landfill charges effective Jan. 1, 2023, for loads over 500 lbs, mattresses, box springs, Freon appliances, wood waste and demolition waste; all trailers to the main landfill; payment, with credit card payments temporarily unavailable at the landfill scales as of Dec. 25; tire records; the new Woodlawn Convenience Center; the Highway Drive complex closed Thursdays; holiday schedule, with the offices closing at noon on Dec. 23 while the sites keep regular hours; its Dec. 11, 2026 Transfer Station pit closure notice no longer shown, and no reopening notice as of Dec. 25; serves Montgomery County, Stewart County and Fort Campbell)",
       "url": "https://montgomerytn.gov/bi-county"
     },
     {
-      "title": "Bi-County: Convenience/Recycling Center Locations and Hours (no date shown; re-read Dec. 24, 2026, from a Dec. 23 copy; every site's address, days and hours)",
+      "title": "Bi-County: Convenience/Recycling Center Locations and Hours (no date shown; re-read Dec. 25, 2026, from a Dec. 24 copy; every site's address, days and hours)",
       "url": "https://montgomerytn.gov/bi-county/locations"
     },
     {
-      "title": "Bi-County: User Fee Frequently Asked Questions (no date shown; $15 a quarter or $60 a year, per household; residents drop off household trash and recyclables at the centers and main landfill at no additional cost; not a trash service; payment options and late fines)",
+      "title": "Bi-County: User Fee Frequently Asked Questions (no date shown; re-read Dec. 25, 2026; $15 a quarter or $60 a year, per household; residents drop off household trash and recyclables at the centers and main landfill at no additional cost; not a trash service; payment options and late fines)",
       "url": "https://montgomerytn.gov/bi-county/user-fee-faq"
     },
     {
-      "title": "Bi-County: Accepted Items FAQs (no date shown; refrigerators and cooling devices to the landfill, $10 each; tree limbs; car batteries; used motor oil)",
+      "title": "Bi-County: Accepted Items FAQs (no date shown; refrigerators and cooling devices to the landfill, $10 each; tree limbs; car batteries in the battery container or area at a convenience station or the Transfer Station, re-read Dec. 25, 2026; used motor oil)",
       "url": "https://montgomerytn.gov/bi-county/faq"
     },
     {
-      "title": "Bi-County: Operations and Services (no date shown; re-read Dec. 24, 2026; wastes accepted, including tires off the rims; alkaline and rechargeable batteries; latex paint and electronics at the Dover Road site when the scales are open)",
+      "title": "Bi-County: Operations and Services (no date shown; re-read Dec. 24, 2026, and Dec. 25, from a Dec. 24 copy; wastes accepted, including tires off the rims; alkaline batteries can go in the garbage and rechargeable batteries are collected at the landfill; latex paint and electronics at the Dover Road site when the scales are open)",
       "url": "https://montgomerytn.gov/bi-county/services"
     },
     {
-      "title": "Bi-County: Recyclable Items (no date shown; read Dec. 23, 2026, and re-read Dec. 24; corrugated cardboard, chipboard boxes and brown paper; glass food and beverage containers; aluminum, tin and steel cans, but no pet food cans; plastic bottles with a neck marked #1 or #2 only; motor oil and lead acid batteries; office paper at the landfill during scale hours, with a number for shredding appointments; electronics, cooking oil, latex paint, antifreeze and Freon appliances at 3212 Dover Road only; what isn't accepted)",
+      "title": "Bi-County: Recyclable Items (no date shown; read Dec. 23, 2026, and re-read Dec. 24 and Dec. 25; corrugated cardboard, chipboard boxes and brown paper; glass food and beverage containers; aluminum, tin and steel cans, but no pet food cans; plastic bottles with a neck marked #1 or #2 only; motor oil and lead acid batteries; office paper at the landfill during scale hours, with a number for shredding appointments; electronics, cooking oil, latex paint, antifreeze and Freon appliances at 3212 Dover Road only; what isn't accepted, including light bulbs and mirrors with glass)",
       "url": "https://montgomerytn.gov/bi-county/recycle"
     },
     {
-      "title": "Bi-County: Facts About the Landfill (undated older page; re-read Dec. 24, 2026, from a Dec. 23 copy; the main landfill is open to residents for large items and loads that trash services can't handle, latex paint and electronics; household hazardous waste days at no additional cost)",
+      "title": "Bi-County: Facts About the Landfill (undated older page; re-read Dec. 25, 2026; the main landfill is open to residents for large items and loads that trash services can't handle, latex paint and electronics; household hazardous waste days at no additional cost)",
       "url": "https://montgomerytn.gov/bi-county/facts-about-landfill"
     },
     {
-      "title": "Bi-County Solid Waste Management brochure (undated; re-read Dec. 24, 2026; $5 a month flat fee; new residents' first bill; the Transfer Station and convenience centers limit how much they take)",
+      "title": "Bi-County: Hazardous Waste Collection Events (no date shown; read Dec. 25, 2026, from a Dec. 11 copy; events held annually, up to 100 pounds of items, including household cleaners, automotive products, batteries, aerosols and compressed gas; no ashes, RCRA hazardous wastes, radioactive materials, dioxins or ammunition; batteries, used cooking oil and motor oil, latex paint, antifreeze and electronic waste also accepted for recycling at the Dover Road landfill during normal operating hours)",
+      "url": "https://montgomerytn.gov/bi-county/hazardous-waste-collection-events"
+    },
+    {
+      "title": "Montgomery County Building and Codes Department: Household Hazardous Waste and Used Oil (undated sheet; read Dec. 25, 2026; batteries, compact fluorescent bulbs, propane cylinders and mercury thermometers listed as household hazardous waste; the Bi-County facility accepts lead-acid batteries and used oil at no extra charge)",
+      "url": "https://montgomerytn.gov/storage/departments/stormwater//Household%20Hazardous%20Waste%20and%20Used%20Oil%20Managment.pdf"
+    },
+    {
+      "title": "Bi-County Solid Waste Management brochure (undated; re-read Dec. 24 and Dec. 25, 2026 (no lines on batteries, bulbs or propane); $5 a month flat fee; new residents' first bill; the Transfer Station and convenience centers limit how much they take)",
       "url": "https://montgomerytn.gov/storage/departments/comm/bi-county.pdf"
     },
     {
-      "title": "Montgomery County Green Certification Program: FAQs (no date shown; re-read Dec. 24, 2026; no city or county trash or recycling pickup at homes or businesses; residency checked by license plate; recyclables sorted on site)",
+      "title": "Montgomery County Green Certification Program: FAQs (no date shown; re-read Dec. 25, 2026; no city or county trash or recycling pickup at homes or businesses; residency checked by license plate; recyclables sorted on site)",
       "url": "https://montgomerytn.gov/green/sustain/faqs"
     },
     {
-      "title": "Montgomery County Green Certification Program: Recycling (no date shown; re-read Dec. 24, 2026; Bi-County site hours; electronics such as TVs, computers, laptops and cell phones: Bi-County, ERS (Nashville) and the Humane Society (cell phones) listed, with drop-off available at Bi-County and the row's cost given as free for most items)",
+      "title": "Montgomery County Green Certification Program: Recycling (no date shown; re-read Dec. 24, 2026, and Dec. 25; Bi-County site hours; batteries (automotive, ATV, boat, rechargeable): Batteries Plus listed, with Lowe's and Home Depot noted as accepting rechargeable batteries, drop-off, free; light bulbs: Lowe's and Home Depot, drop-off, free; electronics such as TVs, computers, laptops and cell phones: Bi-County, ERS (Nashville) and the Humane Society (cell phones) listed, with drop-off available at Bi-County and the row's cost given as free for most items)",
       "url": "https://montgomerytn.gov/green/sustain/recycling"
     },
     {
-      "title": "Montgomery County Green Certification Program: Recyclable Items list (PDF, no date shown; read Dec. 23, 2026; paper (white paper, magazines, mail), cardboard, glass, aluminum cans and type 1 and 2 plastics with a neck listed for drop-off at Bi-County's convenience centers)",
+      "title": "Montgomery County Green Certification Program: Recyclable Items list (PDF, no date shown; read Dec. 23, 2026; paper (white paper, magazines, mail), cardboard, glass, aluminum cans and type 1 and 2 plastics with a neck listed for drop-off at Bi-County's convenience centers; re-read Dec. 25 for its rows on batteries (automotive, ATV, boat and rechargeable: Batteries Plus, with Lowe's and Home Depot noted for rechargeable batteries) and light bulbs (Lowe's and Home Depot), drop-off, free)",
       "url": "https://montgomerytn.gov/storage/departments/green/documents/GreenCubeItems.pdf"
     },
     {
-      "title": "Montgomery County Government: Bi-County Solid Waste Management Helps Residents with Spring Cleaning (Feb. 27, 2026; free household hazardous waste day, Saturday, March 28, 2026)",
+      "title": "Montgomery County Government: Bi-County Solid Waste Management Helps Residents with Spring Cleaning (Feb. 27, 2026, last edited March 2, 2026; re-read Dec. 25, 2026; free household hazardous waste day, Saturday, March 28, 2026, for Clarksville and Montgomery County residents; points to the state's list of acceptable items)",
       "url": "https://montgomerytn.gov/article/id/451"
     },
     {
@@ -286,7 +295,11 @@
       "url": "https://montgomerytn.gov/archived-articles/gov?page=31"
     },
     {
-      "title": "Tennessee Department of Environment and Conservation: Household Hazardous Waste, Acceptable and Unacceptable Items (updated Oct. 14, 2025)",
+      "title": "Tennessee Department of Environment and Conservation: Lithium Batteries (updated Sept. 22, 2025; read Dec. 25, 2026; lithium batteries must not go in the trash or recycling containers, since they can cause fires in containers and trucks; tape the terminals with non-conductive tape; don't store them in wet environments)",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/bopae/batteries/lithium.html"
+    },
+    {
+      "title": "Tennessee Department of Environment and Conservation: Household Hazardous Waste, Acceptable and Unacceptable Items (updated Oct. 14, 2025; re-read Dec. 25, 2026; fluorescent tubes, compact fluorescent bulbs, mercury thermometers and thermostats, and aerosols and compressed gas accepted at household hazardous waste events; alkaline batteries may go in the trash)",
       "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program/hhw-acceptable-unacceptable-items.html"
     }
   ],

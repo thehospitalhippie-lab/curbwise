@@ -118,6 +118,8 @@ Usable furniture and household goods can go to **Goodwill Industries of Middle T
 - **Alkaline batteries:** Bi-County says they can go in the garbage.
 - **Cooking oil and antifreeze:** Bi-County's recycling list takes them only at the main landfill, 3212 Dover Road.
 
+Button and lithium batteries, light bulbs and propane tanks are in our [batteries, bulbs and propane guide]({{ url('/clarksville/batteries-bulbs-propane/') }}).
+
 ## 7. Household hazardous waste
 
 Bi-County holds free collection days for household chemicals, lawn and garden products, car fluids and other hazardous materials.
