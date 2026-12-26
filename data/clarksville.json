@@ -223,7 +223,7 @@
       "material": "Household hazardous waste: chemicals, lawn and garden products, car fluids, fluorescent tubes and CFLs",
       "where": "Bi-County's collection days",
       "fee": "Free",
-      "limits": "Up to 100 lbs of items. Montgomery County's Feb. 27, 2026 notice announced one for Saturday, March 28, 2026, at Veterans Plaza, 350 Pageant Lane, and pointed to the state's list of what's accepted, which includes fluorescent tubes and CFLs. Check Bi-County's page or call 931-648-5751 for the next date"
+      "limits": "Up to 100 lbs of items. Montgomery County's Feb. 27, 2026 notice announced one for Saturday, March 28, 2026, at Veterans Plaza, 350 Pageant Lane, and pointed to the state's list of what's accepted, which includes fluorescent tubes and CFLs; the state's 2026 schedule listed another at Veterans Plaza for Saturday, Sept. 26, 2026. No 2027 date is posted yet, so check Bi-County's page or call 931-648-5751"
     }
   ],
   "not_accepted": [
@@ -301,6 +301,10 @@
     {
       "title": "Tennessee Department of Environment and Conservation: Household Hazardous Waste, Acceptable and Unacceptable Items (updated Oct. 14, 2025; re-read Dec. 25, 2026; fluorescent tubes, compact fluorescent bulbs, mercury thermometers and thermostats, and aerosols and compressed gas accepted at household hazardous waste events; alkaline batteries may go in the trash)",
       "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program/hhw-acceptable-unacceptable-items.html"
+    },
+    {
+      "title": "Tennessee Department of Environment and Conservation: 2026 Household Hazardous Waste Schedule (PDF, printed Jan. 5, 2026; read Dec. 26, 2026; Montgomery County collection Saturday, Sept. 26, 2026, 8 a.m.–1 p.m., Veterans Plaza, 350 Pageant Lane, Clarksville, (931) 648-5751)",
+      "url": "https://www.tn.gov/content/dam/tn/environment/solid-waste/documents/materials-management/remediated/mm-hhw-collections/2026-hhw-events.pdf"
     }
   ],
   "haul_away": [

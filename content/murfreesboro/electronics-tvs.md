@@ -80,6 +80,8 @@ Tennessee's environment department says electronics contain toxic metals like le
 - **Regular alkaline batteries** can go in your household trash, the state says.
 - **A battery that's swelling, hissing or getting hot:** move the device away from anything that can burn, set it on a surface that won't burn, and call the fire department right away, the state says.
 
+Alkaline, rechargeable, lithium, button and car batteries, plus old light bulbs and propane tanks, are covered in our [batteries, bulbs and propane guide]({{ url('/murfreesboro/batteries-bulbs-propane/') }}).
+
 ## Still works? Donate it
 
 **Goodwill Industries of Middle Tennessee** takes electronics that are clean and in working order, including flat-screen TVs, flat-screen monitors and laptops. It doesn't take tube (box-shaped) TVs, including projection and floor models, and its FAQ says it accepts laptops but not other computers. Goodwill says it can't repair donations, so test everything before you bring it.

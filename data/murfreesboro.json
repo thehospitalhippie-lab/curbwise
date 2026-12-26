@@ -152,6 +152,13 @@
       "limits": "Rutherford County residents"
     },
     {
+      "key": "hhw_day",
+      "material": "Household hazardous waste, such as lithium and button batteries, fluorescent bulbs, mercury thermometers, cleaners and pesticides (the state's mobile collection)",
+      "where": "City of Murfreesboro Solid Waste Mulch Facility (Solid Waste Department), 4765 Florence Rd, on collection days only",
+      "fee": "Free",
+      "limits": "8 a.m.–noon on collection days. The state's 2026 schedule listed two, Saturday, April 11 and Saturday, Oct. 10; the city calls it an annual collection and will post the 2027 dates when they're available. Any Tennessee household (no businesses). No alkaline batteries, paint or electronics. The city says to store fluorescent bulbs and household chemicals for the collection"
+    },
+    {
       "key": "donations",
       "material": "Gently used clothing and home goods (donated to AMVETS)",
       "where": "All 14 Convenience Centers",
@@ -212,6 +219,7 @@
     "Construction and demolition debris (take it to the Transfer Station)",
     "Commercial waste",
     "Yard waste and brush (brush can go to the county landfill; brush, limbs and leaves to the city's mulch facility)",
+    "Batteries on their own (tool, lithium-ion and household batteries), and damaged or swollen batteries",
     "Propane and gas tanks",
     "Flammable fuels and oils",
     "Light ballasts",
@@ -260,7 +268,7 @@
       "url": "https://www.lavergnetn.gov/288/Brush-Truck-Service"
     },
     {
-      "title": "City of Murfreesboro: Solid Waste (curbside collection of household garbage and yard waste; regular collection days Monday–Thursday; one free 96-gallon cart, emptied once a week; bulky item collection: $10 an item for the first 3 and $30 each after that, added to the water bill, scheduled at 615-893-3681 by the person named on the water bill; a mattress and matching box spring, a matching headboard, footboard and rails, or a sectional sofa count as 1 item; its FAQ: nothing set out by the curb is picked up, and furniture needs an appointment; City Convenience Center, 648 West Main Street, Tuesday, Wednesday and Friday 7 a.m.–3 p.m., commercial tags not permitted; City Mulching Facility for brush, limb and leaf drop-off, 4765 Florence Road, Monday–Friday 6 a.m.–2 p.m.; brush pickup every 14–21 days; loose grass charge)",
+      "title": "City of Murfreesboro: Solid Waste (curbside collection of household garbage and yard waste; regular collection days Monday–Thursday; one free 96-gallon cart, emptied once a week; bulky item collection: $10 an item for the first 3 and $30 each after that, added to the water bill, scheduled at 615-893-3681 by the person named on the water bill; a mattress and matching box spring, a matching headboard, footboard and rails, or a sectional sofa count as 1 item; its FAQ: nothing set out by the curb is picked up, and furniture needs an appointment; City Convenience Center, 648 West Main Street, Tuesday, Wednesday and Friday 7 a.m.–3 p.m., commercial tags not permitted; City Mulching Facility for brush, limb and leaf drop-off, 4765 Florence Road, Monday–Friday 6 a.m.–2 p.m.; brush pickup every 14–21 days; loose grass charge; re-read Dec. 26, 2026: 2027 household hazardous waste dates to be posted when available, at the City Mulch Facility, 4765 Florence Road, 8 a.m.–noon; alkaline batteries, paint and electronics no longer accepted; the Leanna Convenience Center will now accept electronics, oil-based paint and fluorescent bulbs)",
       "url": "https://www.murfreesborotn.gov/1544/Solid-Waste"
     },
     {
@@ -324,12 +332,24 @@
       "url": "https://www.cudrc.com/frequently-asked-questions/solid-waste-billing-faq/"
     },
     {
-      "title": "City of Murfreesboro: Recycling and Hazardous Waste Collections (the City's Recycling Convenience Center, 648 W. Main St., Tuesday, Wednesday and Friday 7 a.m.–3 p.m.: corrugated cardboard, newspapers, No. 1 and No. 2 plastics, steel and aluminum cans, white paper; private businesses provide curbside residential recycling in the city; return batteries to the vendor that sold them; oil-based paint collected by Rutherford County Solid Waste by appointment only)",
+      "title": "City of Murfreesboro: Recycling and Hazardous Waste Collections (the City's Recycling Convenience Center, 648 W. Main St., Tuesday, Wednesday and Friday 7 a.m.–3 p.m.: corrugated cardboard, newspapers, No. 1 and No. 2 plastics, steel and aluminum cans, white paper; private businesses provide curbside residential recycling in the city; return batteries to the vendor that sold them; oil-based paint collected by Rutherford County Solid Waste by appointment only; re-read Dec. 26, 2026: household hazardous waste collection for Rutherford County, 2026 schedule October 10, 8 a.m.–noon, at the City of Murfreesboro Solid Waste Mulch Facility, 4765 Florence Road; alkaline batteries, paint and electronics no longer accepted at the mobile collections; pesticides, herbicides, household cleaners, other chemicals and fluorescent light bulbs stored for the annual collection; the Leanna Convenience Center now accepts electronics, oil-based paint and fluorescent bulbs)",
       "url": "https://www.murfreesborotn.gov/1546/Recycling"
     },
     {
       "title": "City of Murfreesboro: City Council approves FY27 Budget with no Property Tax Hike (news flash, June 5, 2026; residential solid waste fee up $2.00, from $13.50 to $15.50 per month)",
       "url": "https://www.murfreesborotn.gov/m/newsflash/home/detail/5522"
+    },
+    {
+      "title": "Tennessee Department of Environment and Conservation: Household Hazardous Waste Mobile Collection Service in Madison, Rutherford Counties Saturday October 25 (Oct. 20, 2025; the Rutherford County collection at the Murfreesboro Solid Waste Department, 4765 Florence Rd., 8 a.m.–noon; free, no appointment, open to residents of other counties; lithium and button batteries, fluorescent lamps and mercury thermometers among the accepted items; no alkaline batteries, paint, electronics, ammunition, explosives or empty containers)",
+      "url": "https://www.tn.gov/environment/news/2025/10/20/hhw-collection-madison-rutherford-counties.html"
+    },
+    {
+      "title": "Tennessee Department of Environment and Conservation: 2026 Household Hazardous Waste Schedule (PDF, printed Jan. 5, 2026; Rutherford County collections Saturday, April 11 and Saturday, Oct. 10, 2026, 8 a.m.–noon, at the Murfreesboro Solid Waste Department, 4765 Florence Road, (615) 898-7739)",
+      "url": "https://www.tn.gov/content/dam/tn/environment/solid-waste/documents/materials-management/remediated/mm-hhw-collections/2026-hhw-events.pdf"
+    },
+    {
+      "title": "Tennessee Department of Environment and Conservation: Household Hazardous Waste Program (updated Dec. 15, 2026; any Tennessee resident may use the mobile collections, households only; alkaline batteries, paint and electronics no longer accepted at them; propane cylinders can be recycled locally through your solid waste department)",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html"
     }
   ],
   "haul_away": [

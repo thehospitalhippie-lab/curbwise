@@ -13,7 +13,7 @@ order: 11
 ---
 
 <div class="answer" markdown="1">
-**Quick answer:** **Alkaline batteries** (the label says "alkaline") can go in your trash. **Lithium, rechargeable, button and car batteries** can't go in your trash or recycling cart. Take lithium-ion, rechargeable and car batteries to the **East or Ezell Pike Convenience Center**, where they're **{{ fee('batteries')['fee'] | lower }}** to drop off. For **button (coin) batteries**, The Home Depot says its free in-store battery bins take them; call your store first. **CFL bulbs and fluorescent tubes** go free to East or Ezell Pike. **Propane tanks** aren't taken at Metro's hazardous-waste drop-off, so call Metro at 615-862-5000 to ask where to take one.
+**Quick answer:** **Alkaline batteries** (the label says "alkaline") can go in your trash. **Lithium, rechargeable, button and car batteries** can't go in your trash or recycling cart. Take lithium-ion, rechargeable and car batteries to the **East or Ezell Pike Convenience Center**, where they're **{{ fee('batteries')['fee'] | lower }}** to drop off. For **button (coin) batteries**, The Home Depot says participating stores recycle intact ones free; call your store first. **CFL bulbs and fluorescent tubes** go free to East or Ezell Pike. **Propane tanks** aren't taken at Metro's hazardous-waste drop-off, so call Metro at 615-862-5000 to ask where to take one.
 </div>
 
 ## First, check the label
@@ -30,7 +30,7 @@ Can't tell what you have? Keep it out of the trash and call Metro at 615-862-500
 
 Tennessee's environment department (TDEC) says alkaline batteries sold after May 1996 have no added mercury, so you can put them in your regular trash. Metro's hazardous-waste drop-off doesn't list them.
 
-The EPA also says most communities allow alkaline batteries in the trash, though it recommends sending them to a battery recycler. If you'd rather recycle yours, Staples says its stores take single-use batteries for a fee (see "Store drop-off" below). The Home Depot's bins don't take alkaline batteries.
+The EPA also says most communities allow alkaline batteries in the trash, though it recommends sending them to a battery recycler. If you'd rather recycle yours, Staples says its stores take single-use batteries for a fee, and The Home Depot's battery guide (updated Dec 17, 2026) says participating stores take single-use alkaline batteries free. Call the store first (see "Store drop-off" below).
 
 ## Lithium-ion and rechargeable batteries: free drop-off, never the cart
 
@@ -59,7 +59,7 @@ Stop using it. Metro and the Fire Marshal say to stop using any battery that get
 - leave it outside for at least 6 hours (if it's safe to move, a metal container with completely dry sand can hold it);
 - call the fire department right away and ask what to do next.
 
-For a damaged lithium-ion or button battery, the EPA says to contact the maker for handling instructions. Metro's notice doesn't say whether East or Ezell Pike take damaged batteries, so call 615-862-5000 to ask where one should go. (The Home Depot's store bins are only for batteries that aren't leaking.)
+For a damaged lithium-ion or button battery, the EPA says to contact the maker for handling instructions. Metro's notice doesn't say whether East or Ezell Pike take damaged batteries, so call 615-862-5000 to ask where one should go. (The Home Depot's store bins take only undamaged batteries that aren't leaking.)
 
 ## Button and single-use lithium batteries: not in the trash
 
@@ -69,7 +69,7 @@ The EPA says not to put button, coin or single-use lithium batteries in your tra
 
 **Where they go:**
 
-- **The Home Depot (free):** it says button batteries can go in the Call2Recycle bins at its stores. Its bins don't take other single-use batteries. Call the store first.
+- **The Home Depot (free):** its battery guide (updated Dec 17, 2026) says intact coin or button batteries can be recycled at participating stores. It doesn't name other single-use lithium batteries. Call the store first.
 - **Staples (fee):** it says its stores take single-use batteries, with a fee for each visit. Its page doesn't say which kinds, so ask the store about button or lithium batteries first.
 - **Metro:** its pages name rechargeable, lithium-ion and car batteries for the East and Ezell Pike drop-off, but not single-use lithium or button batteries. Call 615-862-5000 before you bring them.
 
@@ -86,7 +86,7 @@ TDEC says car, truck and other lead-acid batteries can't go in the trash. You ha
 
 TDEC says rechargeable batteries can be recycled through Call2Recycle, whose website lists collection sites, and that several home improvement stores take power-tool batteries. Here's what two stores say about their own programs:
 
-- **The Home Depot (free):** Call2Recycle bins at its stores take rechargeable batteries up to 11 pounds and under 300 watt-hours each. They take button (coin) batteries too, but not alkaline or other single-use batteries, and they're only for batteries that aren't leaking. Put your batteries in the plastic bags provided at the bin.
+- **The Home Depot (free):** its recycling-station page says the bins at its stores take rechargeable batteries up to 11 pounds and under 300 watt-hours each, and only batteries that aren't leaking. Put your batteries in the plastic bags provided at the bin. Its battery guide (updated Dec 17, 2026) says recycling is free through The Battery Network (formerly Call2Recycle), and that participating stores also take single-use alkaline batteries and intact coin or button batteries. Call your store to ask what it takes.
 - **Staples (fee):** its stores take rechargeable and single-use batteries for a fee for each visit. Its recycling page lists the current fee.
 
 Metro's 2026 list of recycling providers also names Best Buy for rechargeable batteries, but Best Buy's own recycling page says it takes small rechargeable batteries only in California and New York.
@@ -99,15 +99,15 @@ Store programs change, so call your store before you go.
 
 - **Pack them in a sturdy box** so they don't break on the way.
 - **Mercury thermometers** go free to the same drop-off.
-- **The Home Depot** says the recycling station at its store entrances takes CFL bulbs. Call ahead.
+- **The Home Depot** says the recycling station at its store entrances takes CFL bulbs that are intact and undamaged. Call ahead.
 - **LED and regular (incandescent) bulbs:** Metro's drop-off lists only CFLs and fluorescent tubes, and the Metro pages we checked don't say where LED or incandescent bulbs go. Look them up with the Waste Wizard in Nashville's Waste and Recycling app, or call 615-862-5000.
 
 ### Broke a CFL?
 
-These are the EPA's cleanup steps, and the Tennessee Department of Health gives the same basic advice (air the room out, and don't vacuum):
+These are the EPA's cleanup steps:
 
 1. Have people and pets leave the room. Open a window or an outside door for 5 to 10 minutes, and turn off central heat or air if you have it.
-2. Don't vacuum. Scoop up the glass and powder with stiff paper or cardboard, pick up the small pieces with sticky tape, and wipe the spot with a damp paper towel.
+2. Scoop up the glass and powder with stiff paper or cardboard, pick up the small pieces with sticky tape, and wipe the spot with a damp paper towel. Don't vacuum unless glass is still left after that, the EPA says. The Tennessee Department of Health is stricter: it says not to reach for the vacuum at all.
 3. Put everything in a glass jar with a metal lid or a plastic bag that seals, and take it outside right away.
 4. Keep the room aired out, with the heat or air off, for several hours. Wash your hands.
 
@@ -153,10 +153,11 @@ Hiring a junk hauler instead? Ask whether they take batteries, bulbs or propane 
 - U.S. EPA, *How to Safely Dispose of E-Cigarettes: Information for Individuals* (updated Jan 30, 2026; e-cigarettes contain nicotine and lithium batteries; not in household trash or recycling; household hazardous waste collection): <https://www.epa.gov/hw/how-safely-dispose-e-cigarettes-information-individuals>
 - U.S. Consumer Product Safety Commission, *Button Cell/Coin Battery Information Center* (taping used button batteries, battery collection, swallowing dangers, hotlines): <https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Button-Cell-Coin-Battery-Information-Center>
 - U.S. EPA, *Recycling and Disposal of CFLs and Other Bulbs that Contain Mercury* (updated Nov 6, 2026): <https://www.epa.gov/cfl/recycling-and-disposal-cfls-and-other-bulbs-contain-mercury>
-- U.S. EPA, *Cleaning Up a Broken CFL* (updated Sept 28, 2026): <https://www.epa.gov/cfl/cleaning-broken-cfl>
+- U.S. EPA, *Cleaning Up a Broken CFL* (updated Dec 17, 2026; re-read Dec 26, 2026; don't vacuum unless broken glass remains after the other steps): <https://www.epa.gov/cfl/cleaning-broken-cfl>
 - Tennessee Department of Health, *Mercury* (broken CFLs and thermometers, household hazardous waste): <https://www.tn.gov/health/cedep/environmental/healthy-homes/hh/mercury.html>
-- The Home Depot, *How to Dispose of Batteries* (May 19, 2025; the store's own program: free Call2Recycle bins, limits, button batteries accepted, no alkaline or other single-use batteries): <https://www.homedepot.com/c/ab/how-to-dispose-of-batteries/9ba683603be9fa5395fab90124a115f1>
-- The Home Depot Eco Actions, page on recycling rechargeable batteries at its stores (the store's own program: recycling station at store entrances, CFL bulbs, lithium single-use button batteries, non-leaking batteries, bags; page modified Apr 13, 2026): <https://ecoactions.homedepot.com/blog/projects/recycle-rechargeable-batteries-the-home-depot/>
+- The Home Depot, *How to Dispose of Batteries* (last updated Dec 17, 2026; read Dec 26, 2026; the store's own program: free battery recycling through The Battery Network, formerly Call2Recycle; undamaged rechargeable or single-use alkaline batteries at participating stores; intact coin or button cell batteries can be recycled; damaged, defective or recalled lithium-ion batteries never go in a recycling bin): <https://www.homedepot.com/c/ab/how-to-dispose-of-batteries/9ba683603be9fa5395fab90124a115f1>
+- The Home Depot Eco Actions, page on recycling rechargeable batteries at its stores (the store's own program: recycling station at store entrances, CFL bulbs, rechargeable batteries up to 11 pounds and under 300 watt-hours, lithium single-use button batteries, non-leaking batteries, bags; page modified Apr 13, 2026; re-read Dec 26, 2026): <https://ecoactions.homedepot.com/blog/projects/recycle-rechargeable-batteries-the-home-depot/>
+- The Home Depot Eco Actions, page on recycling CFL bulbs at its stores (the store's own program: intact and undamaged CFL bulbs in the recycling bin at the entrance of any store, in the plastic bags provided; no charge; page modified Apr 13, 2026; read Dec 26, 2026): <https://ecoactions.homedepot.com/projects/recycle-compact-fluorescent-bulbs-the-home-depot/>
 - Staples, *Recycling Services* (the store's own program: rechargeable and single-use batteries recycled in store for a fee per visit; no date shown): <https://www.staples.com/sbd/cre/noheader/sustainability-center/recycling-services/electronics>
 - Best Buy, *Recycling* (the store's own program: small rechargeable batteries only in California and New York): <https://bestbuy.com/recycling>
 
