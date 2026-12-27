@@ -35,7 +35,7 @@ Bi-County's list just says “electronic waste.” Montgomery County's recycling
 
 ### Clearing out more on the same trip?
 
-The main landfill is also the only Bi-County site for latex paint (when the scales are open), used cooking oil and antifreeze. Mattresses and box springs cost **{{ fee('mattress')['fee'] }}** there, and so do fridges, air conditioners and other Freon appliances; Bi-County lists that $10 charge as cash or check only. Our [Clarksville trash and big items guide]({{ url('/clarksville/bulk-trash/') }}) has the details.
+The main landfill is also the only Bi-County site for latex paint (when the scales are open), used cooking oil and antifreeze. Mattresses and box springs cost **{{ fee('mattress')['fee'] }}** there, and so do fridges, air conditioners and other Freon appliances; Bi-County lists that $10 charge as cash or check only. Our [mattress guide]({{ url('/clarksville/mattress/') }}) and our [Clarksville trash and big items guide]({{ url('/clarksville/bulk-trash/') }}) have the details.
 
 ## Clear your data first
 
