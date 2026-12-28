@@ -152,6 +152,7 @@ Rutherford County's household hazardous waste collection is the state's free mob
 - **Electronics:** the county's disposal page lists Leanna, Smyrna and Rockvale, free for county residents, but its recycling page says the centers don't take TVs or computers, so call 615-898-7739 first. See our [TVs and electronics guide]({{ url('/murfreesboro/electronics-tvs/') }}).
 - **Oil-based paint:** the county's disposal page lists Leanna, while its recycling page says the centers don't take paint, and the city's recycling page says the county takes oil-based paint by appointment only. Call 615-898-7739 to set a drop-off time.
 - **Used cooking oil:** the county's Smyrna, Walter Hill and Marshall Knob centers.
+- **Old medicine and needles:** year-round drop boxes, and how to pack needles for the trash, are in our [medicine and needles guide]({{ url('/murfreesboro/medicine-needles/') }}).
 - **Boxes, cans and bottles:** see our [recycling guide]({{ url('/murfreesboro/recycling/') }}). Big items and city trash pickup are in our [trash and bulk pickup guide]({{ url('/murfreesboro/bulk-trash/') }}).
 
 More places, hours and fees are on our [Murfreesboro and Rutherford County page]({{ hub_url() }}).

@@ -156,7 +156,14 @@
       "material": "Household hazardous waste, such as lithium and button batteries, fluorescent bulbs, mercury thermometers, cleaners and pesticides (the state's mobile collection)",
       "where": "City of Murfreesboro Solid Waste Mulch Facility (Solid Waste Department), 4765 Florence Rd, on collection days only",
       "fee": "Free",
-      "limits": "8 a.m.–noon on collection days. The state's 2026 schedule listed two, Saturday, April 11 and Saturday, Oct. 10; the city calls it an annual collection and will post the 2027 dates when they're available. Any Tennessee household (no businesses). No alkaline batteries, paint or electronics. The city says to store fluorescent bulbs and household chemicals for the collection"
+      "limits": "8 a.m.–noon on collection days. The state's 2026 schedule listed two, Saturday, April 11 and Saturday, Oct. 10; the city calls it an annual collection and will post the 2027 dates when they're available. Any Tennessee household. Very small businesses and groups, such as schools, farms and churches, only by paid appointment, TDEC says. No alkaline batteries, paint or electronics. The city says to store fluorescent bulbs and household chemicals for the collection"
+    },
+    {
+      "key": "medicine",
+      "material": "Unused or expired medicine (prescription, over-the-counter and pet medicine)",
+      "where": "Year-round drop boxes: the Rutherford County Sheriff's Office, the Murfreesboro, Smyrna and La Vergne police departments, and one Walgreens in Murfreesboro",
+      "fee": "No fee listed",
+      "limits": "From the state's list of take-back locations (updated July 15, 2026). The Sheriff's Office and La Vergne police boxes are listed as open 24/7. No needles, thermometers or vapes. Call the site before you go"
     },
     {
       "key": "donations",
@@ -340,7 +347,7 @@
       "url": "https://www.murfreesborotn.gov/m/newsflash/home/detail/5522"
     },
     {
-      "title": "Tennessee Department of Environment and Conservation: Household Hazardous Waste Mobile Collection Service in Madison, Rutherford Counties Saturday October 25 (Oct. 20, 2025; the Rutherford County collection at the Murfreesboro Solid Waste Department, 4765 Florence Rd., 8 a.m.–noon; free, no appointment, open to residents of other counties; lithium and button batteries, fluorescent lamps and mercury thermometers among the accepted items; no alkaline batteries, paint, electronics, ammunition, explosives or empty containers)",
+      "title": "Tennessee Department of Environment and Conservation: Household Hazardous Waste Mobile Collection Service in Madison, Rutherford Counties Saturday October 25 (Oct. 20, 2025; the Rutherford County collection at the Murfreesboro Solid Waste Department, 4765 Florence Rd., 8 a.m.–noon; free, no appointment, open to residents of other counties; very small businesses and groups, such as schools, farms and churches, only by paid appointment; lithium and button batteries, fluorescent lamps and mercury thermometers among the accepted items; no alkaline batteries, paint, electronics, ammunition, explosives or empty containers)",
       "url": "https://www.tn.gov/environment/news/2025/10/20/hhw-collection-madison-rutherford-counties.html"
     },
     {
@@ -348,8 +355,12 @@
       "url": "https://www.tn.gov/content/dam/tn/environment/solid-waste/documents/materials-management/remediated/mm-hhw-collections/2026-hhw-events.pdf"
     },
     {
-      "title": "Tennessee Department of Environment and Conservation: Household Hazardous Waste Program (updated Dec. 15, 2026; any Tennessee resident may use the mobile collections, households only; alkaline batteries, paint and electronics no longer accepted at them; propane cylinders can be recycled locally through your solid waste department)",
+      "title": "Tennessee Department of Environment and Conservation: Household Hazardous Waste Program (updated Dec. 15, 2026; any Tennessee resident may use the mobile collections, households only, with very small businesses allowed by paid appointment; alkaline batteries, paint and electronics no longer accepted at them; propane cylinders can be recycled locally through your solid waste department)",
       "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html"
+    },
+    {
+      "title": "Tennessee Department of Environment and Conservation: Tennessee's Permanent Household Prescription Drug Take-Back Locations (PDF; list updated July 15, 2026; read Dec. 28, 2026, from a Dec. 13 copy; the Rutherford County Sheriff's Office, La Vergne, Smyrna and Murfreesboro police departments and a Walgreens on West Northfield Boulevard, with hours)",
+      "url": "https://www.tn.gov/content/dam/tn/environment/stewardship/programs/unwanted-household-pharmaceuticals-takeback-program/osp_pharm-take-back_locations-list.pdf"
     }
   ],
   "haul_away": [
