@@ -140,7 +140,7 @@ Bi-County holds free collection days for household hazardous waste. Its page say
 
 ## Clearing out more on the same trip?
 
-The main landfill is also the only Bi-County site for electronics (when the scales are open), latex paint, cooking oil and antifreeze. Mattresses, box springs and Freon appliances cost **{{ fee('mattress')['fee'] }}** there, and Bi-County lists that charge as cash or check only. For now, bring cash or a check for any charge: Bi-County's main page says credit card payments are temporarily unavailable at the landfill scales. Our [mattress guide]({{ url('/clarksville/mattress/') }}) and our [trash and big items guide]({{ url('/clarksville/bulk-trash/') }}) have the details, and our [recycling guide]({{ url('/clarksville/recycling/') }}) covers boxes, cans and bottles.
+The main landfill is also the only Bi-County site for electronics (when the scales are open), latex paint, cooking oil and antifreeze. Mattresses, box springs and Freon appliances cost **{{ fee('mattress')['fee'] }}** there, and Bi-County lists that charge as cash or check only. For now, bring cash or a check for any charge: Bi-County's main page says credit card payments are temporarily unavailable at the landfill scales. Our [mattress guide]({{ url('/clarksville/mattress/') }}) and our [trash and big items guide]({{ url('/clarksville/bulk-trash/') }}) have the details, and our [recycling guide]({{ url('/clarksville/recycling/') }}) covers boxes, cans and bottles. Year-round drop boxes for old medicine, and how to pack used needles for the garbage, are in our [medicine and needles guide]({{ url('/clarksville/medicine-needles/') }}).
 
 ## Christmas and New Year's at the landfill
 

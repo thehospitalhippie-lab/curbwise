@@ -224,6 +224,13 @@
       "where": "Bi-County's collection days",
       "fee": "Free",
       "limits": "Up to 100 lbs of items. Montgomery County's Feb. 27, 2026 notice announced one for Saturday, March 28, 2026, at Veterans Plaza, 350 Pageant Lane, and pointed to the state's list of what's accepted, which includes fluorescent tubes and CFLs; the state's 2026 schedule listed another at Veterans Plaza for Saturday, Sept. 26, 2026. No 2027 date is posted yet, so check Bi-County's page or call 931-648-5751"
+    },
+    {
+      "key": "medicine",
+      "material": "Unused or expired medicine (prescription, over-the-counter and pet medicine)",
+      "where": "Year-round drop boxes: four Clarksville Police Department locations, the Montgomery County Sheriff's Office, Austin Peay State University, two Walgreens, Andy's Pharmacy and Sango Pharmacy",
+      "fee": "No fee listed",
+      "limits": "From the state's list of take-back locations (updated July 15, 2026). The Sheriff's Office and Austin Peay boxes are listed as open 24/7; the police department's are weekdays, 8 a.m.–4 p.m. No needles, thermometers, IV bags or vapes. Call the site before you go"
     }
   ],
   "not_accepted": [
@@ -305,6 +312,18 @@
     {
       "title": "Tennessee Department of Environment and Conservation: 2026 Household Hazardous Waste Schedule (PDF, printed Jan. 5, 2026; read Dec. 26, 2026; Montgomery County collection Saturday, Sept. 26, 2026, 8 a.m.–1 p.m., Veterans Plaza, 350 Pageant Lane, Clarksville, (931) 648-5751)",
       "url": "https://www.tn.gov/content/dam/tn/environment/solid-waste/documents/materials-management/remediated/mm-hhw-collections/2026-hhw-events.pdf"
+    },
+    {
+      "title": "Tennessee Department of Environment and Conservation: Tennessee's Permanent Household Prescription Drug Take-Back Locations (PDF; list marked \"Update 07/15/26\"; read Dec. 29, 2026; 10 Montgomery County sites, all in Clarksville: four Clarksville Police Department locations, weekdays 8 a.m.–4 p.m.; Austin Peay State University and the Montgomery County Sheriff's Office, 24/7; Walgreens on Tiny Town Road and Madison Street; Andy's Pharmacy; Sango Pharmacy)",
+      "url": "https://www.tn.gov/content/dam/tn/environment/stewardship/programs/unwanted-household-pharmaceuticals-takeback-program/osp_pharm-take-back_locations-list.pdf"
+    },
+    {
+      "title": "Tennessee Department of Mental Health and Substance Abuse Services: Find a Prescription Drug Take-Back Box (no date shown; read Dec. 29, 2026; what the boxes accept and refuse; contact the site before you drop off; don't flush medicine)",
+      "url": "https://tn.gov/behavioral-health/substance-abuse-services/prevention/take-back-box.html"
+    },
+    {
+      "title": "Montgomery County Building and Codes Department: Safe Medication Disposal (undated sheet; read Dec. 29, 2026; flushing no longer considered good practice; Bi-County's hazardous material collection day takes unneeded medicine)",
+      "url": "https://montgomerytn.gov/storage/departments/stormwater/Safe_Drug_Disposal.pdf"
     }
   ],
   "haul_away": [

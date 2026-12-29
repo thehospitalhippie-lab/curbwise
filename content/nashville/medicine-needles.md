@@ -78,7 +78,7 @@ If you can't get to a drop box, these are the FDA's steps for most medicines (Te
 2. Mix it, pills or liquid, with something unappealing, like used coffee grounds, cat litter or dirt. Don't crush pills or capsules. Pour liquid medicine into the mix, never down the sink.
 3. Seal the mix in a plastic bag or another container.
 4. Put it in your trash. Metro wants trash bagged, and it says containers with liquids must be emptied before they go in the trash.
-5. Scratch out your name and other personal information on the empty bottle's label, then throw the bottle away.
+5. Scratch out your name and other personal information on the empty bottle's label. The FDA says the bottle can then go in the trash or recycling.
 
 **Some things skip these steps:**
 
@@ -89,9 +89,9 @@ If you can't get to a drop box, these are the FDA's steps for most medicines (Te
 
 The FDA says a used fentanyl patch still holds enough medicine to cause illness, overdose or death in babies, children and pets, and that patches should not go in the household trash, where children or pets can find them.
 
-- **Get used or leftover patches to a drop box as soon as you can:** a police drop-off (Monday–Friday, 8 a.m.–4 p.m.), or a pharmacy drop box from the state's take-back map (call first to make sure it takes them).
-- **Until then, fold each used patch in half with the sticky sides together,** the way the FDA describes, and **lock them away** out of children's sight and reach. The FDA suggests a lockbox.
-- **Not sure what to do?** Call your pharmacist.
+- **Ask before you bring them anywhere.** Patches aren't on the police drop-off's list, so ask your pharmacist what to do with used or leftover patches, or call ahead to ask whether a police drop-off (Monday–Friday, 8 a.m.–4 p.m.) or a pharmacy drop box from the state's take-back map takes them.
+- **Fold each used patch in half with the sticky sides together.** That's how the FDA's own instructions for used patches begin.
+- **Keep them locked away** in the meantime. The FDA says to keep fentanyl patches and other medicines in a secure place out of children's sight and reach, and it suggests a lockbox.
 - **If you think a child has been exposed to a patch,** the FDA says to use naloxone if you have it, call 911 and get emergency help right away.
 
 ## Needles and other sharps: sealed, labeled, then in the trash
@@ -132,7 +132,7 @@ Oil-based paint, cleaners and other household chemicals go to the same drop-off.
 Medicine cabinets fill up. Here's where each thing goes:
 
 - **Pills, liquid medicine, medicated ointments, lotions and drops, inhalers and pet medicine:** a police drop-off (above).
-- **Fentanyl patches:** a drop box as soon as you can, never the trash (above).
+- **Fentanyl patches:** never the trash. Ask a drop-off whether it takes them, or ask your pharmacist (above).
 - **Needles, lancets and other sharps:** a sealed, labeled sharps container (above), in the trash.
 - **Mercury thermometers:** East or Ezell Pike, free.
 - **Paint and household chemicals:** see [paint and chemicals]({{ url('/nashville/paint-chemicals/') }}).
@@ -155,8 +155,8 @@ Hiring a junk hauler to clear out a home? Ask before you book whether it takes m
 - Tennessee Department of Mental Health and Substance Abuse Services, *TDMHSAS and TDEC Encourage Safe Medication Disposal During National Prescription Drug Takeback Day* (Oct 21, 2026; Take Back Day on Oct 24, 2026; nearly 400 year-round drop boxes, at least one in every county): <https://www.tn.gov/behavioral-health/news/2026/10/21/tdmhsas-and-tdec-encourage-safe-medication-disposal-during-national-prescription-drug-takeback-day.html>
 - Tennessee Department of Environment and Conservation, *Unwanted Household Pharmaceuticals Takeback Program* (drop boxes in police stations, public universities and pharmacies; why flushing or trashing medicine pollutes): <https://www.tn.gov/environment/sustainability/programs/pharmaceuticals-takeback.html>
 - U.S. Food and Drug Administration, *Where and How to Dispose of Unused Medicines* (content current as of Apr 16, 2025; drop boxes first, pharmacy kiosks and mail-back envelopes, fentanyl patches, inhalers, Take Back Day): <https://www.fda.gov/consumers/consumer-updates/where-and-how-dispose-unused-medicines>
-- U.S. Food and Drug Administration, *Drug Disposal: Dispose "Non-Flush List" Medicine in Trash* (content current as of Oct 31, 2024; the trash steps and when to use them): <https://www.fda.gov/drugs/disposal-unused-medicines-what-you-should-know/drug-disposal-dispose-non-flush-list-medicine-trash>
-- U.S. Food and Drug Administration, *Accidental Exposures to Fentanyl Patches Continue to Be Deadly to Children* (content current as of Sept 4, 2024; used patches and children and pets, no household trash, lockbox, what to do after an exposure): <https://fda.gov/consumers/consumer-updates/accidental-exposures-fentanyl-patches-continue-be-deadly-children>
+- U.S. Food and Drug Administration, *Drug Disposal: Dispose "Non-Flush List" Medicine in Trash* (content current as of Oct 31, 2024; re-read Dec 29, 2026, from a Dec 23 copy; the trash steps and when to use them; the empty bottle can go in the trash or recycling): <https://www.fda.gov/drugs/disposal-unused-medicines-what-you-should-know/drug-disposal-dispose-non-flush-list-medicine-trash>
+- U.S. Food and Drug Administration, *Accidental Exposures to Fentanyl Patches Continue to Be Deadly to Children* (content current as of Sept 4, 2024; re-read Dec 29, 2026, from a Dec 23 copy; used patches and children and pets, no household trash, its disposal instructions begin by folding a used patch in half with the sticky sides together, keep fentanyl patches and other drugs secure and out of children's sight and reach, lockbox, what to do after an exposure): <https://fda.gov/consumers/consumer-updates/accidental-exposures-fentanyl-patches-continue-be-deadly-children>
 - U.S. Food and Drug Administration, *Safely Using Sharps (Needles and Syringes) at Home, at Work and on Travel* (content current as of Nov 19, 2021; what counts as sharps, household containers, pet owners): <https://www.fda.gov/medical-devices/consumer-products/safely-using-sharps-needles-and-syringes-home-work-and-travel>
 - U.S. Food and Drug Administration, *Sharps Disposal Containers* (content current as of Apr 28, 2021; household containers, label for hazardous waste, about three-quarters full): <https://www.fda.gov/medical-devices/safely-using-sharps-needles-and-syringes-home-work-and-travel/sharps-disposal-containers>
 - U.S. Food and Drug Administration, *DOs and DON'Ts of Proper Sharps Disposal* (content current as of Apr 28, 2021): <https://www.fda.gov/medical-devices/safely-using-sharps-needles-and-syringes-home-work-and-travel/dos-and-donts-proper-sharps-disposal>

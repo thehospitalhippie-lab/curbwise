@@ -126,6 +126,7 @@ Bi-County holds free collection days for household chemicals, lawn and garden pr
 
 - **When:** Montgomery County's February 27, 2026 notice announced one for Saturday, March 28, 2026, 8 a.m.–1 p.m., in the back parking lot of Veterans Plaza, 350 Pageant Lane, and the state's 2026 schedule listed another at Veterans Plaza on Saturday, September 26, 2026, 8 a.m.–1 p.m. No 2027 date is posted yet, so check Bi-County's page or call 931-648-5751.
 - **What they take:** the county's notice points to the state's list from the Tennessee Department of Environment and Conservation. It includes things like antifreeze, gasoline, pesticides, pool chemicals and fluorescent bulbs, and leaves out business waste, ammunition, fireworks and empty containers.
+- **Old medicine and needles:** the state lists 10 year-round medicine drop boxes in Montgomery County, and it says used needles can go in your garbage in a closed, sturdy plastic container. See [medicine and needles]({{ url('/clarksville/medicine-needles/') }}).
 
 ## 8. The Bi-County user fee, in plain words
 
