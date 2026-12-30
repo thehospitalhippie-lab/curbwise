@@ -8,7 +8,7 @@ item_label: Leaves, brush & yard waste
 summary: Curbside pickup 4 times a year, or free drop-off at Living Earth
 eyebrow: Nashville · Leaves & brush
 lede: Yard waste is banned from your trash cart. Metro picks up brush and paper-bagged leaves at the curb four times a year, and Davidson County residents can drop it off free in between.
-updated: 2026-11-06
+updated: 2026-12-30
 order: 7
 ---
 
@@ -42,6 +42,10 @@ Two yard-waste sites managed by Living Earth take brush, leaves and other yard w
 - **Cost:** {{ fee_text('yard_waste') }}.
 - **Hours:** they change through the year. Call Living Earth at 615-730-7238 before you go.
 
+## Christmas trees
+
+From **Dec 26, 2026 through Feb 14, 2027**, NDOT and Metro Parks take live Christmas trees from Davidson County residents at 14 sites, including both Living Earth sites. Take every decoration, the stand and the watering bowl off first. You can also set a tree out with your brush on your route's regular schedule; there are no special tree pickups. Artificial trees go to a Convenience Center. The full list and rules: [Christmas tree recycling]({{ url('/nashville/christmas-trees/') }}).
+
 ## Keep it: compost at home
 
 If you'd rather compost your leaves and grass clippings, Metro sells **backyard compost bins** at the East Convenience Center for **{{ fee('compost_bin')['fee'] }}**.
@@ -64,7 +68,7 @@ Questions about brush pickup: call 311 or 615-862-5000, or use [hubNashville](ht
 
 ## Sources
 
-- Nashville.gov (NDOT), *Brush and Leaf Collection in Davidson County* (updated Sept 22, 2026): <https://www.nashville.gov/departments/transportation/right-way-maintenance/brush-and-yard-waste-collection>
+- Nashville.gov (NDOT), *Brush and Leaf Collection in Davidson County* (updated Dec 23, 2026; read Dec 30, 2026; who gets brush pickup, four times a year on 12 routes, set-out rules and limits, the Waste Wizard, the free Living Earth drop-off, and the 2026–27 Christmas Tree Recycling Program): <https://www.nashville.gov/departments/transportation/right-way-maintenance/brush-and-yard-waste-collection>
 - Nashville.gov (NDOT), *NDOT announces regular brush collection program to resume May 20* (May 15, 2026; set-out rules): <https://www.nashville.gov/departments/transportation/news/ndot-announces-regular-brush-collection-program-resume-may-20>
 - Nashville.gov (Waste Services), *Collection Calendar and Waste Wizard* (brush schedule in the app): <https://www.nashville.gov/departments/waste-services/trash-and-recycling-services/recycling-app>
 - Nashville.gov, *Convenience Center fees, rules and requirements* (brush and leaves not accepted; compost bins): <https://www.nashville.gov/departments/waste-services/convenience-centers>

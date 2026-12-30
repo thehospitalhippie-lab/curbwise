@@ -6,7 +6,7 @@
   "order": 1,
   "authority": "Nashville Department of Waste Services",
   "phone": "615-862-5000",
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-30",
   "centers": [
     {
       "key": "anderson",
@@ -172,6 +172,13 @@
       "limits": "Davidson County residents; trailers are charged a fee; hours vary"
     },
     {
+      "key": "christmas_trees",
+      "material": "Live Christmas trees (NDOT and Metro Parks' Christmas Tree Recycling Program)",
+      "where": "14 drop-off sites: Cane Ridge Park, Una Recreation Center, Whitfield Park, Cedar Hill Park, Two Rivers Park, Joelton Community Center, Sevier Park, Richland Park, Elmington Park, Edwin Warner Park, Lakewood City Hall, Frederick Douglass Park, and Living Earth at 1511 Elm Hill Pike and 6401 Centennial Blvd",
+      "fee": "No fee listed",
+      "limits": "Dec 26, 2026–Feb 14, 2027, for Davidson County residents. Live trees only, with all ornaments, lights, wire, string, stands, watering bowls and other decorations removed. No artificial trees, and nothing else left at the sites"
+    },
+    {
       "key": "compost_bin",
       "material": "Backyard compost bin (Metro sells these)",
       "where": "East",
@@ -309,7 +316,7 @@
       "url": "https://www.nashville.gov/departments/waste-services/trash-and-recycling-services/trash-guidelines"
     },
     {
-      "title": "Nashville.gov (NDOT): Brush and Leaf Collection in Davidson County (updated Sept 22, 2026)",
+      "title": "Nashville.gov (NDOT): Brush and Leaf Collection in Davidson County (updated Dec 23, 2026; brush pickup, the free Living Earth drop-off, and the 2026–27 Christmas Tree Recycling Program's dates, 14 sites and rules)",
       "url": "https://www.nashville.gov/departments/transportation/right-way-maintenance/brush-and-yard-waste-collection"
     },
     {

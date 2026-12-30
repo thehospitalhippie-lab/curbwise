@@ -37,7 +37,7 @@ order: 4
 
 Metro's list: phones and smartphones; computers and computer parts (cables, keyboards, mice, hubs, external drives and other add-ons); monitors; printers, copiers, scanners and fax machines; **TVs**; tablets, e-readers, MP3 players, pagers and other handheld electronics; microwaves, coffee makers and other kitchen appliances; hair dryers, electric toothbrushes and other bathroom appliances; stereos, radios, and cassette and CD players; DVD and VCR players; music and video cassettes and discs; **string lights**; and **rechargeable batteries** (see Batteries below).
 
-- **String lights** are on Metro's list, so holiday string lights you're done with can go with your other electronics.
+- **String lights** are on Metro's list, so holiday string lights you're done with can go with your other electronics. Taking down a live tree, too? See [Christmas tree recycling]({{ url('/nashville/christmas-trees/') }}).
 - **Not on the list?** Metro's list doesn't name game consoles or smart watches. Look them up with the Waste Wizard in the Nashville Waste and Recycling app, call 615-924-2633, or call Waste Services at 615-862-5000.
 - **Big appliances** like fridges, stoves and washers don't go with electronics. Metro recycles them as scrap metal instead. See [appliances]({{ url('/nashville/appliances/') }}).
 
