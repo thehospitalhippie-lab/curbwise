@@ -74,6 +74,7 @@ td.fee { font-weight: 800; white-space: nowrap; }
 .answer { background: var(--navy); color: #fff; border-radius: var(--radius); padding: 14px 20px; margin: 10px 0 18px; }
 .answer strong { color: var(--orange); }
 .answer p { margin: .3em 0; }
+.answer a, .answer a:hover { color: #fff; }
 .haul { border: 2px solid var(--navy); border-radius: var(--radius); padding: 6px 20px 10px; background: #fff; margin: 22px 0; }
 .haul h3 { margin-top: .6em; }
 .affiliate-note { font-size: .85rem; color: var(--ink-soft); }

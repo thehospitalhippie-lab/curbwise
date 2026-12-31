@@ -7,12 +7,13 @@
   "source_name": "Bi-County and Montgomery County",
   "authority": "Bi-County Solid Waste Management office",
   "phone": "931-648-5751",
-  "last_checked": "2026-12-27",
+  "last_checked": "2026-12-31",
   "hub_lede": "Neither the City of Clarksville nor Montgomery County picks up household trash or recycling at the curb. Bi-County Solid Waste Management runs the landfill and the drop-off sites where Montgomery County residents take everyday household trash and recycling at no extra charge. Here's where they are, when they're open, what they take, what it costs, and what to bring.",
   "hub_card": "Bi-County's landfill and drop-off sites: hours, fees and rules",
   "centers_heading": "Bi-County's sites in Montgomery County",
   "hub_notes": [
     "There's no city or county trash truck: Montgomery County's sustainability FAQ says the city and county don't collect household trash or recycling at homes or businesses. You can hire a private trash company, or take it yourself to one of the Bi-County sites below.",
+    "Real Christmas tree? The City of Clarksville takes its residents' live, undecorated trees and wreaths at Heritage Park, 1241 Peachers Mill Road, from dawn to dusk through Wednesday, Jan. 6, 2027. If you live outside the city: local news reports that Montgomery County is taking live trees at Rotary Park through Jan. 19, but we couldn't find the county's own notice, so call its parks office at 931-648-5732 first. Bi-County's convenience centers don't take limbs or brush.",
     "Bi-County Solid Waste Management is the solid waste authority that Montgomery and Stewart counties formed in 1974. It serves both counties and Fort Campbell and gets no tax dollars for landfill operations. This page covers its Montgomery County sites.",
     "Since Jan. 1, 2023, Bi-County charges for heavy loads, mattresses, box springs, Freon appliances, wood waste over 500 lbs a day and demolition waste at its landfill (see the table). Mattresses, box springs and Freon appliances go only to the main landfill on Dover Road, and so do all trailers. For now, bring cash or a check: Bi-County's main page says credit card payments are temporarily unavailable at the landfill scales.",
     "Holidays: Bi-County's administrative offices close at noon on Wednesday, Dec. 23, while its sites keep regular hours. All its operations close on Christmas Eve (Thursday, Dec. 24) and Christmas Day (Friday, Dec. 25). On New Year's Eve (Thursday, Dec. 31) the landfills keep regular hours, and everything closes on New Year's Day (Friday, Jan. 1, 2027).",
@@ -136,17 +137,31 @@
     },
     {
       "key": "wood_waste",
-      "material": "Wood waste",
+      "material": "Branches, brush, leaves and other plant matter (wood waste)",
       "where": "Main landfill, 3212 Dover Rd, Woodlawn",
       "fee": "$46 a ton above the first 500 lbs a day",
-      "limits": "Since Jan. 1, 2023. The first 500 lbs a day is covered by the user fee"
+      "limits": "Since Jan. 1, 2023. The user fee covers the first 500 lbs a day. Bi-County's main page defines wood waste as branches, leaves and other plant matter. Its FAQ asks you to bring limbs and brush here when you can, to be ground into mulch. The convenience centers don't take limbs or brush; ask about bagged leaves"
     },
     {
       "key": "limbs",
-      "material": "Limbs and brush",
-      "where": "Transfer Station (small limbs) or the main landfill",
+      "material": "Small limbs",
+      "where": "Transfer Station, 1230 Highway Dr, Clarksville",
       "fee": "No separate fee listed",
-      "limits": "Not at the convenience centers. The Transfer Station takes limbs up to 4 feet long and 3 inches across (call first: see the note on its pit). Bi-County asks you to bring limbs and brush to the main landfill when you can, to be ground into mulch; ask whether its wood-waste charge applies to a big load"
+      "limits": "Up to 4 feet long and 3 inches across. Call first: see the note on the station's pit. Bigger limbs and brush go to the main landfill (see the row above). Not at the convenience centers"
+    },
+    {
+      "key": "christmas_tree",
+      "material": "Live Christmas trees and wreaths (City of Clarksville residents)",
+      "where": "Heritage Park, 1241 Peachers Mill Rd (signed, taped-off area of the parking lot)",
+      "fee": "No fee listed",
+      "limits": "Through Wednesday, Jan. 6, 2027, dawn to dusk. Don't count on Friday, Jan. 1, when the city's Parks & Recreation facilities are closed. Take off all decorations, any tree bag and any metal backing. No artificial trees. Questions: (931) 553-2444"
+    },
+    {
+      "key": "city_yard_waste",
+      "material": "Leaves, grass and limbs at the roadside (City of Clarksville residents)",
+      "where": "Roadside pickup inside the city limits, by request, during the city's spring and fall cleanups",
+      "fee": "Free of charge, per the fall 2026 notice",
+      "limits": "Not running now. The 2026 cleanups ran March 23–May 1 and Oct. 5–31, and no spring 2027 dates were posted as of Dec. 31, 2026. The spring notice didn't mention a cost. Leaves, grass and small limbs go in paper bags or cardboard boxes; bigger limbs must be cut to 8 feet or shorter and be less than 18 inches across. No stumps, and no limbs cut by a commercial tree service. Street Department: (931) 645-7464"
     },
     {
       "key": "demolition",
@@ -242,23 +257,23 @@
   ],
   "sources": [
     {
-      "title": "Bi-County Solid Waste Management: Welcome to Bi-County (no date shown; read Dec. 23, 2026, from a Dec. 22 copy, re-read Dec. 24 from a copy retrieved that day, Dec. 25 for its notices, payment and holiday lines, and Dec. 27; landfill charges effective Jan. 1, 2023, for loads over 500 lbs, mattresses, box springs, Freon appliances, wood waste and demolition waste; mattresses and box springs $10 each, cash and check only, accepted only at the main landfill, with the $10 applied toward a mattress shredder that costs nearly $1 million; all trailers to the main landfill; payment, with credit card payments temporarily unavailable at the landfill scales as of Dec. 27; tire records; the new Woodlawn Convenience Center; the Transfer Station pit and the Highway Drive Convenience Center closed Thursdays; holiday schedule, with the offices closing at noon on Dec. 23 while the sites keep regular hours; its Dec. 11, 2026 Transfer Station pit closure notice no longer shown, and no reopening notice as of Dec. 27; serves Montgomery County, Stewart County and Fort Campbell)",
+      "title": "Bi-County Solid Waste Management: Welcome to Bi-County (no date shown; read Dec. 23, 2026, from a Dec. 22 copy, re-read Dec. 24 from a copy retrieved that day, Dec. 25 for its notices, payment and holiday lines, and Dec. 27, and in full Dec. 31 from a Dec. 30 copy; landfill charges effective Jan. 1, 2023, for loads over 500 lbs, mattresses, box springs, Freon appliances, wood waste (branches, leaves and other plant matter) and demolition waste; mattresses and box springs $10 each, cash and check only, accepted only at the main landfill, with the $10 applied toward a mattress shredder that costs nearly $1 million; all trailers to the main landfill; payment, with credit card payments temporarily unavailable at the landfill scales as of Dec. 31; tire records; the new Woodlawn Convenience Center; the Transfer Station pit and the Highway Drive Convenience Center closed Thursdays; holiday schedule, with the offices closing at noon on Dec. 23 while the sites keep regular hours; its Dec. 11, 2026 Transfer Station pit closure notice no longer shown, and no reopening notice as of Dec. 31; serves Montgomery County, Stewart County and Fort Campbell)",
       "url": "https://montgomerytn.gov/bi-county"
     },
     {
-      "title": "Bi-County: Convenience/Recycling Center Locations and Hours (no date shown; re-read Dec. 27, 2026; every site's address, days and hours; no Sunday hours for the main landfill; holiday closures on the main page or at (931) 648-5751)",
+      "title": "Bi-County: Convenience/Recycling Center Locations and Hours (no date shown; re-read Dec. 31, 2026; every site's address, days and hours; no Sunday hours for the main landfill; holiday closures on the main page or at (931) 648-5751)",
       "url": "https://montgomerytn.gov/bi-county/locations"
     },
     {
-      "title": "Bi-County: User Fee Frequently Asked Questions (no date shown; re-read Dec. 27, 2026; $15 a quarter or $60 a year, per household; residents drop off household trash and recyclables at the centers and main landfill at no additional cost; not a trash service; payment online by card, by check or money order by mail, or at a Legends Bank in Clarksville or Dover; late fines)",
+      "title": "Bi-County: User Fee Frequently Asked Questions (no date shown; re-read Dec. 31, 2026; $15 a quarter or $60 a year, per household; residents drop off household trash and recyclables at the centers and main landfill at no additional cost; not a trash service; payment online by card, by check or money order by mail, or at a Legends Bank in Clarksville or Dover; late fines)",
       "url": "https://montgomerytn.gov/bi-county/user-fee-faq"
     },
     {
-      "title": "Bi-County: Accepted Items FAQs (no date shown; re-read Dec. 27, 2026; refrigerators and cooling devices to the landfill, $10 each; tree limbs; car batteries in the battery container or area; used motor oil at any convenience center)",
+      "title": "Bi-County: Accepted Items FAQs (no date shown; re-read Dec. 31, 2026; refrigerators and cooling devices to the landfill, $10 each; tree limbs; car batteries in the battery container or area; used motor oil at any convenience center)",
       "url": "https://montgomerytn.gov/bi-county/faq"
     },
     {
-      "title": "Bi-County: Operations and Services (no date shown; re-read Dec. 27, 2026; wastes accepted, including tires off the rims; alkaline batteries can go in the garbage and rechargeable batteries are collected at the landfill; latex paint and electronics at the Dover Road site when the scales are open)",
+      "title": "Bi-County: Operations and Services (no date shown; re-read Dec. 31, 2026; wastes accepted, including tires off the rims; alkaline batteries can go in the garbage and rechargeable batteries are collected at the landfill; latex paint and electronics at the Dover Road site when the scales are open)",
       "url": "https://montgomerytn.gov/bi-county/services"
     },
     {
@@ -278,7 +293,7 @@
       "url": "https://montgomerytn.gov/storage/departments/stormwater//Household%20Hazardous%20Waste%20and%20Used%20Oil%20Managment.pdf"
     },
     {
-      "title": "Bi-County Solid Waste Management brochure (undated; re-read Dec. 24 and Dec. 25, 2026 (no lines on batteries, bulbs or propane); $5 a month flat fee; new residents' first bill; the Transfer Station and convenience centers limit how much they take)",
+      "title": "Bi-County Solid Waste Management brochure (undated; re-read Dec. 24, Dec. 25 and Dec. 31, 2026 (no lines on batteries, bulbs, propane, limbs or yard waste); $5 a month flat fee; new residents' first bill; the Transfer Station and convenience centers limit how much they take)",
       "url": "https://montgomerytn.gov/storage/departments/comm/bi-county.pdf"
     },
     {
@@ -324,6 +339,30 @@
     {
       "title": "Montgomery County Building and Codes Department: Safe Medication Disposal (undated sheet; read Dec. 29, 2026; flushing no longer considered good practice; Bi-County's hazardous material collection day takes unneeded medicine)",
       "url": "https://montgomerytn.gov/storage/departments/stormwater/Safe_Drug_Disposal.pdf"
+    },
+    {
+      "title": "City of Clarksville: City to offer Christmas tree recycling (news flash posted Dec. 29, 2026; read Dec. 31, 2026; Clarksville residents' live, fresh-cut trees and wreaths at Heritage Park, in a signed, taped-off area of the parking lot, dawn until dusk, through Jan. 6, 2027; undecorated, unbagged, metal backings removed, no artificial trees; no fee listed; (931) 553-2444)",
+      "url": "https://www.clarksvilletn.gov/m/newsflash/Home/Detail/4407"
+    },
+    {
+      "title": "City of Clarksville: Heritage Park Complex (no date shown; read Dec. 31, 2026, from a Dec. 24 copy; 1241 Peachers Mill Road; open dawn to dusk)",
+      "url": "https://www.clarksvilletn.gov/Facilities/Facility/Details/Heritage-Park-Complex-24"
+    },
+    {
+      "title": "City of Clarksville: City of Clarksville to offer roadside debris cleanup (news flash posted Oct. 1, 2026; read Dec. 31, 2026, from a Dec. 6 copy; the Street Department's annual fall cleanup, Oct. 5–31, 2026, free of charge to residents within the city limits, by request; bag, limb and placement rules; no stumps, limbs from topped trees or limbs trimmed by a commercial tree service)",
+      "url": "https://www.clarksvilletn.gov/m/newsflash/Home/Detail/4260"
+    },
+    {
+      "title": "City of Clarksville: Clarksville Spring Clean-Up soon to start (news flash posted March 19, 2026; read Dec. 31, 2026, on the city's police department web address; March 23–May 1, 2026, by request, with the same bag, limb and placement rules)",
+      "url": "https://www.clarksvillepd.org/m/newsflash/home/detail/3872"
+    },
+    {
+      "title": "Montgomery County Parks and Recreation: Rotary Park (no date shown; read Dec. 31, 2026, from a Dec. 25 copy; 2308 Rotary Park Drive; (931) 648-5732; no Christmas tree notice)",
+      "url": "https://montgomerytn.gov/parks/parks-and-facilities/rotary"
+    },
+    {
+      "title": "ClarksvilleNow: What to do with Christmas tree, once decorations are stowed away (local news, not an official page; Dec. 26, 2026, updated Dec. 29; read Dec. 31, 2026; the only source for this season's Rotary Park drop-off, which it credits to the county: live, undecorated trees through Jan. 19)",
+      "url": "https://clarksvillenow.com/local/what-to-do-with-christmas-tree-once-decorations-are-stowed-away/"
     }
   ],
   "haul_away": [
