@@ -14,7 +14,7 @@
   "hub_notes": [
     "Every county Convenience Center takes household trash and recycling, plus up to 3 bulk items a day. Leanna, Smyrna and Rockvale are the centers that take mattresses for recycling, and the county's disposal page says they take electronics too.",
     "County pages call the centers Convenience Centers, Recycling Centers or both at once (“Recycling and Convenience Centers”). They're the same places.",
-    "Heads up: the county's recycling page says the centers don't take paint, TVs, computers or fluorescent bulbs, while its disposal page lists Leanna, Smyrna and Rockvale for electronics and Leanna for oil-based paint and fluorescent tubes. Call 615-898-7739 to confirm before a trip for those.",
+    "Heads up: the county's recycling page says the centers don't take paint, TVs, computers or fluorescent bulbs, while its disposal page lists Leanna, Smyrna and Rockvale for electronics and Leanna for oil-based paint and fluorescent tubes. Call 615-898-7739 to confirm before a trip for those. The city's recycling page says the county takes oil-based paint by appointment only.",
     "The county landfill on Landfill Road (not the Middle Point Landfill) takes only brush and tires. Construction debris and commercial waste go to the Transfer Station there.",
     "Leaves, brush and other yard waste don't go to the Convenience Centers. Brush can go to the county landfill, which takes brush and tires only, and the City of Murfreesboro's mulch facility on Florence Road takes brush, limbs and leaves. Murfreesboro, Smyrna and La Vergne each pick up yard waste at the curb in their own way.",
     "The county's Haley Road Electronic Waste & Recycle Center is closed for remodeling, and the county says it will announce when Haley Road takes all recycling again.",
@@ -135,7 +135,14 @@
       "material": "Oil-based paint",
       "where": "Leanna",
       "fee": "No fee listed",
-      "limits": "Call to confirm first (see the heads-up above). Latex paint doesn't go here: let it dry out, then put it in your household trash"
+      "limits": "By appointment only, says the City of Murfreesboro's recycling page: call 615-898-7739 to schedule a drop-off. The county's recycling page says its centers don't take paint, so don't go without calling (see the heads-up above). Rutherford County residents, household paint only"
+    },
+    {
+      "key": "latex_paint",
+      "material": "Latex paint",
+      "where": "Your household trash, once it's completely dry",
+      "fee": "No separate fee",
+      "limits": "Tennessee doesn't allow wet latex paint in landfills, so let it dry out first. For more than an inch, stir in kitty litter or another drying material. Bag the can with the lid off. Don't bring wet latex paint to a county center or a collection day"
     },
     {
       "key": "fluorescent",
@@ -152,11 +159,18 @@
       "limits": "Rutherford County residents"
     },
     {
+      "key": "motor_oil",
+      "material": "Used motor oil and oil filters",
+      "where": "Auto parts stores that recycle them, such as O'Reilly Auto Parts in Murfreesboro, Smyrna and La Vergne (the county's centers don't take flammable fuels or oils)",
+      "fee": "Free",
+      "limits": "O'Reilly's own pages say its recycling is free; call your store first. The state says used oil collection sites take up to 5 gallons a day. Don't mix oil with antifreeze, gasoline, paint or solvents"
+    },
+    {
       "key": "hhw_day",
-      "material": "Household hazardous waste, such as lithium and button batteries, fluorescent bulbs, mercury thermometers, cleaners and pesticides (the state's mobile collection)",
+      "material": "Household hazardous waste, such as pesticides, cleaners, paint thinner, pool chemicals, gasoline, fluorescent bulbs, mercury thermometers, and button and single-use lithium batteries (the state's mobile collection)",
       "where": "City of Murfreesboro Solid Waste Mulch Facility (Solid Waste Department), 4765 Florence Rd, on collection days only",
       "fee": "Free",
-      "limits": "8 a.m.–noon on collection days. The state's 2026 schedule listed two, Saturday, April 11 and Saturday, Oct. 10; the city calls it an annual collection and will post the 2027 dates when they're available. Any Tennessee household. Very small businesses and groups, such as schools, farms and churches, only by paid appointment, TDEC says. No alkaline batteries, paint or electronics. The city says to store fluorescent bulbs and household chemicals for the collection"
+      "limits": "8 a.m.–noon on collection days. The state's 2026 schedule listed two, Saturday, April 11 and Saturday, Oct. 10; the city calls it an annual collection and will post the 2027 dates when they're available. Any Tennessee household. Very small businesses and groups, such as schools, farms and churches, only by paid appointment, TDEC says. No alkaline batteries, paint or electronics. Ask TDEC at 888-891-8332 before you bring antifreeze or rechargeable batteries: its pages mostly send those to local recycling. The city says to store fluorescent bulbs and household chemicals for the collection"
     },
     {
       "key": "medicine",
@@ -229,6 +243,7 @@
     "Batteries on their own (tool, lithium-ion and household batteries), and damaged or swollen batteries",
     "Propane and gas tanks",
     "Flammable fuels and oils",
+    "Wet latex paint (dry it out first, then put it in your household trash)",
     "Light ballasts",
     "Bulk items on Sundays",
     "Box trucks"
@@ -261,6 +276,10 @@
     {
       "title": "Rutherford County Solid Waste: News & Notices (holiday closures and center notices)",
       "url": "https://rutherfordcountytn.gov/solid-waste-news"
+    },
+    {
+      "title": "Rutherford County Environmental Education: Disposing of Paint the Right Way (no date shown; part of the page is old; read Jan. 1, 2027; drying and bagging latex paint for the trash; oil-based paint saved for county collections)",
+      "url": "https://rutherfordcountytn.gov/enviroment-edu"
     },
     {
       "title": "City of La Vergne: Staff Directory, Rutherford County Recycling Center (300 Sand Hill Road, La Vergne)",
@@ -343,6 +362,10 @@
       "url": "https://www.murfreesborotn.gov/1546/Recycling"
     },
     {
+      "title": "City of Murfreesboro: Household Hazardous Waste Items List (PDF, no date shown; read Jan. 1, 2027; what the state's mobile collection accepts, including pesticides, paint thinner, pool chemicals and gasoline, and what it doesn't)",
+      "url": "https://www.murfreesborotn.gov/DocumentCenter/View/25191/Household-Hazardous-Waste-Items-List-PDF"
+    },
+    {
       "title": "City of Murfreesboro: City Council approves FY27 Budget with no Property Tax Hike (news flash, June 5, 2026; residential solid waste fee up $2.00, from $13.50 to $15.50 per month)",
       "url": "https://www.murfreesborotn.gov/m/newsflash/home/detail/5522"
     },
@@ -355,12 +378,24 @@
       "url": "https://www.tn.gov/content/dam/tn/environment/solid-waste/documents/materials-management/remediated/mm-hhw-collections/2026-hhw-events.pdf"
     },
     {
-      "title": "Tennessee Department of Environment and Conservation: Household Hazardous Waste Program (updated Dec. 15, 2026; any Tennessee resident may use the mobile collections, households only, with very small businesses allowed by paid appointment; alkaline batteries, paint and electronics no longer accepted at them; propane cylinders can be recycled locally through your solid waste department)",
+      "title": "Tennessee Department of Environment and Conservation: Household Hazardous Waste Program (updated Dec. 15, 2026; any Tennessee resident may use the mobile collections, households only, with very small businesses allowed by paid appointment; alkaline batteries, paint and electronics no longer accepted at them; propane cylinders can be recycled locally through your solid waste department; re-read Jan. 1, 2027: a county that hosts a collection provides year-round recycling of rechargeable batteries, and the state's contractor takes batteries other than alkaline, rechargeable and lead-acid ones)",
       "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/hhw-program.html"
     },
     {
       "title": "Tennessee Department of Environment and Conservation: Tennessee's Permanent Household Prescription Drug Take-Back Locations (PDF; list updated July 15, 2026; read Dec. 28, 2026, from a Dec. 13 copy; the Rutherford County Sheriff's Office, La Vergne, Smyrna and Murfreesboro police departments and a Walgreens on West Northfield Boulevard, with hours)",
       "url": "https://www.tn.gov/content/dam/tn/environment/stewardship/programs/unwanted-household-pharmaceuticals-takeback-program/osp_pharm-take-back_locations-list.pdf"
+    },
+    {
+      "title": "Tennessee Department of Environment and Conservation: Household Paint (updated Sept. 25, 2025; no wet latex paint in landfills; oil-based paint can't go in the trash)",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/bopae/paint.html"
+    },
+    {
+      "title": "Tennessee Department of Environment and Conservation: Household Used Oil Program (updated Sept. 25, 2025; used oil collection sites take up to 5 gallons a day; don't mix used oil with other liquids)",
+      "url": "https://www.tn.gov/environment/program-areas/solid-waste/materials-management/bopae/used-oil-program.html"
+    },
+    {
+      "title": "O'Reilly Auto Parts: Free Oil, Fluid & Battery Recycling (the store's own program; read Jan. 1, 2027; its store pages for 2503 Old Fort Parkway in Murfreesboro, 13990 Old Nashville Hwy in Smyrna and 5090 Murfreesboro Road in La Vergne list it)",
+      "url": "https://oreillyauto.com/store-services/free-fluid-and-battery-recycling"
     }
   ],
   "haul_away": [

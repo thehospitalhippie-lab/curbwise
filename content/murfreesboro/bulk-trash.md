@@ -49,7 +49,7 @@ If your water comes from **Consolidated Utility District (CUD)**, the charge may
 - **Out by 6 a.m.** Have the cart at the curb by 6 a.m. on your collection day.
 - **Back the same day.** The city asks you to take your cart away from the curb the same day.
 - **Keep everything inside.** Crews empty only what's in the cart.
-- **Latex paint?** Rutherford County's disposal page says you can let latex paint dry out, then put it in your household trash.
+- **Latex paint?** Rutherford County's disposal page says you can let latex paint dry out, then put it in your household trash. The drying steps are in our [paint, chemicals and motor oil guide]({{ url('/murfreesboro/paint-chemicals/') }}).
 - **Questions about your pickup day or cart?** Call Murfreesboro Solid Waste at 615-893-3681, Monday–Friday, 6 a.m.–2:30 p.m. The county sends questions about city garbage and trash carts to the same number.
 
 ## Too much for your cart? Three fixes
@@ -134,12 +134,12 @@ For **Veterans Day** (Thursday, November 11) and **Thanksgiving** (Thursday, Nov
 - **Tires:** off the rim, **{{ fee('tires')['fee'] }}** at the county landfill on weekdays. See [tires]({{ url('/murfreesboro/tires/') }}).
 - **Brush, limbs and leaves:** the city's curbside pickup, or its mulch facility at 4765 Florence Road. See [yard waste]({{ url('/murfreesboro/yard-waste/') }}).
 - **Electronics:** the county's disposal page says Leanna, Smyrna and Rockvale take select electronics at no cost for county residents. Its recycling page still says the centers don't take TVs or computers, so call 615-898-7739 first. See [TVs and electronics]({{ url('/murfreesboro/electronics-tvs/') }}).
-- **Oil-based paint and fluorescent tubes:** Leanna, according to the county's disposal page and the city's Solid Waste page. The city's recycling page says the county takes oil-based paint by appointment only, so call 615-898-7739 to set a drop-off time, and ask about tubes too.
+- **Oil-based paint and fluorescent tubes:** Leanna, according to the county's disposal page and the city's Solid Waste page. The city's recycling page says the county takes oil-based paint by appointment only, so call 615-898-7739 to set a drop-off time, and ask about tubes too. See our [paint, chemicals and motor oil guide]({{ url('/murfreesboro/paint-chemicals/') }}).
 - **Used cooking oil:** the Smyrna, Walter Hill and Marshall Knob centers.
-- **Household hazardous waste:** the city says Rutherford County's mobile collection days are held at the city's mulch facility, 4765 Florence Road, from 8 a.m. to noon, and that it will post the 2027 dates when they're set. Alkaline batteries, paint and electronics are no longer taken at those events. Batteries, light bulbs and propane tanks are covered in our [batteries, bulbs and propane guide]({{ url('/murfreesboro/batteries-bulbs-propane/') }}).
+- **Household hazardous waste:** the city says Rutherford County's mobile collection days are held at the city's mulch facility, 4765 Florence Road, from 8 a.m. to noon, and that it will post the 2027 dates when they're set. Alkaline batteries, paint and electronics are no longer taken at those events. What they do take, like pesticides, cleaners and old gasoline, is in our [paint, chemicals and motor oil guide]({{ url('/murfreesboro/paint-chemicals/') }}). Batteries, light bulbs and propane tanks are covered in our [batteries, bulbs and propane guide]({{ url('/murfreesboro/batteries-bulbs-propane/') }}).
 - **Old medicine and needles:** the state lists five year-round medicine drop boxes in Rutherford County, and it says used needles can go in your garbage in a closed, sturdy plastic container. See [medicine and needles]({{ url('/murfreesboro/medicine-needles/') }}).
 - **Construction debris:** not at the Convenience Centers. It goes to the county's Transfer Station on Landfill Road, which charges by weight. Our [Murfreesboro and Rutherford County page]({{ hub_url() }}) has the rates, and everyone inside the Transfer Station must wear a hard hat and high-visibility clothing (bring your own).
-- **Propane and gas tanks, flammable fuels and oils:** the county's centers don't take them. Call 615-898-7739 to ask where they go.
+- **Propane and gas tanks, flammable fuels and oils:** the county's centers don't take them. Used motor oil can go to an auto parts store that recycles it, and the state's collection days take old gasoline (see our [paint, chemicals and motor oil guide]({{ url('/murfreesboro/paint-chemicals/') }})). For a propane tank, call 615-898-7739 to ask where it goes.
 
 ## Live outside Murfreesboro city limits?
 

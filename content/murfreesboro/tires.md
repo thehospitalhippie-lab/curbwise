@@ -70,7 +70,7 @@ TDEC's waste tire page lists the uses Tennessee law allows for old tires: fuel f
 - **The landfill takes only brush and tires.** Its page says no other waste is accepted there.
 - **The Transfer Station won't take** batteries, drums, hazardous waste, or sludge and other liquids.
 - **The county's Convenience Centers don't take** flammable fuels or oils, or propane and gas tanks.
-- **So call first:** ask Rutherford County Solid Waste (615-898-7739) where car batteries, motor oil and other fluids can go.
+- **Where they can go:** used motor oil and oil filters can go to an auto parts store that recycles them, and the state's free collection days take brake fluid and old gasoline. Antifreeze goes to a used oil site that takes it. See our [paint, chemicals and motor oil guide]({{ url('/murfreesboro/paint-chemicals/') }}). Car batteries are in our [batteries, bulbs and propane guide]({{ url('/murfreesboro/batteries-bulbs-propane/') }}).
 
 More places and rules are on our [Murfreesboro and Rutherford County page]({{ hub_url() }}). In Davidson County? See our [Nashville tires guide]({{ url('/nashville/tires/') }}).
 

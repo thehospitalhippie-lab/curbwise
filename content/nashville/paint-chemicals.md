@@ -70,7 +70,7 @@ These are Metro's tips for getting it there safely:
 - **Water-based stains:** not accepted. Metro's trash guidelines say to dry them out like latex paint, by leaving the lid off or adding cat litter, before the can goes in your trash.
 - **Propane tanks:** not accepted. See [batteries, bulbs and propane]({{ url('/nashville/batteries-bulbs-propane/') }}) for what to do instead.
 - **Ammunition and explosives:** not accepted, and Metro's pages don't say where they go. Fireworks and flares aren't accepted at any Convenience Center, either.
-- **More than the monthly limit, or waste from outside Davidson County:** not accepted.
+- **More than the monthly limit, or waste from outside Davidson County:** not accepted. In Rutherford County? See our [Murfreesboro paint, chemicals and motor oil guide]({{ url('/murfreesboro/paint-chemicals/') }}).
 
 Questions about household hazardous waste, including the items above: call Metro at 615-862-5000.
 

@@ -135,7 +135,7 @@ Rutherford County's household hazardous waste collection is the state's free mob
 - **What it took in October 2025** (the latest list we could find): medications, mercury thermometers and thermostats, and used needles in sturdy containers, the state's notice said.
 - **When:** 8 a.m.–noon on collection days. The state's 2026 schedule listed two here, Saturday, April 11 and Saturday, Oct. 10. The 2027 dates aren't posted yet: TDEC's program page (updated Dec. 15, 2026) still links only its 2026 schedule.
 
-For what else the collections take, what they turn away and how to pack for one, see our [batteries, bulbs and propane guide]({{ url('/murfreesboro/batteries-bulbs-propane/') }}).
+For what else the collections take, what they turn away and how to pack for one, see our [paint, chemicals and motor oil guide]({{ url('/murfreesboro/paint-chemicals/') }}).
 
 ## Clearing out a loved one's home?
 
