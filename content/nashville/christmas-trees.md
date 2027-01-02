@@ -76,7 +76,7 @@ More on brush pickup and the free Living Earth drop-off: [leaves, brush and yard
 The 14 tree sites don't take artificial trees. NDOT says to take them to one of Metro's four Convenience Centers instead.
 
 - **Where:** {{ centers() }}
-- **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays, including New Year's Day, Friday, Jan 1, 2027.
+- **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays (the dates are in our [curbside pickup guide]({{ url('/nashville/bulk-trash/#holiday-weeks') }})).
 - **The free visit (3 bags of trash, 30 gallons max each, plus 1 bulk item):** {{ fee_text('free_load') }}. Metro's pages don't say how an artificial tree is counted, so ask the attendant. Anything Metro doesn't list by type is charged by volume, starting at **{{ fee('volume_small')['fee'] }}** for under a cubic yard.
 - **Bring:** a Tennessee driver's license that shows you live in Davidson County. You unload it yourself.
 - **Still in good shape?** Goodwill of Middle Tennessee's donation list includes housewares and décor but doesn't name artificial trees, so ask your Goodwill store before you bring one.
@@ -102,7 +102,7 @@ Questions about the tree sites or brush pickup: call NDOT at 615-862-5000 (Monda
 - Nashville.gov (Waste Services), *Collection Calendar and Waste Wizard* (updated Oct 9, 2026; NDOT posts the brush schedule to the Nashville Waste and Recycling app): <https://www.nashville.gov/departments/waste-services/trash-and-recycling-services/recycling-app>
 - Nashville.gov (Waste Services), *Recycling Drop-off Site and Convenience Center Hours and Locations* (updated Oct 21, 2026; addresses; Tuesday–Saturday, 8:30 a.m.–4:30 p.m.; closed on Metro holidays): <https://www.nashville.gov/departments/waste-services/convenience-centers/hours-and-locations>
 - Nashville.gov (Waste Services), *Recycling and Waste Items Convenience Center Services* (updated Nov 10, 2026; Tennessee driver's license showing Davidson County; unload your own; the free load of 3 bags of trash and 1 bulk item; items not listed by type charged by volume; brush and leaves not accepted; yard waste banned from trash by Metro Code): <https://www.nashville.gov/departments/waste-services/convenience-centers>
-- Nashville.gov, *Metro Holidays* (updated Oct 9, 2025; New Year's Day, Jan 1): <https://www.nashville.gov/departments/government/holidays>
+- Nashville.gov, *Metro Holidays* (updated Oct 9, 2025; the holidays when Convenience Centers close): <https://www.nashville.gov/departments/government/holidays>
 - Nashville.gov (Waste Services), *Electronic Waste Recycling* (updated Sept 18, 2025; electronic waste not allowed in waste containers, Metro Code 10.20.095; string lights on the list; no fee at East, Ezell Pike and Omohundro): <https://www.nashville.gov/departments/waste-services/convenience-centers/electronic-waste-recycling>
 - Davidson County Sheriff's Office, *Bulk Item Removal* (crews don't take brush or tree limbs, which are picked up quarterly): <https://sheriff.nashville.gov/bulk-item-removal/>
 - Nashville Fire Department, *Christmas Tree Fire Demonstration* (Dec 2, 2026; a dry tree can be fully involved in fire within seconds; dispose of it promptly when the needles begin to dry out and fall): <https://www.nashville.gov/departments/fire/news/christmas-tree-fire-demonstration>

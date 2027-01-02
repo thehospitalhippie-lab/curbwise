@@ -1,21 +1,19 @@
 ---
 title: How to get rid of a TV, computer or other electronics in Clarksville
-description: Old TVs, computers, laptops and phones from Clarksville and Montgomery County go to Bi-County's main landfill on Dover Road, when its scales are open. What it costs, this week's open days, clearing your data, batteries, and where a working TV or laptop can go.
+description: Old TVs, computers, laptops and phones from Clarksville and Montgomery County go to Bi-County's main landfill on Dover Road, when its scales are open. What it costs, when it's open, clearing your data, batteries, and where a working TV or laptop can go.
 path: /clarksville/electronics-tvs/
 kind: guide
 city: clarksville
 item_label: TVs & electronics
 summary: Dover Road landfill only, when the scales are open, no Bi-County fee listed; working flat screens and laptops to Goodwill
 eyebrow: Clarksville · Electronics
-lede: Bi-County's convenience centers don't take electronics, so old TVs, computers and phones from Clarksville and the rest of Montgomery County go to its main landfill on Dover Road. Here's when it takes them, what it costs, which days it's open around the holidays, how to clear your data first, and where a TV or laptop that still works can go.
+lede: Bi-County's convenience centers don't take electronics, so old TVs, computers and phones from Clarksville and the rest of Montgomery County go to its main landfill on Dover Road. Here's when it takes them, what it costs, how to clear your data first, and where a TV or laptop that still works can go.
 updated: 2026-12-24
 order: 3
 ---
 
 <div class="answer" markdown="1">
 **Quick answer:** Take old TVs, computers, laptops and phones to Bi-County's **main landfill, 3212 Dover Road, Woodlawn**. Bi-County's recycling list takes electronic waste there only, not at its convenience centers, and it takes electronics for recycling when the landfill's scales are open. The landfill is open Monday–Friday, 5:30 a.m.–4 p.m., and Saturday, 7 a.m.–4 p.m. Bi-County's pages list **no charge** for electronics, so ask at the landfill if you're not sure. If something does cost money, bring cash or a check: Bi-County says credit card payments are **temporarily unavailable** at the landfill scales.
-
-**This week:** every Bi-County site is closed Thursday, Dec. 24 and Friday, Dec. 25. Going by the landfill's regular hours, you can bring electronics on Saturday, Dec. 26, and Monday through Wednesday, Dec. 28–30. Bi-County says the landfills keep regular hours on New Year's Eve, Thursday, Dec. 31. Everything is closed on New Year's Day, Friday, Jan. 1.
 
 **Still works?** Goodwill takes working flat-screen TVs and laptops at its three Clarksville stores, but not tube TVs or desktop computers.
 </div>
@@ -24,7 +22,7 @@ order: 3
 
 - **Where:** {{ centers('landfill') }}
 - **Only there.** Bi-County's recycling list takes electronic waste only at 3212 Dover Road, the main landfill's address, so take it to the landfill, not a convenience center. Bi-County's own pages put the Woodlawn Convenience Center at a different address, 3210 Dover Road.
-- **When:** Bi-County's services page says it takes electronic waste for recycling when the scales are open. The landfill is open Monday–Friday, 5:30 a.m.–4 p.m., and Saturday, 7 a.m.–4 p.m., and Bi-County lists no Sunday hours. It doesn't list scale hours apart from the landfill's hours, so if you'll get there close to closing time, call 931-648-5751 first.
+- **When:** Bi-County's services page says it takes electronic waste for recycling when the scales are open. The landfill is open Monday–Friday, 5:30 a.m.–4 p.m., and Saturday, 7 a.m.–4 p.m., and Bi-County lists no Sunday hours. It doesn't list scale hours apart from the landfill's hours, so if you'll get there close to closing time, call 931-648-5751 first. It posts holiday closures on its [main page](https://montgomerytn.gov/bi-county).
 - **Who:** Bi-County's landfill page, an older one, says the main landfill is open to residents for large items, latex paint and electronics. Its pages don't say whether businesses can drop off electronics, so a business should call 931-648-5751 first.
 - **What it costs:** Bi-County's pages list no charge for electronics. Montgomery County's recycling page lists Bi-County and two other places for electronics and calls them “free for most items,” without saying which place or which items. Ask when you get to the landfill, or call 931-648-5751 before you go.
 - **Paying:** if anything does have a charge, bring cash or a check. Bi-County's main page says credit card payments are temporarily unavailable at the landfill scales and asks you to bring another way to pay. Its page otherwise lists cash, check, Mastercard and Visa.
@@ -79,15 +77,6 @@ Alkaline, rechargeable, lithium, button and car batteries, plus old light bulbs 
 
 Montgomery County's FAQ says the city and county don't pick up trash or recycling at homes, so there's no city pickup for an old TV. Goodwill's free pickup (above) takes working electronics, and paid haul-away is below.
 
-## Christmas and New Year's at the landfill
-
-- **Thursday, Dec. 24** and **Friday, Dec. 25:** all Bi-County operations are closed.
-- **Saturday, Dec. 26:** going by its regular hours, the main landfill is open 7 a.m.–4 p.m.
-- **Monday–Wednesday, Dec. 28–30:** going by its regular hours, 5:30 a.m.–4 p.m.
-- **Thursday, Dec. 31:** Bi-County says the landfills keep their regular hours.
-- **Friday, Jan. 1, 2027:** all operations are closed.
-- **Saturday, Jan. 2:** going by its regular hours, 7 a.m.–4 p.m.
-
 More places, hours and fees are on our [Clarksville and Montgomery County page]({{ hub_url() }}), and our [recycling guide]({{ url('/clarksville/recycling/') }}) covers boxes, cans and bottles.
 
 {{ haul_away() }}
@@ -98,7 +87,7 @@ More places, hours and fees are on our [Clarksville and Montgomery County page](
 
 - Bi-County Solid Waste Management, *Recyclable Items* (no date shown; re-read Dec. 24, 2026; “Electronic waste,” cooking oil, latex paint, antifreeze and Freon-containing appliances listed under Miscellaneous Items, accepted at 3212 Dover Road only; no charge or limits listed for electronics): <https://montgomerytn.gov/bi-county/recycle>
 - Bi-County Solid Waste Management, *Operations and Services* (no date shown; re-read Dec. 24, 2026; electronic waste accepted at the Dover Road site when the scales are open, for recycling; alkaline batteries can go in the garbage, and rechargeable batteries are collected at the landfill): <https://montgomerytn.gov/bi-county/services>
-- Bi-County Solid Waste Management, *Welcome to Bi-County* (no date shown; read Dec. 24, 2026, from a copy retrieved that day; credit card payments temporarily unavailable at the landfill scales, so bring an alternate form of payment; cash, check, Mastercard and Visa listed; mattresses, box springs and Freon appliances $10 each at the main landfill only, cash and check only; holiday schedule: all operations closed Christmas Eve, Thursday, Dec. 24, Christmas Day, Friday, Dec. 25, and New Year's Day, Friday, Jan. 1, with the landfills on regular hours on New Year's Eve, Thursday, Dec. 31): <https://montgomerytn.gov/bi-county>
+- Bi-County Solid Waste Management, *Welcome to Bi-County* (no date shown; read Dec. 24, 2026, from a copy retrieved that day, and re-read Jan. 2, 2027, from a Jan. 1 copy; credit card payments temporarily unavailable at the landfill scales, so bring an alternate form of payment; cash, check, Mastercard and Visa listed; mattresses, box springs and Freon appliances $10 each at the main landfill only, cash and check only; holiday closures posted on the page): <https://montgomerytn.gov/bi-county>
 - Bi-County Solid Waste Management, *Convenience/Recycling Center Locations and Hours* (no date shown; read Dec. 24, 2026, from a Dec. 23 copy; main landfill, 3212 Dover Road, Woodlawn: Monday–Friday, 5:30 a.m.–4 p.m., and Saturday, 7 a.m.–4 p.m., no Sunday hours listed; Woodlawn Convenience Center listed separately at 3210 Dover Road; holiday closures on the main Bi-County page or at (931) 648-5751): <https://montgomerytn.gov/bi-county/locations>
 - Bi-County Solid Waste Management, *Facts About the Landfill* (undated older page; read Dec. 24, 2026, from a Dec. 23 copy; the main landfill is open to residents for large items and loads that trash services can't handle, latex paint and electronics): <https://montgomerytn.gov/bi-county/facts-about-landfill>
 - Montgomery County Green Certification Program, *Recycling* (no date shown; read Dec. 24, 2026; for electronics such as TVs, computers, laptops and cell phones, the page lists Bi-County, ERS (Nashville) and the Humane Society (cell phones), with drop-off available at Bi-County and the row's cost given as “free for most items”): <https://montgomerytn.gov/green/sustain/recycling>

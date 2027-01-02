@@ -23,7 +23,7 @@ order: 6
 - **Limit:** Metro's fee table gives each kind its own limit ({{ fee('tires')['limits'] }} off the rim, {{ fee('tires_rims')['limits'] }} on rims). It doesn't say whether the two count together, so if you have more than 4, call 615-862-5000 before you go.
 - **Where:** {{ centers('east', 'ezell') }}
 - **Only these two centers take tires.** Metro's pages say East and Ezell Pike only, so skip Anderson Lane and Omohundro. (The state's list of county tire sites, last updated July 12, 2023, still shows all four Davidson County centers. Go by Metro's current pages.)
-- **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays (the dates are in our [curbside pickup guide]({{ url('/nashville/bulk-trash/') }})).
+- **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays (the dates are in our [curbside pickup guide]({{ url('/nashville/bulk-trash/#holiday-weeks') }})).
 - **One visit a day.**
 - **Bring** a Tennessee driver's license that shows a Davidson County address. The centers are for Davidson County residents.
 - **Household tires only.** Metro doesn't take business waste, or anything brought in a commercial vehicle. That includes any vehicle with commercial advertising or commercial tags.

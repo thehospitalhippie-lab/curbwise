@@ -20,7 +20,7 @@ order: 1
 
 - **Fee:** {{ fee_text('mattress') }}, on Metro's fee table.
 - **Where:** {{ centers('east', 'ezell', 'omohundro') }}
-- **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays, including Thursday, Dec 24, Friday, Dec 25 and Friday, Jan 1, 2027.
+- **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays (the dates are in our [curbside pickup guide]({{ url('/nashville/bulk-trash/#holiday-weeks') }})).
 - **Bring:** a Tennessee driver's license showing a Davidson County address. You unload it yourself.
 - **Borrowed or rented truck?** Metro won't take waste brought in a commercial vehicle, including any vehicle with commercial advertising or commercial tags. That may include a rental truck with a company's name on it, so call 615-862-5000 first.
 - **Paying:** Metro's page says cash (not at Omohundro), check or card, and cards add a 2.8% fee (minimum $1.95). The recycler's page says cash only, so read the price heads-up below.
@@ -67,7 +67,7 @@ If a store is delivering a new mattress, ask before you check out whether it wil
 - Nashville.gov (Waste Services), *Recycling and Waste Items Convenience Center Services* (updated Nov 10, 2026; mattress fee and monthly limit, which centers, the free visit doesn't cover mattresses, commercial vehicles, payment): <https://www.nashville.gov/departments/waste-services/convenience-centers>
 - Nashville.gov (Waste Services), *Bulky Item Collection* (updated Nov 10, 2026; up to 4 mattresses and box springs a month, mattresses aren't recycled with curbside pickup but are at a Convenience Center, contact the Sheriff's Office for curbside pickup): <https://www.nashville.gov/departments/waste-services/convenience-centers/bulky-item-collection>
 - Nashville.gov (Waste Services), *Recycling Drop-off Site and Convenience Center Hours and Locations* (updated Oct 21, 2026; hours, closed on Metro holidays): <https://www.nashville.gov/departments/waste-services/convenience-centers/hours-and-locations>
-- Nashville.gov, *Metro Holidays* (Christmas Eve, Christmas Day and New Year's Day): <https://www.nashville.gov/departments/government/holidays>
+- Nashville.gov, *Metro Holidays* (the holidays when Convenience Centers close): <https://www.nashville.gov/departments/government/holidays>
 - Metro Nashville Waste Services, *Nashville Area Recycling Service Providers* (PDF; no date printed, file named for 2026 and posted at a 2026-10 address; Springback under mattresses): <https://www.nashville.gov/sites/default/files/2026-10/RecyclingServiceProviders2026.pdf>
 - Spring Back Recycling, *Davidson County Resident Recycling* (no date shown on the page; drop-off at the East, Ezell Pike and Omohundro centers for Davidson County residents, the guard and trailer, stacking, weekly pickup, its price and cash only, (615) 668-5800): <https://www.springbackrecyclingtn.com/davidson-county-tennessee-resident-mattress-recycling/>
 - Spring Back Recycling, *About Mattress Recycling* (no date shown on the page; a 501(c)(3) nonprofit): <https://www.springbackrecyclingtn.com/about-mattress-recycling/>

@@ -1,14 +1,14 @@
 ---
 title: Does Nashville pick up bulk trash? How to get bulky items picked up
-description: Metro's trash crews don't take bulky items, but the Davidson County Sheriff's Office picks them up at the curb when you call to schedule it (615-880-3897). What it takes, its rules, the free Convenience Center option, cart rules and holiday dates.
+description: Metro's trash crews don't take bulky items, but the Davidson County Sheriff's Office picks them up at the curb when you call to schedule it (615-880-3897). What it takes, its rules, the free Convenience Center option, cart rules, and how holidays move your pickup in 2027.
 path: /nashville/bulk-trash/
 kind: guide
 city: nashville
 item_label: Bulk trash & curbside pickup
-summary: Call the Sheriff's Office for curbside pickup; cart rules and holiday dates
+summary: Call the Sheriff's Office for curbside pickup; cart rules and 2027 holiday weeks
 eyebrow: Nashville · Bulk trash & curbside pickup
 lede: Metro's curbside service takes bagged trash in your cart, recycling every other week, and brush four times a year. For couches, mattresses and other big items, schedule a curbside pickup with the Sheriff's Office or take them to a Convenience Center.
-updated: 2026-11-29
+updated: 2027-01-02
 order: 8
 ---
 
@@ -16,6 +16,8 @@ order: 8
 **Does Nashville offer free bulk pickup?** Yes, for Davidson County residents, but not from Metro's trash crews. The **Davidson County Sheriff's Office** picks up bulky items at your front curb **free of charge**: call **615-880-3897** to schedule. If you'd rather drop things off, any **Convenience Center** takes 1 bulk item plus 3 bags of trash **free** once a day.
 
 At a center, mattresses, tires on rims and construction debris aren't part of the free load, and mattresses and box springs cost **{{ fee('mattress')['fee'] }}** at East, Ezell Pike or Omohundro. Metro won't take bags or boxes left beside your cart, and brush and leaves have their own curbside pickup four times a year.
+
+**Friday route?** Metro picks up New Year's Day trash and recycling on **Monday, January 4**. See [holiday weeks](#holiday-weeks).
 </div>
 
 ## What Metro picks up at the curb
@@ -68,7 +70,7 @@ Metro's own advice is to take excess trash to a Convenience Center.
 - **The free visit (3 bags of trash, 30 gallons max each, plus 1 bulk item):** {{ fee_text('free_load') }}.
 - **More than that:** under a cubic yard is {{ fee_text('volume_small') }}. Loads of 1 to 8 cubic yards are {{ fee_text('volume_large') }}.
 - **Where:** any of the four centers: {{ centers() }}
-- **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays (dates below).
+- **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays (see [holiday weeks](#holiday-weeks) below).
 - **Bring:** a Tennessee driver's license with a Davidson County address. Bag your household trash, and plan to unload it yourself. Household waste only: no commercial waste, and no vehicles with commercial advertising or commercial tags.
 - **Paying:** cash (not at Omohundro), check or card. Cards add a 2.8% fee, minimum $1.95.
 
@@ -115,14 +117,32 @@ Even if it fits, Metro bans these from curbside trash:
 
 Pickup days changed the week of February 2, 2026, when Metro moved trash and recycling to a Tuesday–Friday schedule. Find your day in the **Nashville Waste and Recycling** app for iPhone or Android, which can also send you reminders. NDOT posts brush pickup dates there too. Download links are on Metro's [Collection Calendar and Waste Wizard page](https://www.nashville.gov/departments/waste-services/trash-and-recycling-services/recycling-app).
 
-## Holiday weeks through New Year's
+## Holiday weeks in 2027 {: #holiday-weeks }
 
-Metro updated its holiday schedule for the rest of 2026. When a holiday lands on your pickup day, your cart is picked up on a Monday instead:
+**Friday route?** Metro picks up New Year's Day trash and recycling on **Monday, January 4, 2027**. Have your carts out by 6 a.m.
 
-- **Christmas, Friday, Dec 25:** Friday routes are picked up **Monday, Dec 28**. Thursday, Dec 24 is a normal pickup day.
-- **New Year's Day, Friday, Jan 1, 2027:** Friday routes are picked up **Monday, Jan 4**.
+When we checked on January 2, 2027, Metro's curbside page (updated December 23, 2026) didn't list any holiday after New Year's Day. This table uses Metro's own holiday list and its January 2026 release on the Tuesday–Friday pickup schedule, which says a Monday holiday doesn't change the week's collections.
 
-Convenience Centers close on Metro holidays. Through New Year's, they're closed Dec 24 and 25 and Jan 1.
+<div class="table-wrap" markdown="1">
+
+| Holiday | 2027 date | Trash and recycling |
+|---|---|---|
+| Martin Luther King Jr. Day | Mon, Jan 18 | No change |
+| Presidents' Day | Mon, Feb 15 | No change |
+| Memorial Day | Mon, May 31 | No change |
+| Juneteenth | Sat, June 19 | Not posted yet |
+| Independence Day | Mon, July 5 (observed) | No change |
+| Labor Day | Mon, Sept 6 | No change |
+| Veterans Day | Thu, Nov 11 | Not posted yet |
+| Thanksgiving | Thu, Nov 25 | Not posted yet |
+| Day after Thanksgiving | Fri, Nov 26 | Not posted yet |
+| Christmas Eve | Fri, Dec 24 | Not posted yet |
+| Christmas Day | Sat, Dec 25 | Not posted yet |
+
+</div>
+
+- **"Not posted yet" means check the week before.** A holiday on a Tuesday through Friday can move that day's routes to a Monday, **before or after** the holiday. Metro's January 2026 release says the Monday of that same week. In 2026, Metro did that for Veterans Day, but it used the Monday after for Thanksgiving, Christmas and New Year's Day. Look at [Metro's curbside page](https://www.nashville.gov/departments/waste-services/trash-and-recycling-services), or call 615-862-5000.
+- **Convenience Centers close on Metro holidays.** Their regular week is Tuesday through Saturday, so the Monday holidays don't cost you a day. Juneteenth might: it falls on a Saturday, and by Metro's rule, staff who work Monday through Friday take it on Friday, June 18. Call 615-862-5000 before a trip on June 18 or 19.
 
 Questions: call Waste Services at 615-862-5000, or contact [hubNashville](https://hub.nashville.gov) online or at 311. Not sure where something goes? Metro says to search the Waste Wizard in the Nashville Waste and Recycling app, or call 615-924-2633.
 
@@ -137,14 +157,15 @@ Questions: call Waste Services at 615-862-5000, or contact [hubNashville](https:
 - Davidson County Sheriff's Office, *Bulk Pick-Up flyer* (2026, posted on its Bulk Item Removal page; free of charge for Davidson County residents): <https://sheriff.nashville.gov/wp-content/uploads/Bulk-Pick-Up-Flyer-20262-scaled-1.png>
 - Davidson County Sheriff's Office, *Contact the Nashville / Davidson County Sheriff's Office* (call 615-880-3897 for bulk item removal): <https://sheriff.nashville.gov/contact-the-nashville-davidson-county-sheriffs-office/>
 - Nashville.gov (Waste Services), *Household Hazardous Waste Collection* (updated Apr 22, 2026; gasoline and motor oil taken free at East and Ezell Pike): <https://www.nashville.gov/departments/waste-services/convenience-centers/household-hazardous-waste>
-- Nashville.gov (Waste Services), *Curbside Trash and Recycling Services* (updated Oct 19, 2026; who gets service, cart rules, extra carts, items outside carts, holiday schedule): <https://www.nashville.gov/departments/waste-services/trash-and-recycling-services>
+- Nashville.gov (Waste Services), *Curbside Trash and Recycling Services* (updated Dec 23, 2026; who gets service, cart rules, extra carts, items outside carts, and the holiday schedule, which ends with New Year's Day: Friday routes collected Monday, Jan 4, 2027; its fall 2026 version, read in November 2026, moved Veterans Day's Wednesday routes to Monday, Nov 9 and Thanksgiving's Thursday routes to Monday, Nov 30): <https://www.nashville.gov/departments/waste-services/trash-and-recycling-services>
 - Nashville.gov (Waste Services), *Curbside Trash Collection Guidelines* (updated July 9, 2025; brown cart, what's banned from trash): <https://www.nashville.gov/departments/waste-services/trash-and-recycling-services/trash-guidelines>
 - Nashville.gov (Waste Services), *Recycling and Waste Items Convenience Center Services* (fees, rules and requirements, and the Waste Wizard or 615-924-2633 if you're not sure where something goes; updated Nov 10, 2026): <https://www.nashville.gov/departments/waste-services/convenience-centers>
 - Nashville.gov (Waste Services), *Recycling Drop-off Site and Convenience Center Hours and Locations* (updated Oct 21, 2026): <https://www.nashville.gov/departments/waste-services/convenience-centers/hours-and-locations>
 - Nashville.gov (Waste Services), *Electronic Waste Recycling* (updated Sept 18, 2025; TVs and electronics): <https://www.nashville.gov/departments/waste-services/convenience-centers/electronic-waste-recycling>
 - Nashville.gov (Waste Services), *Collection Calendar and Waste Wizard* (updated Oct 9, 2026; the app): <https://www.nashville.gov/departments/waste-services/trash-and-recycling-services/recycling-app>
-- Nashville.gov (Waste Services), *New Schedule for Trash and Recycling Collection Begins in February 2026* (Jan 8, 2026): <https://www.nashville.gov/departments/waste-services/news/new-schedule-trash-and-recycling-collection-begins-february-2026>
-- Nashville.gov, *Metro Holidays* (Convenience Center closure dates): <https://www.nashville.gov/departments/government/holidays>
-- Nashville.gov (NDOT), *Brush and Leaf Collection in Davidson County* (updated Sept 22, 2026; who gets brush pickup): <https://www.nashville.gov/departments/transportation/right-way-maintenance/brush-and-yard-waste-collection>
+- Nashville.gov (Waste Services), *New Schedule for Trash and Recycling Collection Begins in February 2026* (Jan 8, 2026; Tuesday–Friday collection; a Monday holiday doesn't change the week, and a Tuesday–Friday holiday moves that day's pickups to a Monday): <https://www.nashville.gov/departments/waste-services/news/new-schedule-trash-and-recycling-collection-begins-february-2026>
+- Nashville.gov (Waste Services news), *Christmas Day and New Year's Day Holiday Collection Reminders* (Dec 21, 2026; Friday routes collected Monday, Jan 4, with carts at the curb by 6 a.m.): <https://www.nashville.gov/departments/waste-services/news/christmas-day-and-new-years-day-holiday-collection-reminders-friday-routes-collected-monday-december-28-and-monday-january-4>
+- Nashville.gov, *Metro Holidays* (updated Oct 9, 2025; the holidays when Convenience Centers close, and how weekend holidays are observed): <https://www.nashville.gov/departments/government/holidays>
+- Nashville.gov (NDOT), *Brush and Leaf Collection in Davidson County* (updated Dec 23, 2026; who gets brush pickup): <https://www.nashville.gov/departments/transportation/right-way-maintenance/brush-and-yard-waste-collection>
 
 </div>

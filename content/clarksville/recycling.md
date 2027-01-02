@@ -1,13 +1,13 @@
 ---
 title: Where to recycle in Clarksville and Montgomery County
-description: Clarksville and Montgomery County don't pick up recycling at the curb, so it goes to a Bi-County drop-off. What its bins take (cardboard, glass, cans and #1 and #2 plastic bottles), what they turn away, what goes only to the Dover Road landfill, holiday closures, and store bins for plastic bags and bubble wrap.
+description: Clarksville and Montgomery County don't pick up recycling at the curb, so it goes to a Bi-County drop-off. What its bins take (cardboard, glass, cans and #1 and #2 plastic bottles), what they turn away, what goes only to the Dover Road landfill, and store bins for plastic bags and bubble wrap.
 path: /clarksville/recycling/
 kind: guide
 city: clarksville
 item_label: Recycling: boxes, glass, cans & bottles
 summary: Drop-offs at no extra charge, one bin per material; only #1 and #2 plastic bottles; bags go to store bins
 eyebrow: Clarksville · Recycling
-lede: Neither the City of Clarksville nor Montgomery County picks up recycling at the curb, so it goes to Bi-County's drop-off sites. Here's what the bins take and turn away, where holiday boxes, wrap and plastic bags go, and when the sites close around the holidays.
+lede: Neither the City of Clarksville nor Montgomery County picks up recycling at the curb, so it goes to Bi-County's drop-off sites. Here's what the bins take and turn away, where boxes, gift wrap and plastic bags go, and when each site is open.
 updated: 2026-12-23
 order: 2
 ---
@@ -19,7 +19,7 @@ order: 2
 - **Turned away:** plastic bags, tubs and every other kind of plastic; pet food cans; aluminum foil and pie pans; freezer boxes and dirty pizza boxes; window glass, mirrors, light bulbs, and ceramic, medicine or perfume bottles.
 - **Main landfill only, 3212 Dover Road:** electronics, cooking oil, latex paint, antifreeze, and fridges and other Freon appliances. Office paper can go there too; call 931-648-5751 about newspapers, magazines and mail.
 
-**Around the holidays:** every Bi-County site is closed **Thursday, Dec. 24**, **Friday, Dec. 25** and **Friday, Jan. 1**. **Plastic bags, bubble wrap and air pillows** go to store bins instead. Publix's page names all three, Kroger's names bags and bubble wrap, and Walmart says it began offering bins for plastic bags and film in 2021. Check that your store has one.
+**Plastic bags, bubble wrap and air pillows** go to store bins instead. Publix's page names all three, Kroger's names bags and bubble wrap, and Walmart says it began offering bins for plastic bags and film in 2021. Check that your store has one.
 </div>
 
 ## Where to take it
@@ -33,6 +33,7 @@ Bi-County's services page says you can drop off recycling and trash at any of it
     - **Southside Center,** 5068 Highway 48: Monday, Wednesday, Friday and Saturday
     - **Highway Drive complex,** 1230 Highway Drive, Clarksville (the Transfer Station and a convenience center): every day but Thursday
 - **The main landfill,** 3212 Dover Road, Woodlawn, is open Monday–Friday, 5:30 a.m.–4 p.m., and Saturday, 7 a.m.–4 p.m. It's the only place for the items under "Main landfill only" below.
+- **Holidays:** Bi-County posts its holiday closures on its [main page](https://montgomerytn.gov/bi-county). This season it closed on Christmas Eve, Christmas Day and New Year's Day. Check there, or call 931-648-5751, before a trip near a holiday.
 
 ## What goes in which bin
 
@@ -73,20 +74,20 @@ Both are on Bi-County's list. Its FAQ says used motor oil goes to any convenienc
 Bi-County's list takes these only at 3212 Dover Road:
 
 - **Electronics.** Its services page says they're taken for recycling when the scales are open. Bi-County's pages don't list a charge, so ask. Our [TVs and electronics guide]({{ url('/clarksville/electronics-tvs/') }}) has the details.
-- **Cooking oil,** like the oil from a holiday turkey fryer.
+- **Cooking oil,** like the oil from a turkey fryer.
 - **Latex paint,** when the scales are open.
 - **Antifreeze.**
 - **Fridges, air conditioners and other Freon appliances:** **{{ fee('fridge')['fee'] }}**, and Bi-County's main page lists this charge as cash or check only.
 
-## Holiday boxes, wrap and packaging
+## Boxes, wrap and packaging
 
 - **Shipping boxes:** flatten them, as the EPA advises, and put them in the cardboard bin. Brown packing paper from inside the box goes with the cardboard too, and so do thin chipboard boxes. Freezer boxes don't.
 - **Wrapping paper, tissue paper, gift bags, ribbons and bows** aren't on Bi-County's list, so keep them out of the bins. The EPA says paper gift wrap with a shiny or laminated coating often can't be recycled, and it encourages reusing gift bags, boxes and tissue paper.
 - **Plastic bags, bubble wrap, air pillows and package wrap** (like the plastic around paper towels): Bi-County takes only #1 and #2 bottles with a neck, so these stay out. Take them to a store bin (see the next section).
 - **Plastic packaging** around toys and gadgets has no neck, so it stays out too.
 - **Foam:** packing blocks, packing peanuts and foam trays aren't on Bi-County's list. Publix says its store bins take clean, dry foam egg cartons, takeout trays and cups, and meat trays, but not packing peanuts or the large foam blocks from electronics boxes. Save packing peanuts to reuse.
-- **Glass bottles and jars** from holiday meals go in the glass bin. **Cans** go in the cans bin, but not **aluminum foil, foil pie pans** or **pet food cans**.
-- **Old phones, laptops and TVs:** Bi-County takes them only at the main landfill (see above). Our [Clarksville TVs and electronics guide]({{ url('/clarksville/electronics-tvs/') }}) has the open days, data wiping and where working ones can be donated.
+- **Glass bottles and jars** go in the glass bin. **Cans** go in the cans bin, but not **aluminum foil, foil pie pans** or **pet food cans**.
+- **Old phones, laptops and TVs:** Bi-County takes them only at the main landfill (see above). Our [Clarksville TVs and electronics guide]({{ url('/clarksville/electronics-tvs/') }}) has the hours, data wiping and where working ones can be donated.
 - **Batteries:** Bi-County says alkaline batteries can go in the garbage, and that it collects rechargeable batteries at the landfill. Our [batteries, bulbs and propane guide]({{ url('/clarksville/batteries-bulbs-propane/') }}) covers alkaline, rechargeable, lithium, button and car batteries, plus old light bulbs.
 - **Lithium batteries never go in the trash or recycling,** Tennessee's environment department says. It lists greeting cards, talking cards, external phone batteries, earbuds and power tools among the places they turn up. The EPA says lithium-ion batteries, and devices with one inside, don't belong in the trash or recycling either: they can be damaged or crushed there and start a fire. Take rechargeable ones to the main landfill, and call Bi-County at 931-648-5751 about any other lithium battery. The state says to tape the ends (the terminals) with electrical, packing or duct tape. If a battery overheats, hisses or bulges, it says to move it away from anything that can burn, set it on a surface that won't burn, and call your local fire department right away.
 - **Your Christmas tree** doesn't go in the recycling, and Bi-County's convenience centers don't take limbs or brush. City of Clarksville residents can drop off a live, undecorated tree at Heritage Park, 1241 Peachers Mill Road, from dawn to dusk through Wednesday, Jan. 6, 2027. Live outside the city, or have an artificial tree? See [Christmas trees, leaves and brush]({{ url('/clarksville/yard-waste/') }}).
@@ -112,14 +113,6 @@ Bi-County's page gives no prep steps beyond its lists and taking the liner out o
 - **Keep paper and cardboard** empty, clean and dry.
 - **Check the plastic:** the EPA says the number in the small triangle doesn't by itself mean a plastic is collected where you live. At Bi-County, look for a neck and a #1 or #2.
 - **Not sure?** The EPA says not to put anything in recycling unless you know it's accepted. Call Bi-County at 931-648-5751.
-
-## Christmas and New Year's
-
-- **Wednesday, Dec. 23:** Bi-County's administrative offices close at noon. Its convenience centers, Transfer Station and landfills keep their regular hours.
-- **Thursday, Dec. 24** and **Friday, Dec. 25:** all Bi-County operations are closed.
-- **After Christmas:** going by Bi-County's regular schedule, every site listed above is open Saturday, Dec. 26.
-- **Thursday, Dec. 31:** Bi-County says the landfills keep their regular hours. Woodlawn is the only convenience center normally open on Thursdays, and the notice doesn't mention it, so call ahead before a New Year's Eve trip there.
-- **Friday, Jan. 1, 2027:** all operations are closed.
 
 ## Rather have it picked up?
 

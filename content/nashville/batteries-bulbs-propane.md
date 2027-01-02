@@ -123,7 +123,7 @@ TDEC says propane cylinders can be recycled locally through your solid waste dep
 
 - **Free**, {{ fee('hhw')['limits'] | lower }}.
 - **Where:** {{ centers('east', 'ezell') }}
-- **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays (the dates are in our [curbside pickup guide]({{ url('/nashville/bulk-trash/') }})).
+- **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays (the dates are in our [curbside pickup guide]({{ url('/nashville/bulk-trash/#holiday-weeks') }})).
 - **Bring** a Tennessee driver's license that shows a Davidson County address. It's for Davidson County residents only.
 - **Household items only:** no batteries or bulbs from a business, and nothing in a commercial or work vehicle. That includes any vehicle with commercial advertising or commercial tags.
 

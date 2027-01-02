@@ -39,7 +39,7 @@ Only set things out once you have a date. Our [curbside pickup guide]({{ url('/n
 - **Call first:** Metro's pages don't name exercise equipment or machines like treadmills, and the only center they name for scrap metal is East. Call Waste Services at 615-862-5000, or check the Waste Wizard in the Nashville Waste and Recycling app (or call 615-924-2633), before you haul a big machine over.
 - **More than that:** Metro charges by volume for items its fee table doesn't price by type. Under a cubic yard is {{ fee_text('volume_small') }}.
 - **Where:** {{ centers() }}
-- **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays (the dates are in our [curbside pickup guide]({{ url('/nashville/bulk-trash/') }})).
+- **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays (the dates are in our [curbside pickup guide]({{ url('/nashville/bulk-trash/#holiday-weeks') }})).
 - **Bring:** a Tennessee driver's license with a Davidson County address, and help lifting, because you unload your own load. Household items only, and no vehicles with commercial advertising or commercial tags.
 
 ### Still works? Donate it

@@ -34,7 +34,7 @@ Before you go:
 - **Where:** {{ centers('east', 'ezell') }}
 - **Cost:** {{ fee('car_fluids')['fee'] }} for Davidson County residents.
 - **Limit:** {{ fee('hhw')['limits'] }}.
-- **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays (the dates are in our [curbside pickup guide]({{ url('/nashville/bulk-trash/') }})).
+- **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays (the dates are in our [curbside pickup guide]({{ url('/nashville/bulk-trash/#holiday-weeks') }})).
 - **Bring** a Tennessee driver's license that shows a Davidson County address. It's for Davidson County residents only.
 - **Household fluids only:** nothing from a business, and nothing in a commercial or work vehicle. That includes any vehicle with commercial advertising or commercial tags.
 

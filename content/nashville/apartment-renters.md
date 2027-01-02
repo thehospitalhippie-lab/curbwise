@@ -52,7 +52,7 @@ Have a car or truck? Metro's four Convenience Centers take household items from 
 - **The free visit (3 bags of trash, 30 gallons max each, plus 1 bulk item):** {{ fee_text('free_load') }}.
 - **More than that:** under a cubic yard is {{ fee_text('volume_small') }}. Loads of 1 to 8 cubic yards are {{ fee_text('volume_large') }}.
 - **Where:** any of the four centers: {{ centers() }}
-- **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays, including Thursday, Dec 24, Friday, Dec 25 and Friday, Jan 1, 2027.
+- **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays (the dates are in our [curbside pickup guide]({{ url('/nashville/bulk-trash/#holiday-weeks') }})).
 - **Bring your license.** Metro asks for a Tennessee driver's license that shows you live in Davidson County, and its page doesn't list any other proof. If your license still shows an old address, call Waste Services at 615-862-5000 before you go.
 - **Renting a moving truck?** Metro won't take waste brought in a commercial vehicle, including one with commercial advertising of any kind, or in a vehicle with commercial tags. As that rule is written, it covers a rental truck or van with a company's name or ads on it, so plan on a personal vehicle, or call 615-862-5000 to ask first.
 - **You unload it yourself.** Bag your household trash, and bring household things only, nothing from a business.
@@ -99,7 +99,7 @@ Questions about the centers: call Waste Services at 615-862-5000, or contact [hu
 - Nashville.gov (Waste Services), *Electronic Waste Recycling* (updated Sept 18, 2025; 100 pounds a day; 1 TV a day, up to 80 inches wide): <https://www.nashville.gov/departments/waste-services/convenience-centers/electronic-waste-recycling>
 - Nashville.gov (Waste Services), *Household Hazardous Waste Collection* (updated Apr 22, 2026; oil-based paint and household chemicals at East and Ezell Pike, up to 15 gallons or 100 lbs per household a month; latex paint not accepted): <https://www.nashville.gov/departments/waste-services/convenience-centers/household-hazardous-waste>
 - U.S. Consumer Product Safety Commission, *CPSC Warns About Children Suffocating In Old Unused Refrigerators* (1984; take off the doors): <https://www.cpsc.gov/Newsroom/News-Releases/1984/CPSC-Warns-About-Children-Suffocating-In-Old-Unused-Referigerators>
-- Nashville.gov, *Metro Holidays* (Christmas Eve, Christmas Day and New Year's Day): <https://www.nashville.gov/departments/government/holidays>
+- Nashville.gov, *Metro Holidays* (the holidays when Convenience Centers close): <https://www.nashville.gov/departments/government/holidays>
 - Habitat for Humanity, *Habitat for Humanity of Greater Nashville* (ReStore address and phone): <https://www.habitat.org/tn/nashville/habitat-humanity-greater-nashville>
 - Habitat for Humanity, *Does Habitat ReStore pick up furniture donations?* (most ReStores pick up furniture; each store's list differs; condition of upholstered and leather furniture): <https://www.habitat.org/restores/blog/does-habitat-offer-furniture-donation-pickup-066>
 

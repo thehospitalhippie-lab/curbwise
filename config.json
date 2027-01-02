@@ -37,7 +37,7 @@
     },
     "/nashville/electronics-tvs/": {
       "title": "Free Electronics & TV Recycling in Nashville | Curbwise",
-      "description": "Recycle old TVs, computers, phones and string lights free in Nashville: Metro's limits, holiday closures, data-wiping steps and where working TVs can go."
+      "description": "Recycle old TVs, computers, phones and string lights free in Nashville: Metro's limits, hours, data-wiping steps and where working TVs can go."
     },
     "/nashville/paint-chemicals/": {
       "title": "Paint Disposal in Nashville: Latex, Oil & Chemicals",
@@ -141,7 +141,7 @@
     },
     "/clarksville/": {
       "title": "Bi-County Landfill Hours & Convenience Centers | Curbwise",
-      "description": "Bi-County landfill and drop-off hours for Clarksville and Montgomery County, what residents pay, mattress fees and holiday closures. Plan your trip."
+      "description": "Bi-County landfill and drop-off hours for Clarksville and Montgomery County, what residents pay, and what mattresses and fridges cost. Plan your trip."
     },
     "/clarksville/bulk-trash/": {
       "title": "Clarksville Trash Pickup: No City Service | Curbwise",
@@ -149,7 +149,7 @@
     },
     "/clarksville/recycling/": {
       "title": "Clarksville Recycling: What Bi-County Takes | Curbwise",
-      "description": "Clarksville recycling: what Bi-County's drop-offs take, from boxes and glass to #1 and #2 bottles, what they turn away and holiday closures. See the list."
+      "description": "Clarksville recycling: what Bi-County's drop-offs take, from boxes and glass to #1 and #2 bottles, what they turn away and when they're open. See the list."
     },
     "/clarksville/electronics-tvs/": {
       "title": "Clarksville Electronics & TV Recycling | Curbwise",
@@ -161,7 +161,7 @@
     },
     "/clarksville/mattress/": {
       "title": "Mattress Disposal in Clarksville, TN: $10 Each | Curbwise",
-      "description": "Mattress disposal in Clarksville: $10 each at Bi-County's Dover Road landfill, not the convenience centers. Cash or check only. See hours and holiday days."
+      "description": "Mattress disposal in Clarksville: $10 each at Bi-County's Dover Road landfill, not the convenience centers. Cash or check only. See hours and rules."
     },
     "/clarksville/yard-waste/": {
       "title": "Clarksville Christmas Tree & Yard Waste Disposal | Curbwise",

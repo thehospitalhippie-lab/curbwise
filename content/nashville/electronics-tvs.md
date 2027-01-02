@@ -1,13 +1,13 @@
 ---
 title: How to get rid of a TV, computer or other electronics in Nashville
-description: Free electronics recycling in Nashville — what Metro accepts (1 TV a day up to 80 inches wide, computers, phones, printers, string lights, rechargeable batteries), where, daily limits and holiday closures, how to clear your data, and where a TV or laptop that still works can go.
+description: Free electronics recycling in Nashville — what Metro accepts (1 TV a day up to 80 inches wide, computers, phones, printers, string lights, rechargeable batteries), where and when, daily limits, how to clear your data, and where a TV or laptop that still works can go.
 path: /nashville/electronics-tvs/
 kind: guide
 city: nashville
 item_label: TVs & electronics
 summary: Free at East, Ezell Pike and Omohundro — 100 lbs and 1 TV a day, string lights too
 eyebrow: Nashville · Electronics
-lede: Metro doesn't allow electronics in the trash, but recycling them is free for Davidson County residents at three Convenience Centers. Here's what they take, the daily limits, the holiday closures, how to clear your data first, and where a TV or laptop that still works can go.
+lede: Metro doesn't allow electronics in the trash, but recycling them is free for Davidson County residents at three Convenience Centers. Here's what they take, the daily limits, when they're open, how to clear your data first, and where a TV or laptop that still works can go.
 updated: 2026-12-22
 order: 4
 ---
@@ -15,7 +15,7 @@ order: 4
 <div class="answer" markdown="1">
 **Quick answer:** Old TVs, computers, phones, tablets, printers, **string lights** and other electronics go **free** to Metro's **East, Ezell Pike or Omohundro** Convenience Center if you live in Davidson County. You can bring up to **100 pounds a day**, including **1 TV** no wider than 80 inches. Bring a Tennessee driver's license that shows your Davidson County address. Don't put electronics in your trash cart: Metro's code doesn't allow them there. Clear your data before you go (steps below).
 
-**Around the holidays:** the centers are closed Thursday and Friday, Dec 24 and 25, and Friday, Jan 1. Going by their regular Tuesday–Saturday hours (8:30 a.m.–4:30 p.m.), they're open Tuesday and Wednesday, Dec 22 and 23, Saturday, Dec 26, Tuesday through Thursday, Dec 29–31, and Saturday, Jan 2.
+**When:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m., except Metro holidays.
 
 **Still works?** Goodwill takes working flat-screen TVs and monitors and laptops, but not tube TVs or desktop computers.
 </div>
@@ -25,7 +25,7 @@ order: 4
 - **Where:** {{ centers('east', 'ezell', 'omohundro') }}
 - **Not Anderson Lane.** Metro lists only these three centers for electronics, so skip its fourth center, in Madison.
 - **Who:** Davidson County residents. Bring a Tennessee driver's license that shows a Davidson County address.
-- **When:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays, including Thursday, Dec 24, Friday, Dec 25 and Friday, Jan 1, 2027.
+- **When:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays (the dates are in our [curbside pickup guide]({{ url('/nashville/bulk-trash/#holiday-weeks') }})).
 - **Cost:** {{ fee('electronics')['fee'] }}.
 - **How much:** up to **100 pounds a day**.
 - **Metro's daily list allows 1 of each of these:** a TV no wider than 80 inches; a computer system (computer and monitor); a microwave, coffee maker or other kitchen appliance; a desktop copier, printer or scanner; a fax machine; a radio, cassette player or CD player; a DVD or VCR player; and a stereo (not a cabinet stereo).
@@ -90,7 +90,7 @@ More places, hours and fees are on our [Nashville page]({{ hub_url() }}).
 - Nashville.gov (Waste Services), *Electronic Waste Recycling* (updated Sept 18, 2025; read Dec 22, 2026; Metro Code 10.20.095: electronic waste isn't allowed in waste containers and should be recycled; residential electronics from Metro residents with valid Davidson County identification, no fee, at the East, Ezell Pike and Omohundro centers; up to 100 pounds a day, including 1 each of a computer system (computer and monitor), a TV no wider than 80 inches, a microwave, coffee machine or other kitchen appliance, a desktop copier, printer or scanner, a fax machine, a radio, cassette or CD player, a DVD or VCR player, and a stereo that isn't a cabinet system; one computer system a month; the accepted list, including string lights and rechargeable batteries; no electronics from businesses or commercial use, truck or trailer loads, electronics in commercial or work vehicles, or electronics from out-of-county residents; businesses should contact local e-waste recyclers; nothing on data handling; Waste Services 615-862-5000): <https://www.nashville.gov/departments/waste-services/convenience-centers/electronic-waste-recycling>
 - Nashville.gov (Waste Services), *Recycling and Waste Items Convenience Center Services* (updated Nov 10, 2026; read Dec 22, 2026; electronics free at East, Ezell and Omohundro, up to 100 pounds; a Tennessee driver's license showing Davidson County residence; residents unload their own material; no waste in any commercial vehicle, including vehicles with commercial advertising or commercial tags; electronics banned from trash; the Waste Wizard in Nashville's Waste and Recycling app or 615-924-2633): <https://www.nashville.gov/departments/waste-services/convenience-centers>
 - Nashville.gov (Waste Services), *Recycling Drop-off Site and Convenience Center Hours and Locations* (updated Oct 21, 2026; read Dec 22, 2026; all four centers open Tuesday–Saturday, 8:30 a.m.–4:30 p.m.; closed on Metro holidays): <https://www.nashville.gov/departments/waste-services/convenience-centers/hours-and-locations>
-- Nashville.gov, *Metro Holidays* (updated Oct 9, 2025; read Dec 22, 2026; Christmas Eve, Thursday, Dec 24, 2026; Christmas Day, Friday, Dec 25, 2026; New Year's Day, Jan 1): <https://www.nashville.gov/departments/government/holidays>
+- Nashville.gov, *Metro Holidays* (updated Oct 9, 2025; read Jan 2, 2027; the holidays when Convenience Centers close): <https://www.nashville.gov/departments/government/holidays>
 - Nashville.gov (Waste Services news), *Nashville Fire Marshal Kicks Off Fire Prevention Week with Nashville Department of Waste Services* (Oct 2, 2026; read Dec 22, 2026; don't throw lithium-ion batteries in household trash or recycling carts or dumpsters, because they can catch fire if crushed, punctured or overheated; only the East and Ezell Pike centers take them; stop using a battery that becomes hot, swollen or smoky or gives off odors): <https://www.nashville.gov/departments/waste-services/news/nashville-fire-marshal-kicks-fire-prevention-week-nashville-department-waste-services>
 - Nashville.gov (Waste Services), *Waste Services Bulky Item Collection* (updated Nov 10, 2026; read Dec 22, 2026; refrigerators, ovens and ranges, and washers and dryers among the scrap metal recycled at a Convenience Center; contact the Sheriff's Office for curbside pickup of bulky items): <https://www.nashville.gov/departments/waste-services/convenience-centers/bulky-item-collection>
 - Metro Nashville Waste Services, *Nashville Area Recycling Service Providers* (PDF; no date printed, file named for 2026 and posted at a 2026-10 address; read Dec 22, 2026; electronics: Advanced Technologies, 615-259-2171; Dynamic Recycling, 615-457-3104; Sims Recycling Solutions, 615-287-5900; Southeast Recycling Technologies, 800-592-3970; each listed for pick-up and drop-off; Metro's three centers, drop-off only, for Davidson County residents only; Metro's electronics page links an older provider list): <https://www.nashville.gov/sites/default/files/2026-10/RecyclingServiceProviders2026.pdf>

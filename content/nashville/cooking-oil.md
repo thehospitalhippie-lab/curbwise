@@ -48,7 +48,7 @@ First, let the oil cool completely before you pour it or move it. Then follow Me
 
 Convenience Centers are open Tuesday through Saturday only, and they close on Metro holidays. If the centers are closed when you're done frying, seal the cooled oil in jugs and store it somewhere safe until they reopen.
 
-Trashing a small container of grease instead? A holiday can move your trash pickup to a Monday. Our [curbside pickup guide]({{ url('/nashville/bulk-trash/') }}) lists the upcoming holiday pickup dates and center closures.
+Trashing a small container of grease instead? A holiday can move your trash pickup to a Monday. Our [curbside pickup guide]({{ url('/nashville/bulk-trash/#holiday-weeks') }}) lists Metro's holidays and how they change pickups.
 
 ## What not to do
 
@@ -74,6 +74,6 @@ Hiring a junk hauler instead? Ask whether they take cooking oil before you book.
 - Nashville.gov (Waste Services), *Recycling and Waste Items Convenience Center Services* (updated Nov 10, 2026; ID, residency and vehicle rules): <https://www.nashville.gov/departments/waste-services/convenience-centers>
 - Nashville.gov (Waste Services), *Recycling Drop-off Site and Convenience Center Hours and Locations* (updated Oct 21, 2026; hours, closed on Metro holidays): <https://www.nashville.gov/departments/waste-services/convenience-centers/hours-and-locations>
 - Nashville.gov, *Metro Holidays* (the holidays when Convenience Centers close): <https://www.nashville.gov/departments/government/holidays>
-- Nashville.gov (Waste Services), *Curbside Trash and Recycling Services* (updated Oct 19, 2026; holiday pickups move to a Monday): <https://www.nashville.gov/departments/waste-services/trash-and-recycling-services>
+- Nashville.gov (Waste Services), *Curbside Trash and Recycling Services* (updated Dec 23, 2026; holiday pickups move to a Monday): <https://www.nashville.gov/departments/waste-services/trash-and-recycling-services>
 
 </div>

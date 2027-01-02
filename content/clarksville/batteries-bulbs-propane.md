@@ -14,8 +14,6 @@ order: 4
 
 <div class="answer" markdown="1">
 **Quick answer:** **Alkaline batteries** (the label says "alkaline") can go in your household garbage, Bi-County says. **Rechargeable and lithium-ion batteries** never go in the garbage or the recycling bins. Take them to Bi-County's **main landfill, 3212 Dover Road, Woodlawn** (Monday–Friday, 5:30 a.m.–4 p.m.; Saturday, 7 a.m.–4 p.m.), where Bi-County's pages list no charge, or to a store bin such as The Home Depot's (free). **Car batteries** go in the battery container at a convenience center or the Transfer Station. **CFLs and fluorescent tubes** don't go in the glass bin: take them to a store that takes them, or hold them for Bi-County's next free household hazardous waste day (no date is posted yet). **Propane tanks:** call Bi-County at 931-648-5751 before you bring one.
-
-**This week:** every Bi-County site is closed Friday, Dec. 25 and Friday, Jan. 1. Going by its regular hours, the main landfill is open Saturday, Dec. 26 and Monday–Wednesday, Dec. 28–30, and Bi-County says the landfills keep regular hours on New Year's Eve, Thursday, Dec. 31.
 </div>
 
 ## First, check the label
@@ -41,7 +39,7 @@ The EPA also says most communities allow alkaline batteries in household trash, 
 **Take them to the main landfill.** Bi-County's services page says it collects rechargeable batteries at the landfill. Its hazardous waste page lists batteries among the household items the Dover Road landfill takes for recycling during its normal operating hours.
 
 - **Where:** {{ centers('landfill') }}
-- **When:** Monday–Friday, 5:30 a.m.–4 p.m., and Saturday, 7 a.m.–4 p.m. Bi-County lists no Sunday hours.
+- **When:** Monday–Friday, 5:30 a.m.–4 p.m., and Saturday, 7 a.m.–4 p.m. Bi-County lists no Sunday hours. It posts holiday closures on its [main page](https://montgomerytn.gov/bi-county).
 - **Cost:** Bi-County's pages list no charge for batteries.
 - **Only there:** Bi-County's pages name the landfill, not the convenience centers, for these batteries.
 
@@ -142,15 +140,6 @@ Bi-County holds free collection days for household hazardous waste. Its page say
 
 The main landfill is also the only Bi-County site for electronics (when the scales are open), latex paint, cooking oil and antifreeze. Mattresses, box springs and Freon appliances cost **{{ fee('mattress')['fee'] }}** there, and Bi-County lists that charge as cash or check only. For now, bring cash or a check for any charge: Bi-County's main page says credit card payments are temporarily unavailable at the landfill scales. Our [mattress guide]({{ url('/clarksville/mattress/') }}) and our [trash and big items guide]({{ url('/clarksville/bulk-trash/') }}) have the details, and our [recycling guide]({{ url('/clarksville/recycling/') }}) covers boxes, cans and bottles. Year-round drop boxes for old medicine, and how to pack used needles for the garbage, are in our [medicine and needles guide]({{ url('/clarksville/medicine-needles/') }}).
 
-## Christmas and New Year's at the landfill
-
-- **Friday, Dec. 25:** all Bi-County operations are closed.
-- **Saturday, Dec. 26:** going by its regular hours, the main landfill is open 7 a.m.–4 p.m.
-- **Monday–Wednesday, Dec. 28–30:** going by its regular hours, 5:30 a.m.–4 p.m.
-- **Thursday, Dec. 31:** Bi-County says the landfills keep their regular hours.
-- **Friday, Jan. 1, 2027:** all operations are closed.
-- **Saturday, Jan. 2:** going by its regular hours, 7 a.m.–4 p.m.
-
 More places, hours and fees are on our [Clarksville and Montgomery County page]({{ hub_url() }}).
 
 Hiring a junk hauler instead? Ask whether they take batteries, bulbs or propane tanks before you book.
@@ -166,7 +155,7 @@ Hiring a junk hauler instead? Ask whether they take batteries, bulbs or propane 
 - Bi-County Solid Waste Management, *Recyclable Items* (no date shown; read Dec. 25, 2026; lead acid batteries listed under automotive products; light bulbs and mirrors not accepted with glass; electronic waste, cooking oil, latex paint, antifreeze and Freon appliances accepted at 3212 Dover Road only): <https://montgomerytn.gov/bi-county/recycle>
 - Bi-County Solid Waste Management, *Accepted Items FAQs* (no date shown; read Dec. 25, 2026; automotive wet-cell batteries go in the appropriate container or area at a convenience station or the Transfer Station; ask the attendant): <https://montgomerytn.gov/bi-county/faq>
 - Bi-County Solid Waste Management, *User Fee Frequently Asked Questions* (no date shown; read Dec. 25, 2026; the convenience centers and main landfill let residents dispose of household trash and recyclables at no additional cost): <https://montgomerytn.gov/bi-county/user-fee-faq>
-- Bi-County Solid Waste Management, *Welcome to Bi-County* (no date shown; read Dec. 25, 2026; credit card payments temporarily unavailable at the landfill scales, so bring an alternate form of payment; cash, check, Mastercard and Visa otherwise listed; mattresses, box springs and Freon appliances $10 each, cash and check only; holiday schedule: all operations closed Christmas Eve, Thursday, Dec. 24, Christmas Day, Friday, Dec. 25, and New Year's Day, Friday, Jan. 1, with the landfills on regular hours on New Year's Eve, Thursday, Dec. 31): <https://montgomerytn.gov/bi-county>
+- Bi-County Solid Waste Management, *Welcome to Bi-County* (no date shown; read Dec. 25, 2026, and re-read Jan. 2, 2027, from a Jan. 1 copy; credit card payments temporarily unavailable at the landfill scales, so bring an alternate form of payment; cash, check, Mastercard and Visa otherwise listed; mattresses, box springs and Freon appliances $10 each, cash and check only; holiday closures posted on the page): <https://montgomerytn.gov/bi-county>
 - Bi-County Solid Waste Management, *Convenience/Recycling Center Locations and Hours* (no date shown; read Dec. 25, 2026, from a Dec. 24 copy; main landfill, 3212 Dover Road, Woodlawn: Monday–Friday, 5:30 a.m.–4 p.m., and Saturday, 7 a.m.–4 p.m., no Sunday hours listed; the Transfer Station at 1230 Highway Drive is closed Thursdays): <https://montgomerytn.gov/bi-county/locations>
 - Montgomery County Green Certification Program, *Recycling* (no date shown; read Dec. 25, 2026; batteries (automotive, ATV, boat, rechargeable): Batteries Plus listed, with Lowe's and The Home Depot noted as accepting rechargeable batteries, drop-off, free; light bulbs: Lowe's and The Home Depot, drop-off, free): <https://montgomerytn.gov/green/sustain/recycling>
 - Montgomery County Building and Codes Department, *Household Hazardous Waste and Used Oil* (undated sheet; read Dec. 25, 2026; batteries, compact fluorescent bulbs, propane cylinders and mercury thermometers listed as household hazardous waste; the Bi-County facility accepts lead-acid batteries at no extra charge): <https://montgomerytn.gov/storage/departments/stormwater//Household%20Hazardous%20Waste%20and%20Used%20Oil%20Managment.pdf>
@@ -188,12 +177,12 @@ Hiring a junk hauler instead? Ask whether they take batteries, bulbs or propane 
 - Tennessee State Fire Marshal's Office (Department of Commerce and Insurance), *SFMO Reminds Tennesseans About Risks of Lithium-Ion Batteries* (July 17, 2025; if a lithium-ion battery catches fire, get out of the home immediately, then call 911): <https://www.tn.gov/commerce/news/2025/7/17/sfmo-reminds-tennesseans-about-risks-of-lithium-ion-batteries.html>
 - The Home Depot, *How to Dispose of Batteries* (last updated Dec. 17, 2026; read Dec. 26, 2026; the store's own program: free battery recycling through The Battery Network, formerly Call2Recycle; undamaged rechargeable or single-use alkaline batteries at participating stores; intact coin or button cell batteries can be recycled): <https://www.homedepot.com/c/ab/how-to-dispose-of-batteries/9ba683603be9fa5395fab90124a115f1>
 - The Home Depot Eco Actions, page on recycling rechargeable batteries at its stores (page modified Apr. 13, 2026; re-read Dec. 26, 2026; the store's own program: a recycling station at the entrance of every store for batteries, CFL bulbs and plastic shopping bags; rechargeable batteries up to 11 pounds and under 300 watt-hours; non-leaking batteries only, in the bags provided; no charge): <https://ecoactions.homedepot.com/blog/projects/recycle-rechargeable-batteries-the-home-depot/>
-- The Home Depot, *The Clarksville Home Depot* (the store's own page, store #726; read Dec. 25, 2026; 2630 Wilma Rudolph Blvd, Clarksville, TN 37040, (931) 906-2655; this week's hours show the store closed Friday, Dec. 25; compact fluorescent bulb recycling for unbroken CFLs; rechargeable battery recycling for undamaged rechargeable batteries from power tools, phones and laptops): <https://www.homedepot.com/l/0726>
+- The Home Depot, *The Clarksville Home Depot* (the store's own page, store #726; read Dec. 25, 2026; 2630 Wilma Rudolph Blvd, Clarksville, TN 37040, (931) 906-2655; compact fluorescent bulb recycling for unbroken CFLs; rechargeable battery recycling for undamaged rechargeable batteries from power tools, phones and laptops): <https://www.homedepot.com/l/0726>
 - Batteries Plus, *Recycling* (the store's own page; published Dec. 28, 2020, modified Aug. 1, 2024; batteries listed: alkaline, lead acid, lithium-ion and polymer, nickel-cadmium, nickel-metal hydride and specialty; lighting listed: CFLs, fluorescent tubes, LEDs, halogen, incandescent and more; car and truck batteries with a core credit on a new one; fees may apply and vary by location; confirm with your local store): <https://batteriesplus.com/recycling>
 - Batteries Plus, *How to Recycle Batteries and Light Bulbs* (the store's own page; Apr. 17, 2026; fluorescent tubes of all lengths listed; fees may apply and vary by location and material; check with your local store): <https://www.batteriesplus.com/how-to-guides/recycle-batteries-and-bulbs>
 - Batteries Plus, *Batteries Plus of Clarksville, TN* (the store's own page, store #363; read Dec. 25, 2026; 2512 A Wilma Rudolph Blvd, Clarksville, TN 37040, (931) 647-5200; recycling services for spent batteries and bulbs): <https://www.batteriesplus.com/store-locator/tn/clarksville/batteries-plus-363/business-accounts/>
 - Lowe's, *Lowe's answers your recycling FAQs* (Lowe's own newsroom; Nov. 15, 2019; a recycling center usually near the store entrance takes plastic bags, CFL bulbs, rechargeable batteries and cellphones): <https://corporate.lowes.com/newsroom/stories/fresh-thinking/lowes-answers-your-recycling-faqs-so-you-dont-have-ask>
 - Lowe's, *How to Dispose of Batteries* (Lowe's own guide; updated July 15, 2025; mentions no in-store drop-off at Lowe's): <https://www.lowes.com/n/how-to/how-to-dispose-of-batteries>
-- Lowe's, Clarksville store pages (Lowe's own pages; read Dec. 25, 2026; store #0498, 2150 Lowes Drive, 931-920-4102, and store #3003, 1622 Madison Street, 931-920-5032; both show the stores closed Friday, Dec. 25; neither mentions recycling): <https://www.lowes.com/store/TN-Clarksville/0498> and <https://www.lowes.com/store/TN-Clarksville/3003>
+- Lowe's, Clarksville store pages (Lowe's own pages; read Dec. 25, 2026; store #0498, 2150 Lowes Drive, 931-920-4102, and store #3003, 1622 Madison Street, 931-920-5032; neither mentions recycling): <https://www.lowes.com/store/TN-Clarksville/0498> and <https://www.lowes.com/store/TN-Clarksville/3003>
 
 </div>

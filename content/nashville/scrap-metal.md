@@ -35,7 +35,7 @@ Smaller pieces can come in bags, because the free amount counts trash bags of sc
 - **The free trash visit (3 bags of trash plus 1 bulk item):** {{ fee_text('free_load') }}. Metro's pages don't say whether the free scrap metal comes on top of that, so ask if you're bringing both.
 - **More than the free amount:** Metro's fee table charges by volume for anything it doesn't list by type, and scrap metal isn't on it. Under a cubic yard is **{{ fee('volume_small')['fee'] }}** ({{ fee('volume_small')['limits'] | lower }}). Call to check before you bring a big load.
 - **Where:** {{ centers() }}
-- **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays (the dates are in our [curbside pickup guide]({{ url('/nashville/bulk-trash/') }})).
+- **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays (the dates are in our [curbside pickup guide]({{ url('/nashville/bulk-trash/#holiday-weeks') }})).
 - **Bring:** a Tennessee driver's license with a Davidson County address, and help lifting, because you unload your own load. Household items only: no commercial waste, and no vehicles with commercial advertising or commercial tags.
 - **If you pay:** cash (not at Omohundro), check or card. Cards carry a 2.8% fee, with a $1.95 minimum.
 

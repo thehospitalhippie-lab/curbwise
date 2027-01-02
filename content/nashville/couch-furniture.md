@@ -23,7 +23,7 @@ Metro lists couches, chairs, sofas, dressers, mirrors, tables, toilets, vehicle 
 - **The free visit:** {{ fee('free_load')['material'] }}, {{ fee('free_load')['fee'] | lower }} at {{ fee('free_load')['where'] | lower }} ({{ fee('free_load')['limits'] }}).
 - **Extra pieces:** less than a cubic yard is **{{ fee('volume_small')['fee'] }}** at {{ fee('volume_small')['where'] | lower }} ({{ fee('volume_small')['limits'] }}). Loads of 1 to 8 cubic yards are **{{ fee('volume_large')['fee'] }}** at {{ fee('volume_large')['where'] | lower }} ({{ fee('volume_large')['limits'] }}).
 - **Where:** any of the four centers: {{ centers() }}
-- **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays, including Thursday, Dec 24, Friday, Dec 25 and Friday, Jan 1, 2027.
+- **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays (the dates are in our [curbside pickup guide]({{ url('/nashville/bulk-trash/#holiday-weeks') }})).
 - **Bring:** a Tennessee driver's license with a Davidson County address. You unload your own load, and it must be household furniture, not from a business.
 - **Borrowed or rented truck?** Metro won't take waste brought in a commercial vehicle, including any vehicle with commercial advertising or commercial tags. That may include a rental truck with a company's name on it, so call 615-862-5000 before you load one up.
 - **Paying:** cash works at every center but Omohundro. Check or card works everywhere, and cards add a 2.8% fee (minimum $1.95).
@@ -64,7 +64,7 @@ Broken or worn out? Use the free Convenience Center visit or the Sheriff's curbs
 - Nashville.gov (Waste Services), *Bulky Item Collection* (updated Nov 10, 2026; furniture list, 1 free bulk item, donate for reuse before the landfill, contact the Sheriff's Office for curbside pickup): <https://www.nashville.gov/departments/waste-services/convenience-centers/bulky-item-collection>
 - Nashville.gov (Waste Services), *Recycling and Waste Items Convenience Center Services* (updated Nov 10, 2026; fees, rules and requirements, commercial vehicles, payment): <https://www.nashville.gov/departments/waste-services/convenience-centers>
 - Nashville.gov (Waste Services), *Recycling Drop-off Site and Convenience Center Hours and Locations* (updated Oct 21, 2026; hours, closed on Metro holidays): <https://www.nashville.gov/departments/waste-services/convenience-centers/hours-and-locations>
-- Nashville.gov, *Metro Holidays* (Christmas Eve, Christmas Day and New Year's Day): <https://www.nashville.gov/departments/government/holidays>
+- Nashville.gov, *Metro Holidays* (the holidays when Convenience Centers close): <https://www.nashville.gov/departments/government/holidays>
 - Nashville.gov (Waste Services), *Curbside Trash and Recycling Services* (updated Oct 19, 2026; items placed outside carts aren't picked up): <https://www.nashville.gov/departments/waste-services/trash-and-recycling-services>
 - Davidson County Sheriff's Office, *Bulk Item Removal* (furniture on its list; no glass, mirrored items or bags; front curb by 6:30 a.m.; up to seven business days; who can ask; complexes, private roads and gated communities; no eviction items): <https://sheriff.nashville.gov/bulk-item-removal/>
 - Davidson County Sheriff's Office, *Bulk Pick-Up flyer* (2026, posted on its Bulk Item Removal page; free of charge for Davidson County residents): <https://sheriff.nashville.gov/wp-content/uploads/Bulk-Pick-Up-Flyer-20262-scaled-1.png>

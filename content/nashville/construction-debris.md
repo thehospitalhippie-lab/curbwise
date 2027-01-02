@@ -24,7 +24,7 @@ Of Metro's four Convenience Centers, only Omohundro takes construction and demol
 - **How much:** Metro's fee table says up to 2 cubic yards, but its bulky-item page says 1. Call 615-862-5000 to confirm before you bring more than 1 cubic yard. (One cubic yard is a pile 3 feet long, 3 feet wide and 3 feet high.)
 - **How often:** 1 visit a day.
 - **Where:** {{ centers('omohundro') }}
-- **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays (the dates are in our [curbside pickup guide]({{ url('/nashville/bulk-trash/') }})).
+- **Hours:** Tuesday–Saturday, 8:30 a.m.–4:30 p.m. Closed on Metro holidays (the dates are in our [curbside pickup guide]({{ url('/nashville/bulk-trash/#holiday-weeks') }})).
 - **Pay by check or card.** Omohundro doesn't take cash. Cards carry a 2.8% fee, with a $1.95 minimum.
 - **Bring** a Tennessee driver's license that shows a Davidson County address.
 - **You unload your own load.**

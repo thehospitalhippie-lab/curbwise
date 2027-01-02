@@ -1,21 +1,19 @@
 ---
 title: How to get rid of a mattress in Clarksville and Montgomery County
-description: Old mattresses and box springs from Clarksville and Montgomery County go to Bi-County's main landfill on Dover Road, not the convenience centers, for $10 each, cash or check. Hours, this week's open days, what to bring, bed bugs, donating the bed frame, and paid pickup.
+description: Old mattresses and box springs from Clarksville and Montgomery County go to Bi-County's main landfill on Dover Road, not the convenience centers, for $10 each, cash or check. Hours, what to bring, bed bugs, donating the bed frame, and paid pickup.
 path: /clarksville/mattress/
 kind: guide
 city: clarksville
 item_label: Mattress & box spring
 summary: $10 each at the Dover Road landfill only, cash or check; the convenience centers don't take them
 eyebrow: Clarksville · Mattresses
-lede: Bi-County's convenience centers don't take mattresses, so old mattresses and box springs from Clarksville and the rest of Montgomery County go to its main landfill on Dover Road. Here's what it costs, when it's open around New Year's, what to bring, and what to do with a bed that has bed bugs.
+lede: Bi-County's convenience centers don't take mattresses, so old mattresses and box springs from Clarksville and the rest of Montgomery County go to its main landfill on Dover Road. Here's what it costs, when it's open, what to bring, and what to do with a bed that has bed bugs.
 updated: 2026-12-27
 order: 2
 ---
 
 <div class="answer" markdown="1">
 **Quick answer:** Take it to Bi-County's **main landfill, 3212 Dover Road, Woodlawn**. It's the only Bi-County site that takes mattresses and box springs, and it charges **{{ fee('mattress')['fee'] }}**: one charge for the mattress and another for the box spring. Bring **cash or a check**, because Bi-County lists this charge as cash or check only. The landfill is open Monday–Friday, 5:30 a.m.–4 p.m., and Saturday, 7 a.m.–4 p.m.
-
-**This week:** going by its regular hours, the main landfill is open Monday through Wednesday, Dec. 28–30. Bi-County says the landfills keep regular hours on New Year's Eve, Thursday, Dec. 31, and every Bi-County site is closed on New Year's Day, Friday, Jan. 1.
 
 **Not at a convenience center.** Bi-County says mattresses and box springs are accepted only at the main landfill, so don't leave one at a convenience center.
 </div>
@@ -24,7 +22,7 @@ order: 2
 
 - **Where:** {{ centers('landfill') }}
 - **Only there.** Bi-County's main page says mattresses, box springs and Freon appliances must be delivered to the main landfill. The Woodlawn Convenience Center is also on Dover Road, at 3210, but it's a separate site, so head for the landfill.
-- **When:** Monday–Friday, 5:30 a.m.–4 p.m., and Saturday, 7 a.m.–4 p.m. Bi-County lists no Sunday hours.
+- **When:** Monday–Friday, 5:30 a.m.–4 p.m., and Saturday, 7 a.m.–4 p.m. Bi-County lists no Sunday hours. It posts holiday closures on its [main page](https://montgomerytn.gov/bi-county).
 - **Cost:** {{ fee('mattress')['fee'] }}, with the mattress and the box spring counted separately. Bi-County's page doesn't list a limit on how many you can bring.
 - **Paying:** cash or a check. Bi-County's main page lists the mattress charge as cash and check only, and it also says credit card payments are temporarily unavailable at the landfill scales.
 - **Who:** Bi-County's landfill page says residents can bring big items, and loads too large for a trash service, to the main landfill.
@@ -69,13 +67,6 @@ If a store is delivering your new mattress, ask before you buy whether it will t
 
 Montgomery County's FAQ says the city and county don't pick up trash or recycling at homes, so there's no city or county pickup for an old mattress. If you pay a private trash company, ask whether it takes mattresses. Renting? Ask your landlord or property manager what to do. Either way, don't leave a mattress beside a dumpster, at a closed site or by the road. Paid haul-away is below.
 
-## Christmas and New Year's at the landfill
-
-- **Monday–Wednesday, Dec. 28–30:** going by its regular hours, 5:30 a.m.–4 p.m.
-- **Thursday, Dec. 31:** Bi-County says the landfills keep their regular hours.
-- **Friday, Jan. 1, 2027:** all Bi-County operations are closed.
-- **Saturday, Jan. 2:** going by its regular hours, 7 a.m.–4 p.m.
-
 More places, hours and fees are on our [Clarksville and Montgomery County page]({{ hub_url() }}).
 
 {{ haul_away() }}
@@ -84,7 +75,7 @@ More places, hours and fees are on our [Clarksville and Montgomery County page](
 
 ## Sources
 
-- Bi-County Solid Waste Management, *Welcome to Bi-County* (no date shown; read Dec. 27, 2026; non-commercial landfill disposal charges effective January 1, 2023: mattresses and box springs $10 each, accepted only at the main landfill on Dover Road, with the $10 applied toward a mattress shredder that costs nearly $1 million; mattresses, box springs and Freon appliances must be delivered to the main landfill, 3212 Dover Road, $10 per unit, cash and check only, Monday–Friday 5:30 a.m.–4 p.m. and Saturday 7 a.m.–4 p.m.; no limit on how many listed; all trailers to the main landfill; the user fee covers household waste loads up to 500 lbs, 501–1,000 lbs $20; Freon appliances $10 each; cash, check, Mastercard and Visa accepted, but credit card payments temporarily unavailable at the landfill scales; holiday schedule: landfills on regular hours New Year's Eve, Thursday, Dec. 31, and all operations closed New Year's Day, Friday, Jan. 1; 931-648-5751): <https://montgomerytn.gov/bi-county>
+- Bi-County Solid Waste Management, *Welcome to Bi-County* (no date shown; read Dec. 27, 2026, and re-read Jan. 2, 2027, from a Jan. 1 copy; non-commercial landfill disposal charges effective January 1, 2023: mattresses and box springs $10 each, accepted only at the main landfill on Dover Road, with the $10 applied toward a mattress shredder that costs nearly $1 million; mattresses, box springs and Freon appliances must be delivered to the main landfill, 3212 Dover Road, $10 per unit, cash and check only, Monday–Friday 5:30 a.m.–4 p.m. and Saturday 7 a.m.–4 p.m.; no limit on how many listed; all trailers to the main landfill; the user fee covers household waste loads up to 500 lbs, 501–1,000 lbs $20; Freon appliances $10 each; cash, check, Mastercard and Visa accepted, but credit card payments temporarily unavailable at the landfill scales; holiday closures posted on the page; 931-648-5751): <https://montgomerytn.gov/bi-county>
 - Bi-County Solid Waste Management, *Convenience/Recycling Center Locations and Hours* (no date shown; read Dec. 27, 2026; main landfill, 3212 Dover Road, Woodlawn: Monday–Friday, 5:30 a.m.–4 p.m., and Saturday, 7 a.m.–4 p.m., no Sunday hours listed; Woodlawn Convenience Center at 3210 Dover Road; holiday closures on the main Bi-County page or at (931) 648-5751): <https://montgomerytn.gov/bi-county/locations>
 - Bi-County Solid Waste Management, *Facts About the Landfill* (undated older page; read Dec. 27, 2026; the main landfill is open to residents for large items and for loads trash services can't handle): <https://montgomerytn.gov/bi-county/facts-about-landfill>
 - Bi-County Solid Waste Management, *Accepted Items FAQs* (no date shown; read Dec. 27, 2026; refrigerators, air conditioners and similar cooling units go to the landfill at 3212 Dover Road, where the gases are removed and the unit is recycled, $10 per item): <https://montgomerytn.gov/bi-county/faq>

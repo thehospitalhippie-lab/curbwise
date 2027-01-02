@@ -20,7 +20,7 @@
     "The county's Haley Road Electronic Waste & Recycle Center is closed for remodeling, and the county says it will announce when Haley Road takes all recycling again.",
     "Live inside Murfreesboro city limits? The city empties one 96-gallon garbage cart a week: bag your garbage and have the cart at the curb by 6 a.m. on your pickup day. Crews take only what's inside the cart. Since July 1, 2026, the city's residential charge is $15.50 a cart a month, on your water bill.",
     "The city also picks up bulky items like couches, chairs and mattresses at the curb, by appointment only: $10 an item for the first three and $30 for each one after that, added to your water bill. Only the person named on the water bill can book it: call Murfreesboro Solid Waste at (615) 893-3681, Monday–Friday, 6 a.m.–2:30 p.m. The city's page doesn't mention the county's mattress-recycling rule, so ask about mattresses, and what it will cost, when you call.",
-    "The City of Murfreesboro also runs its own City Convenience Center at 648 West Main Street, open Tuesday, Wednesday and Friday, 7 a.m.–3 p.m. The city's recycling page calls it the City's Recycling Convenience Center and lists corrugated cardboard, newspapers, No. 1 and No. 2 plastics, steel and aluminum cans, and white paper. Its Solid Waste page says “Commercial tags not permitted.” An undated city resident information sheet says you can also bring garbage you forgot to set at the curb, but the recycling page lists only recyclables, so call (615) 893-3681 before you bring garbage or anything bigger. The city's holiday news releases say it's closed Dec. 24 and 25, 2026, and Jan. 1 and 2, 2027."
+    "The City of Murfreesboro also runs its own City Convenience Center at 648 West Main Street, open Tuesday, Wednesday and Friday, 7 a.m.–3 p.m. The city's recycling page calls it the City's Recycling Convenience Center and lists corrugated cardboard, newspapers, No. 1 and No. 2 plastics, steel and aluminum cans, and white paper. Its Solid Waste page says “Commercial tags not permitted.” An undated city resident information sheet says you can also bring garbage you forgot to set at the curb, but the recycling page lists only recyclables, so call (615) 893-3681 before you bring garbage or anything bigger."
   ],
   "map_url": "https://storymaps.arcgis.com/stories/c1cb9c490de94a3c9983ea97a3248e16",
   "map_label": "Find the closest of the 14 centers on the county's map",
@@ -71,7 +71,7 @@
     "You unload your own load. The open-top containers stand about 6 feet tall, so bring help if you need it.",
     "Trailers can be up to 10 feet long, and the center will take the load on the trailer or the truck, not both. No box trucks, ever.",
     "Fridges, freezers and air conditioners must be intact and free of contaminants. If yours is going to be recycled, don't remove the Freon or the compressor.",
-    "No dumping when a county center is closed. County centers close on New Year's Day, Presidents' Day, Easter Sunday, Memorial Day, Juneteenth, Independence Day, Labor Day, Veterans Day, Thanksgiving, Christmas Eve and Christmas Day, and the county posts other closures on its Solid Waste News page."
+    "No dumping when a county center is closed. County centers close on New Year's Day, Presidents' Day, Easter Sunday, Memorial Day, Juneteenth, Independence Day, Labor Day, Veterans Day, Thanksgiving, Christmas Eve and Christmas Day, and the county posts other closures on its Solid Waste News page. Good Friday and the day after Thanksgiving aren't on the centers' closure list, but both were on the county's 2026 holiday list, so call 615-898-7739 a few days ahead if you plan to go on either one."
   ],
   "fees": [
     {
@@ -274,6 +274,10 @@
       "url": "https://rutherfordcountytn.gov/haley-road"
     },
     {
+      "title": "Rutherford County: Upcoming Holidays (no date shown; read Jan. 2, 2027; the county's 2026 holidays, including Good Friday and the day after Thanksgiving; the only 2027 date listed so far is New Year's Day)",
+      "url": "https://rutherfordcountytn.gov/upcoming-holidays"
+    },
+    {
       "title": "Rutherford County Solid Waste: News & Notices (holiday closures and center notices)",
       "url": "https://rutherfordcountytn.gov/solid-waste-news"
     },
@@ -326,24 +330,12 @@
       "url": "https://www.murfreesborotn.gov/1756/Additional-Trash-Cart"
     },
     {
-      "title": "City of Murfreesboro: Holiday Garbage Collection (no change to residential pickup for Christmas Eve or Christmas Day 2026 or New Year's Day 2027; the 2027 schedule; text borogarbage to 38276 for schedule-change alerts)",
+      "title": "City of Murfreesboro: Holiday Garbage Collection (no date shown; read Jan. 2, 2027; how each 2027 holiday moves residential pickup; text borogarbage to 38276 for schedule-change alerts)",
       "url": "https://www.murfreesborotn.gov/1548/Holiday-Garbage-Collection"
-    },
-    {
-      "title": "City of Murfreesboro: Holiday Schedule: December 24-25 (Alert Center, posted Dec 18, 2026; the City Convenience Center, 648 W. Main St., closed Dec 24 and 25; no changes in the residential collection schedule)",
-      "url": "https://www.murfreesborotn.gov/AlertCenter.aspx?AID=Holiday-Schedule-December-2425-57"
     },
     {
       "title": "City of Murfreesboro: City announces Christmas and New Year's Day holiday closures and service schedules (news flash, posted Dec 11, 2026, updated Dec 16, 2026; the Main Street Convenience Center closed Dec 24 and 25, 2026 and Jan 1 and 2, 2027; free Christmas tree collection and recycling for city residents, at the curb or at the Mulching Facility, 4765 Florence Rd., Monday–Friday 6 a.m.–2 p.m., or Cannonsburgh Village, 312 S. Front St.; remove all lights, ornaments and decorations)",
       "url": "https://www.murfreesborotn.gov/CivicAlerts.aspx?AID=5689"
-    },
-    {
-      "title": "City of Murfreesboro: City offices closing in observance of the Christmas and New Year Holidays Dec. 24, 25, and Jan. 1 (news flash, posted Dec 18, 2026; the City Convenience Center on Main Street closed Christmas Eve, Christmas Day, New Year's Day and Jan 2)",
-      "url": "https://www.murfreesborotn.gov/CivicAlerts.aspx?AID=5691"
-    },
-    {
-      "title": "City of Murfreesboro: Residential ASL Garbage Collection Holiday Schedule, 2026 (PDF)",
-      "url": "https://www.murfreesborotn.gov/DocumentCenter/View/35871/2026-Residential-ASL-Garbage-Collection-Holiday-Schedule"
     },
     {
       "title": "City of Murfreesboro: Residential ASL Garbage Collection Holiday Schedule, 2027 (PDF; five Monday holidays slide the week's pickups one day; Veterans Day and Thanksgiving move Thursday pickups to Friday; no change for Christmas Day, observed Monday, Dec 27, or the other holidays)",

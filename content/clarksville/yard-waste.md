@@ -14,7 +14,7 @@ order: 3
 ---
 
 <div class="answer" markdown="1">
-**Quick answer:** If you live in the **City of Clarksville**, take your **live Christmas tree or wreath** to **Heritage Park, 1241 Peachers Mill Road**, between dawn and dusk, **through Wednesday, January 6, 2027**. Signs mark a taped-off area in the parking lot. First take off every decoration, any tree bag and any metal backing. **Artificial trees aren't accepted**, and the city's notice lists no fee. Skip New Year's Day: the city says its Parks & Recreation facilities are closed Friday, January 1.
+**Quick answer:** If you live in the **City of Clarksville**, take your **live Christmas tree or wreath** to **Heritage Park, 1241 Peachers Mill Road**, between dawn and dusk, **through Wednesday, January 6, 2027**. Signs mark a taped-off area in the parking lot. First take off every decoration, any tree bag and any metal backing. **Artificial trees aren't accepted**, and the city's notice lists no fee.
 
 **Outside the city limits?** Local news reports that Montgomery County is taking live trees at **Rotary Park** through January 19. We couldn't find the county's own notice, so call its parks office at 931-648-5732 before you load the car.
 
@@ -28,12 +28,12 @@ order: 3
 The City of Clarksville posted this season's tree recycling notice on December 29. The city's Forestry Division runs the drop-off with the Clarksville Tree Board and CDE Lightband.
 
 - **Where:** Heritage Park, 1241 Peachers Mill Road. Look for the signs and the taped-off area in the parking lot.
-- **When:** park hours, dawn to dusk, through **Wednesday, January 6, 2027**. Don't count on **Friday, January 1**: the city says all its Parks & Recreation facilities are closed that day, and its notice doesn't say whether that includes Heritage Park's lot.
+- **When:** park hours, dawn to dusk, through **Wednesday, January 6, 2027**.
 - **Who:** City of Clarksville residents.
 - **Cost:** the city's notice lists no fee.
 - **What it takes:** live, fresh-cut Christmas trees and wreaths.
 - **Where they end up:** the city chips the trees at the park and uses the mulch for downtown landscaping and newly planted trees.
-- **Questions:** the city's Building & Facilities Maintenance Department, (931) 553-2444. City offices are closed Friday, January 1 and reopen Monday, January 4.
+- **Questions:** the city's Building & Facilities Maintenance Department, (931) 553-2444. City offices reopen Monday, January 4.
 
 ### Get your tree ready
 
@@ -48,9 +48,9 @@ The notice doesn't mention tree stands, but the trees get chipped, so take yours
 
 ### Live outside the city limits?
 
-The Heritage Park drop-off is for city residents. ClarksvilleNow, a local news site, reported on December 26 that **Montgomery County is taking live, undecorated trees at Rotary Park through January 19**, in the designated part of the front parking lot. We looked for the county's own notice on December 31 and couldn't find one, so call before you go:
+The Heritage Park drop-off is for city residents. ClarksvilleNow, a local news site, reported on December 26 that **Montgomery County is taking live, undecorated trees at Rotary Park through January 19**, in the designated part of the front parking lot. We searched for the county's own notice on December 31 and again on January 2 and couldn't find one, so call before you go:
 
-- **Montgomery County Parks and Recreation,** 2308 Rotary Park Drive: 931-648-5732. Ask whether it's still taking trees and who can use it. County offices are closed Friday, January 1. The county lists the park's gates as open 5 a.m. to 9 p.m. every day.
+- **Montgomery County Parks and Recreation,** 2308 Rotary Park Drive: 931-648-5732. Ask whether it's still taking trees and who can use it. The county lists the park's gates as open 5 a.m. to 9 p.m. every day.
 - **Bi-County Solid Waste Management:** 931-648-5751. Its pages don't mention Christmas trees by name, but its main landfill takes branches and grinds them into mulch (details below). Ask whether your tree can go in with them.
 
 ### Missed January 6?
@@ -83,13 +83,11 @@ Bi-County's FAQ says its convenience centers can't accept tree limbs or brush. T
 Bi-County asks you to bring limbs and brush here when you can, so they can be **ground into mulch**.
 
 - **Where:** {{ centers('landfill') }}
-- **When:** Monday–Friday, 5:30 a.m.–4 p.m.; Saturday, 7 a.m.–4 p.m. Bi-County lists no Sunday hours.
+- **When:** Monday–Friday, 5:30 a.m.–4 p.m.; Saturday, 7 a.m.–4 p.m. Bi-County lists no Sunday hours. It posts holiday closures on its [main page](https://montgomerytn.gov/bi-county).
 - **Pulling a trailer?** Come here. Bi-County says all trailers must go to the main landfill.
 - **Cost:** **{{ fee('wood_waste')['fee'] }}**. Bi-County's main page prices branches, leaves and other plant matter as wood waste, and the $5-a-month Bi-County user fee covers the first 500 lbs a day. By that math, a 1,000-lb load of branches comes to about $11.50.
 - **Paying:** bring **cash or a check**. Bi-County says credit card payments are temporarily unavailable at the landfill scales.
 - **Tree stumps:** Bi-County's pages don't mention them, so call first.
-
-**New Year's:** every Bi-County site is closed Friday, January 1, 2027. Going by their regular hours, the main landfill and the Transfer Station are both open Saturday, January 2.
 
 ## Leaves and grass clippings
 
@@ -132,7 +130,7 @@ More places, hours and fees are on our [Clarksville and Montgomery County page](
 
 - City of Clarksville, *City to offer Christmas tree recycling* (news flash posted Dec. 29, 2026; read Dec. 31, 2026; the Building & Facilities Maintenance Department's Forestry Division, the Clarksville Tree Board and CDE Lightband; Clarksville residents' live, fresh-cut trees and wreaths at Heritage Park, in a signed, taped-off area of the parking lot, during park hours, dawn until dusk, through Jan. 6, 2027; undecorated, unbagged, metal backings removed, not artificial; chipped on-site for mulch; no fee listed; (931) 553-2444): <https://www.clarksvilletn.gov/m/newsflash/Home/Detail/4407>
 - City of Clarksville, *Heritage Park Complex* (no date shown; read Dec. 31, 2026, from a Dec. 24 copy; 1241 Peachers Mill Road; open dawn to dusk): <https://www.clarksvilletn.gov/Facilities/Facility/Details/Heritage-Park-Complex-24>
-- City of Clarksville, *City offices to close January 1 for New Year* (news flash posted Dec. 29, 2026; read Dec. 31, 2026; offices reopen Monday, Jan. 4; all Parks & Recreation facilities, including recreation centers, golf courses and Fort Defiance, closed Friday, Jan. 1; Heritage Park not mentioned): <https://www.clarksvilletn.gov/m/newsflash/Home/Detail/4408>
+- City of Clarksville, *City offices to close January 1 for New Year* (news flash posted Dec. 29, 2026; read Dec. 31, 2026; offices reopen Monday, Jan. 4): <https://www.clarksvilletn.gov/m/newsflash/Home/Detail/4408>
 - City of Clarksville, *City of Clarksville to offer roadside debris cleanup* (news flash posted Oct. 1, 2026; read Dec. 31, 2026, from a Dec. 6 copy; the Street Department's annual fall cleanup, Oct. 5–31, 2026, free of charge to residents within the city limits, by request; normal yard waste only; paper bags or cardboard boxes; limbs 8 feet or shorter and less than 18 inches in diameter; within 10 feet of the roadway, not in the street, a drainage ditch or the view of traffic; no stumps, limbs from topped trees or limbs trimmed by a commercial tree service; (931) 645-7464, Monday–Friday, 7 a.m.–3:30 p.m., or the pickup line, (931) 472-3353): <https://www.clarksvilletn.gov/m/newsflash/Home/Detail/4260>
 - City of Clarksville, *Clarksville Spring Clean-Up soon to start* (news flash posted March 19, 2026; read Dec. 31, 2026, on the city's police department web address; March 23–May 1, 2026, by request at (931) 645-7464 or through Report a Concern; the same bag, limb and placement rules; no stumps, and no limbs cut by a commercial company; no cost mentioned): <https://www.clarksvillepd.org/m/newsflash/home/detail/3872>
 - City of Clarksville, *Clarksville Street Department to conduct winter storm debris cleanup* (news flash posted Feb. 12, 2026; read Dec. 31, 2026; debris from the January storm only, with requests taken Feb. 17–27, 2026): <https://www.clarksvilletn.gov/m/newsflash/Home/Detail/3810>
@@ -140,7 +138,7 @@ More places, hours and fees are on our [Clarksville and Montgomery County page](
 - City of Clarksville, *Staff Directory: Street Department* (no date shown; read Dec. 31, 2026; 931-645-7464, Monday–Friday, 7 a.m.–3:30 p.m.): <https://www.clarksvilletn.gov/directory.aspx?did=19>
 - City of Clarksville, *News Flash* (read Dec. 31, 2026; no spring 2027 cleanup dates posted): <https://www.clarksvilletn.gov/m/newsflash?cat=5%2C11%2C8>
 - Bi-County Solid Waste Management, *Accepted Items FAQs* (no date shown; read Dec. 31, 2026, from a Dec. 30 copy; no tree limbs or brush at the convenience stations; limbs up to 4 feet long and 3 inches in diameter at the transfer station on Highway Drive; if possible, limbs and brush to the landfill to be ground into mulch): <https://montgomerytn.gov/bi-county/faq>
-- Bi-County Solid Waste Management, *Welcome to Bi-County* (no date shown; read Dec. 31, 2026, from a Dec. 30 copy; wood waste, defined as branches, leaves and other plant matter: the first 500 lbs a day covered by the $5 user fee, then $46 a ton; all trailers to the main landfill; credit card payments temporarily unavailable at the landfill scales; the Transfer Station pit closed Thursdays, with no notice that it has reopened since its Dec. 11, 2026 closure notice came down; all operations closed New Year's Day, Jan. 1): <https://montgomerytn.gov/bi-county>
+- Bi-County Solid Waste Management, *Welcome to Bi-County* (no date shown; read Dec. 31, 2026, from a Dec. 30 copy, and Jan. 2, 2027, from a Jan. 1 copy; wood waste, defined as branches, leaves and other plant matter: the first 500 lbs a day covered by the $5 user fee, then $46 a ton; all trailers to the main landfill; credit card payments temporarily unavailable at the landfill scales; the Transfer Station pit closed Thursdays, with no notice that it has reopened since its Dec. 11, 2026 closure notice came down; holiday closures posted on the page): <https://montgomerytn.gov/bi-county>
 - Bi-County Solid Waste Management, *Convenience/Recycling Center Locations and Hours* (no date shown; read Dec. 31, 2026, from a Dec. 30 copy; the main landfill's and the Transfer Station's addresses, days and hours): <https://montgomerytn.gov/bi-county/locations>
 - Bi-County Solid Waste Management, *Operations and Services* (no date shown; read Dec. 31, 2026; yard waste among the wastes accepted at the Dover Road landfill): <https://montgomerytn.gov/bi-county/services>
 - Bi-County Solid Waste Management, *User Fee Frequently Asked Questions* (no date shown; read Dec. 31, 2026; $5 a month per household, billed $15 a quarter): <https://montgomerytn.gov/bi-county/user-fee-faq>
